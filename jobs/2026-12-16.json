@@ -22,6 +22,7 @@
   ],
   "missing": 0,
   "name": "nightly-mi355x-2n (dsv4flash-fp4-1k1k-1p1d-dp8ep8-mtp, dsv4flash-fp4-mi355x-dp8ep8-mtp-sglang, de...",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
   "run_id": 49460975065,
@@ -53,6 +54,7 @@
   ],
   "missing": 0,
   "name": "nightly-mi355x-2n (dsv4pro-fp4-1k1k-1p1d-mtp, dsv4pro-fp4-mi355x-mtp-sglang, deepseek-ai/DeepSeek...",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
   "run_id": 49460975065,
@@ -147,6 +149,12 @@
   "commit": "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
   "completed_at": "2026-12-16T01:14:11Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run miles CI suite nightly-stage-c-8-gpu-mi350"
+   ]
+  },
   "error": null,
   "event": "schedule",
   "extraction": "complete",
@@ -154,35 +162,16 @@
    {
     "context": "",
     "error": "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127.0.0.1,127.0.0.1\", \"MASTER_ADDR\": \"127.0.0.1\", \"PYTHONPATH\": \"/root/miles:/root/Megatron-LM:/sgl-workspace/sglang/python:/opt/tilelang\"}}\\' -- python3 /root/miles/train_async.py --spec miles_plugins.models.qwen3_5 get_qwen3_5_spec --disable-bias-linear --qk-layernorm --group-query-attention --num-attention-heads 16 --num-query-groups 2 --kv-channels 256 --num-layers 40 --hidden-size 2048 --ffn-hidden-size 512 --normalization RMSNorm --apply-layernorm-1p --position-embedding-type rope --norm-epsilon 1e-6 --rotary-percent 0.25 --swiglu --untie-embeddings-and-output-weights --vocab-size 248320 --rotary-base 10000000 --moe-ffn-hidden-size 512 --moe-shared-expert-intermediate-size 512 --moe-router-score-function softmax --moe-token-dispatcher-type alltoall --moe-router-topk 8 --moe-layer-freq \\'[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]\\' --num-experts 256 --moe-grouped-gemm --moe-token-drop-policy probs --moe-router-dtype fp32 --moe-permute-fusion --moe-aux-loss-coeff 0 --attention-output-gate --moe-shared-expert-gate --mtp-num-layers 1 --hf-checkpoint /root/models/Qwen3.5-35B-A3B --ref-load /root/models/Qwen3.5-35B-A3B_torch_dist  --prompt-data /root/datasets/dapo-math-17k/dapo-math-17k.jsonl --input-key prompt --label-key label --apply-chat-template --rollout-shuffle --rm-type deepscaler --num-rollout 2 --rollout-batch-size 8 --n-samples-per-prompt 8 --rollout-max-response-len 8192 --rollout-temperature 1 --global-batch-size 32 --balance-data  --optimizer adam --lr 1e-6 --lr-decay-style constant --weight-decay 0.1 --adam-beta1 0.9 --adam-beta2 0.98 --optimizer-cpu-offload --overlap-cpu-optimizer-d2h-h2d --use-precision-aware-optimizer  --advantage-estimator grpo --use-kl-loss --kl-loss-coef 0.00 --kl-loss-type low_var_kl --entropy-coef 0.00 --eps-clip 0.2 --eps-clip-high 0.28   --tensor-model-parallel-size 1 --sequence-parallel --pipeline-model-parallel-size 1 --context-parallel-size 1 --expert-model-parallel-size 4 --expert-tensor-parallel-size 1 --recompute-granularity full --recompute-method uniform --recompute-num-layers 1 --use-dynamic-batch-size --max-tokens-per-gpu 8192  --eval-prompt-data aime24 /root/datasets/aime-2024/aime-2024.jsonl --n-samples-per-eval-prompt 1 --eval-max-response-len 16384 --eval-top-k 1  --rollout-num-gpus-per-engine 4 --sglang-mem-fraction-static 0.6 --sglang-ep-size 4 --sglang-max-running-requests 512 --sglang-attn-dp-size 4 --use-rollout-routing-replay   --ci-test --check-weight-update-skip-list visual  --attention-dropout 0.0 --hidden-dropout 0.0 --accumulate-allreduce-grads-in-fp32 --attention-softmax-in-fp32 --attention-backend flash --actor-num-nodes 1 --actor-num-gpus-per-node 4 --rollout-num-gpus 4 --fully-async --object-store-backend mooncake --mooncake-store-init-kwargs \\'{\"protocol\": \"tcp\", \"master_server_address\": \"127.0.0.1:50051\", \"global_segment_size\": \"8gb\", \"local_buffer_size\": \"2gb\"}\\' --use-output-store --moe-token-dispatcher-type alltoall  --pause-generation-mode in_place --sglang-disable-shared-experts-fusion --debug-unified-grad-fused-logprob   --deploy-component all']' returned non-zero exit status 1.",
-    "file": "/root/miles/tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py",
+    "file": "tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
    {
     "context": "",
     "error": "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127.0.0.1,127.0.0.1\", \"MASTER_ADDR\": \"127.0.0.1\", \"PYTHONPATH\": \"/root/miles:/root/Megatron-LM:/sgl-workspace/sglang/python:/opt/tilelang\"}}\\' -- python3 /root/miles/train.py --spec miles_plugins.models.qwen3_5 get_qwen3_5_spec --disable-bias-linear --qk-layernorm --group-query-attention --num-attention-heads 16 --num-query-groups 2 --kv-channels 256 --num-layers 40 --hidden-size 2048 --ffn-hidden-size 512 --normalization RMSNorm --apply-layernorm-1p --position-embedding-type rope --norm-epsilon 1e-6 --rotary-percent 0.25 --swiglu --untie-embeddings-and-output-weights --vocab-size 248320 --rotary-base 10000000 --moe-ffn-hidden-size 512 --moe-shared-expert-intermediate-size 512 --moe-router-score-function softmax --moe-token-dispatcher-type alltoall --moe-router-topk 8 --moe-layer-freq \\'[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]\\' --num-experts 256 --moe-grouped-gemm --moe-token-drop-policy probs --moe-router-dtype fp32 --moe-permute-fusion --moe-aux-loss-coeff 0 --attention-output-gate --moe-shared-expert-gate --mtp-num-layers 1 --hf-checkpoint /root/models/Qwen3.5-35B-A3B --load /root/models/Qwen3.5-35B-A3B_torch_dist --megatron-to-hf-mode raw --no-load-optim --no-load-rng --finetune  --lora-rank 16 --lora-alpha 32 --lora-dropout 0.0 --target-modules \"q_proj,k_proj,v_proj,o_proj,in_proj_qkv,in_proj_z,in_proj_b,in_proj_a,out_proj\" --no-gradient-accumulation-fusion --check-lora-weight-equal  --label-key label --apply-chat-template --rollout-shuffle --rm-type math --num-rollout 2 --rollout-batch-size 32 --n-samples-per-prompt 8 --rollout-max-response-len 2048 --rollout-temperature 1.0 --global-batch-size 128 --prompt-data /root/datasets/gsm8k/train.parquet --input-key messages  --optimizer adam --lr 0.0001 --lr-decay-style constant --weight-decay 0.1 --adam-beta1 0.9 --adam-beta2 0.98  --advantage-estimator grpo --entropy-coef 0.00 --eps-clip 0.2 --eps-clip-high 0.28   --tensor-model-parallel-size 2 --sequence-parallel --expert-model-parallel-size 4 --expert-tensor-parallel-size 1 --pipeline-model-parallel-size 1 --context-parallel-size 1 --use-dynamic-batch-size --max-tokens-per-gpu 8192 --recompute-granularity full --recompute-method uniform --recompute-num-layers 1  --rollout-num-gpus-per-engine 2 --sglang-mem-fraction-static 0.5 --sglang-dtype bfloat16 --sglang-decode-log-interval 1000 --sglang-max-lora-rank 16 --sglang-lora-backend triton  --attention-dropout 0.0 --hidden-dropout 0.0 --update-weight-buffer-size 536870912 --actor-num-nodes 1 --actor-num-gpus-per-node 8 --colocate   --ci-test --no-enable-sample-ownership-checker --check-weight-update-skip-list visual.   --deploy-component all']' returned non-zero exit status 1.",
-    "file": "/root/miles/tests/e2e/megatron/model_scripts/test_qwen3_5_35b_a3b_lora_native_ci.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "the process was killed (exit code 255)",
-    "file": "/root/miles/tests/e2e/short/test_run_megatron.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py returned exit code 1",
-    "file": "tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/e2e/megatron/model_scripts/test_qwen3_5_35b_a3b_lora_native_ci.py returned exit code 1",
     "file": "tests/e2e/megatron/model_scripts/test_qwen3_5_35b_a3b_lora_native_ci.py",
+    "last_started": "",
     "name": "",
     "retried": false
    }
@@ -195,8 +184,10 @@
   ],
   "missing": 0,
   "name": "test-miles-mi35x (nightly-stage-c-8-gpu-mi350, linux-mi35x-gpu-8, part 1/2)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:50:28Z",
   "run_id": 49660576491,
   "runner": "linux-mi35x-gpu-8-runner-jt2v4",
   "started_at": "2026-12-15T23:29:51Z",
@@ -209,6 +200,12 @@
   "commit": "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
   "completed_at": "2026-12-16T01:21:16Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run miles CI suite nightly-stage-c-4-gpu-mi350"
+   ]
+  },
   "error": null,
   "event": "schedule",
   "extraction": "complete",
@@ -216,35 +213,16 @@
    {
     "context": "",
     "error": "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127.0.0.1,127.0.0.1\", \"MASTER_ADDR\": \"127.0.0.1\", \"SGLANG_ENABLE_SPEC_V2\": \"1\", \"PYTHONPATH\": \"/root/miles:/root/Megatron-LM:/sgl-workspace/sglang/python:/opt/tilelang\"}}\\' -- python3 /root/miles/train.py --spec miles_plugins.models.qwen3_5 get_qwen3_5_spec --disable-bias-linear --qk-layernorm --group-query-attention --num-attention-heads 16 --num-query-groups 2 --kv-channels 256 --num-layers 40 --hidden-size 2048 --ffn-hidden-size 512 --normalization RMSNorm --apply-layernorm-1p --position-embedding-type rope --norm-epsilon 1e-6 --rotary-percent 0.25 --swiglu --untie-embeddings-and-output-weights --vocab-size 248320 --rotary-base 10000000 --moe-ffn-hidden-size 512 --moe-shared-expert-intermediate-size 512 --moe-router-score-function softmax --moe-token-dispatcher-type alltoall --moe-router-topk 8 --moe-layer-freq \\'[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]\\' --num-experts 256 --moe-grouped-gemm --moe-token-drop-policy probs --moe-router-dtype fp32 --moe-permute-fusion --moe-aux-loss-coeff 0 --attention-output-gate --moe-shared-expert-gate --mtp-num-layers 1 --hf-checkpoint /root/models/Qwen3.5-35B-A3B --ref-load /root/models/Qwen3.5-35B-A3B_torch_dist  --prompt-data /root/datasets/dapo-math-17k/dapo-math-17k.jsonl --input-key prompt --label-key label --apply-chat-template --rollout-shuffle --rm-type deepscaler --num-rollout 2 --rollout-batch-size 8 --n-samples-per-prompt 8 --rollout-max-response-len 8192 --rollout-temperature 1 --global-batch-size 32 --balance-data  --optimizer adam --lr 1e-6 --lr-decay-style constant --weight-decay 0.1 --adam-beta1 0.9 --adam-beta2 0.98 --optimizer-cpu-offload --overlap-cpu-optimizer-d2h-h2d --use-precision-aware-optimizer  --advantage-estimator grpo --use-kl-loss --kl-loss-coef 0.00 --kl-loss-type low_var_kl --entropy-coef 0.00 --eps-clip 0.2 --eps-clip-high 0.28   --tensor-model-parallel-size 2 --sequence-parallel --pipeline-model-parallel-size 2 --context-parallel-size 1 --expert-model-parallel-size 2 --expert-tensor-parallel-size 1 --recompute-granularity full --recompute-method uniform --recompute-num-layers 1 --use-dynamic-batch-size --max-tokens-per-gpu 8192  --eval-prompt-data aime24 /root/datasets/aime-2024/aime-2024.jsonl --n-samples-per-eval-prompt 1 --eval-max-response-len 16384 --eval-top-k 1  --rollout-num-gpus-per-engine 4 --sglang-mem-fraction-static 0.6 --sglang-ep-size 4 --sglang-max-running-requests 512 --sglang-speculative-algorithm EAGLE --sglang-speculative-num-steps 2 --sglang-speculative-eagle-topk 1 --sglang-speculative-num-draft-tokens 3 --sglang-mamba-radix-cache-strategy extra_buffer --use-rollout-routing-replay  --enable-mtp-training --mtp-num-layers 3 --mtp-use-repeated-layer --mtp-loss-scaling-factor 0.2  --ci-test --check-weight-update-skip-list visual  --attention-dropout 0.0 --hidden-dropout 0.0 --accumulate-allreduce-grads-in-fp32 --attention-softmax-in-fp32 --attention-backend flash --actor-num-nodes 1 --actor-num-gpus-per-node 4 --colocate --moe-token-dispatcher-type flex --rematerialize-param-from-master-weight  --moe-token-dispatcher-type alltoall --sglang-disable-shared-experts-fusion   --deploy-component all']' returned non-zero exit status 1.",
-    "file": "/root/miles/tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py",
+    "file": "tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
    {
     "context": "",
     "error": "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127.0.0.1,127.0.0.1\", \"MASTER_ADDR\": \"127.0.0.1\", \"PYTHONPATH\": \"/root/miles:/root/Megatron-LM:/sgl-workspace/sglang/python:/opt/tilelang\"}}\\' -- python3 /root/miles/train.py --spec miles_plugins.models.qwen3_5 get_qwen3_5_spec --disable-bias-linear --qk-layernorm --group-query-attention --num-attention-heads 16 --num-query-groups 2 --kv-channels 256 --num-layers 40 --hidden-size 2048 --ffn-hidden-size 512 --normalization RMSNorm --apply-layernorm-1p --position-embedding-type rope --norm-epsilon 1e-6 --rotary-percent 0.25 --swiglu --untie-embeddings-and-output-weights --vocab-size 248320 --rotary-base 10000000 --moe-ffn-hidden-size 512 --moe-shared-expert-intermediate-size 512 --moe-router-score-function softmax --moe-token-dispatcher-type alltoall --moe-router-topk 8 --moe-layer-freq \\'[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]\\' --num-experts 256 --moe-grouped-gemm --moe-token-drop-policy probs --moe-router-dtype fp32 --moe-permute-fusion --moe-aux-loss-coeff 0 --attention-output-gate --moe-shared-expert-gate --mtp-num-layers 1 --hf-checkpoint /root/models/Qwen3.5-35B-A3B --ref-load /root/models/Qwen3.5-35B-A3B_torch_dist  --prompt-data /root/datasets/dapo-math-17k/dapo-math-17k.jsonl --input-key prompt --label-key label --apply-chat-template --rollout-shuffle --rm-type deepscaler --num-rollout 2 --rollout-batch-size 8 --n-samples-per-prompt 8 --rollout-max-response-len 8192 --rollout-temperature 1 --global-batch-size 32 --balance-data  --optimizer dist_muon --lr 1e-6 --lr-decay-style constant --weight-decay 0.1 --adam-beta1 0.9 --adam-beta2 0.98 --chunked-optimizer-state-offload --optimizer-state-offload-fraction 1.0 --optimizer-state-offload-chunk-size-mb 1024  --advantage-estimator grpo --use-kl-loss --kl-loss-coef 0.00 --kl-loss-type low_var_kl --entropy-coef 0.00 --eps-clip 0.2 --eps-clip-high 0.28   --tensor-model-parallel-size 2 --sequence-parallel --pipeline-model-parallel-size 2 --context-parallel-size 1 --expert-model-parallel-size 2 --expert-tensor-parallel-size 1 --recompute-granularity full --recompute-method uniform --recompute-num-layers 1 --use-dynamic-batch-size --max-tokens-per-gpu 8192  --eval-prompt-data aime24 /root/datasets/aime-2024/aime-2024.jsonl --n-samples-per-eval-prompt 1 --eval-max-response-len 16384 --eval-top-k 1  --rollout-num-gpus-per-engine 4 --sglang-mem-fraction-static 0.6 --sglang-ep-size 4 --sglang-max-running-requests 512 --sglang-attn-dp-size 2   --ci-test --check-weight-update-skip-list visual  --attention-dropout 0.0 --hidden-dropout 0.0 --accumulate-allreduce-grads-in-fp32 --attention-softmax-in-fp32 --attention-backend flash --actor-num-nodes 1 --actor-num-gpus-per-node 4 --colocate --moe-token-dispatcher-type alltoall    --deploy-component all']' returned non-zero exit status 1.",
-    "file": "/root/miles/tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_nor3_bf16_sgl_dpattn2x2_meg_tp2pp2.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "the process was killed (exit code 255)",
-    "file": "/root/miles/tests/e2e/precision/test_hf_attention_cp_relayout.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py returned exit code 1",
-    "file": "tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_nor3_bf16_sgl_dpattn2x2_meg_tp2pp2.py returned exit code 1",
     "file": "tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_nor3_bf16_sgl_dpattn2x2_meg_tp2pp2.py",
+    "last_started": "",
     "name": "",
     "retried": false
    }
@@ -257,8 +235,10 @@
   ],
   "missing": 0,
   "name": "test-miles-mi35x (nightly-stage-c-4-gpu-mi350, linux-mi35x-gpu-8, part 1/2)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:50:32Z",
   "run_id": 49660576491,
   "runner": "linux-mi35x-gpu-8-runner-bt4cn",
   "started_at": "2026-12-15T23:30:23Z",
@@ -271,6 +251,12 @@
   "commit": "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
   "completed_at": "2026-12-16T02:32:55Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run miles CI suite nightly-stage-c-8-gpu-mi350"
+   ]
+  },
   "error": null,
   "event": "schedule",
   "extraction": "complete",
@@ -278,56 +264,24 @@
    {
     "context": "",
     "error": "TIMEOUT: tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py after 1800 seconds",
-    "file": "/root/miles/tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py",
+    "file": "tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
    {
     "context": "",
     "error": "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127.0.0.1,127.0.0.1\", \"MASTER_ADDR\": \"127.0.0.1\", \"PYTHONPATH\": \"/root/miles:/root/Megatron-LM:/sgl-workspace/sglang/python:/opt/tilelang\"}}\\' -- python3 /root/miles/train.py --spec miles_plugins.models.qwen3_5 get_qwen3_5_spec --disable-bias-linear --qk-layernorm --group-query-attention --num-attention-heads 16 --num-query-groups 2 --kv-channels 256 --num-layers 40 --hidden-size 2048 --ffn-hidden-size 512 --normalization RMSNorm --apply-layernorm-1p --position-embedding-type rope --norm-epsilon 1e-6 --rotary-percent 0.25 --swiglu --untie-embeddings-and-output-weights --vocab-size 248320 --rotary-base 10000000 --moe-ffn-hidden-size 512 --moe-shared-expert-intermediate-size 512 --moe-router-score-function softmax --moe-token-dispatcher-type alltoall --moe-router-topk 8 --moe-layer-freq \\'[1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1]\\' --num-experts 256 --moe-grouped-gemm --moe-token-drop-policy probs --moe-router-dtype fp32 --moe-permute-fusion --moe-aux-loss-coeff 0 --attention-output-gate --moe-shared-expert-gate --mtp-num-layers 1 --hf-checkpoint /root/models/Qwen3.5-35B-A3B --megatron-to-hf-mode bridge  --lora-rank 16 --lora-alpha 32 --lora-dropout 0.0 --target-modules \"all-linear\" --experts-shared-outer-loras --no-gradient-accumulation-fusion --lora-base-cpu-backup  --label-key label --apply-chat-template --rollout-shuffle --rm-type math --num-rollout 1 --rollout-batch-size 8 --n-samples-per-prompt 8 --rollout-max-response-len 512 --rollout-temperature 1.0 --global-batch-size 64 --prompt-data /root/datasets/gsm8k/train.parquet --input-key messages  --optimizer adam --lr 1e-5 --lr-decay-style constant --weight-decay 0.1 --adam-beta1 0.9 --adam-beta2 0.98  --advantage-estimator grpo --entropy-coef 0.00 --eps-clip 0.2 --eps-clip-high 0.28   --tensor-model-parallel-size 2 --sequence-parallel --pipeline-model-parallel-size 1 --context-parallel-size 1 --expert-model-parallel-size 8 --expert-tensor-parallel-size 1 --recompute-granularity full --recompute-method uniform --recompute-num-layers 1 --qkv-format bshd --micro-batch-size 1 --max-tokens-per-gpu 4096  --rollout-num-gpus-per-engine 8 --sglang-mem-fraction-static 0.4 --sglang-dtype bfloat16 --sglang-decode-log-interval 1000 --sglang-max-lora-rank 16 --sglang-lora-backend triton  --save-interval 1 --save /personal/checkpoints/261216-014459-gpdr  --attention-dropout 0.0 --hidden-dropout 0.0 --update-weight-buffer-size 536870912 --actor-num-nodes 1 --actor-num-gpus-per-node 8 --colocate  --ci-test --no-enable-sample-ownership-checker --ci-disable-logprobs-checker --lora-type lora --sglang-disable-shared-experts-fusion   --deploy-component all']' returned non-zero exit status 1.",
-    "file": "/root/miles/tests/e2e/megatron/test_qwen3_5_35b_a3b_lora_ci.py",
+    "file": "tests/e2e/megatron/test_qwen3_5_35b_a3b_lora_ci.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
    {
     "context": "",
     "error": "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127.0.0.1,127.0.0.1\", \"MASTER_ADDR\": \"127.0.0.1\", \"PYTHONPATH\": \"/root/miles:/root/Megatron-LM:/sgl-workspace/sglang/python:/opt/tilelang\"}}\\' -- python3 /root/miles/train.py  --hf-checkpoint /root/models/Qwen3.5-35B-A3B  --prompt-data /root/datasets/dapo-math-17k/dapo-math-17k.jsonl --input-key prompt --label-key label --apply-chat-template --rollout-shuffle --rm-type math --num-rollout 2 --rollout-batch-size 8 --n-samples-per-prompt 8 --rollout-max-response-len 1024 --rollout-temperature 1 --global-batch-size 32  --optimizer adam --lr 1e-6 --lr-decay-style constant --weight-decay 0.1 --adam-beta1 0.9 --adam-beta2 0.98  --advantage-estimator grpo --kl-loss-coef 0.00 --kl-coef 0.00 --entropy-coef 0.00 --eps-clip 0.2 --eps-clip-high 0.28  --train-backend fsdp --gradient-checkpointing --update-weight-buffer-size 536870912 --use-dynamic-batch-size --max-tokens-per-gpu 8192 --train-env-vars \\'{\"PYTORCH_CUDA_ALLOC_CONF\":\"expandable_segments:True\"}\\'  --use-rollout-routing-replay --object-store-backend mooncake --mooncake-store-init-kwargs \\'{\"protocol\": \"tcp\", \"master_server_address\": \"127.0.0.1:50051\", \"global_segment_size\": \"2gb\", \"local_buffer_size\": \"2gb\"}\\' --use-output-store  --rollout-num-gpus-per-engine 2 --sglang-mem-fraction-static 0.8 --sglang-decode-log-interval 1000 --sglang-chunked-prefill-size 4096 --sglang-attention-backend triton --attn-implementation flash_attention_2  --ci-test --no-enable-sample-ownership-checker  --actor-num-nodes 1 --actor-num-gpus-per-node 8 --colocate    --deploy-component all']' returned non-zero exit status 1.",
-    "file": "/root/miles/tests/e2e/fsdp/r3/test_qwen3_5_35b_a3b_r3.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "TIMEOUT: tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_lora_ci.py after 1800 seconds",
-    "file": "/root/miles/tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_lora_ci.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "the process was killed (exit code 255)",
-    "file": "/root/miles/tests/e2e/short/test_qwen2.5_0.5B_gsm8k_short_ray_rpc_comm_ray_store.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "TIMEOUT: tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py after 1800 seconds",
-    "file": "tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/e2e/megatron/test_qwen3_5_35b_a3b_lora_ci.py returned exit code 1",
-    "file": "tests/e2e/megatron/test_qwen3_5_35b_a3b_lora_ci.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/e2e/fsdp/r3/test_qwen3_5_35b_a3b_r3.py returned exit code 1",
     "file": "tests/e2e/fsdp/r3/test_qwen3_5_35b_a3b_r3.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
@@ -335,6 +289,7 @@
     "context": "",
     "error": "TIMEOUT: tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_lora_ci.py after 1800 seconds",
     "file": "tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_lora_ci.py",
+    "last_started": "",
     "name": "",
     "retried": false
    }
@@ -347,8 +302,10 @@
   ],
   "missing": 0,
   "name": "test-miles-mi35x (nightly-stage-c-8-gpu-mi350, linux-mi35x-gpu-8, part 2/2)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:05Z",
   "run_id": 49660576491,
   "runner": "linux-mi35x-gpu-8-runner-tmpvp",
   "started_at": "2026-12-16T00:10:40Z",
@@ -361,6 +318,12 @@
   "commit": "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
   "completed_at": "2026-12-16T03:08:14Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run miles CI suite nightly-stage-c-2-gpu-mi350"
+   ]
+  },
   "error": null,
   "event": "schedule",
   "extraction": "complete",
@@ -368,36 +331,17 @@
    {
     "context": "",
     "error": "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127.0.0.1,127.0.0.1\", \"MASTER_ADDR\": \"127.0.0.1\", \"PYTHONPATH\": \"/root/miles:/root/Megatron-LM:/sgl-workspace/sglang/python:/opt/tilelang\"}}\\' -- python3 /root/miles/train.py --spec miles_plugins.models.qwen3_5 get_qwen3_5_spec --disable-bias-linear --qk-layernorm --group-query-attention --num-attention-heads 8 --num-query-groups 2 --kv-channels 256 --num-layers 24 --hidden-size 1024 --ffn-hidden-size 3584 --normalization RMSNorm --apply-layernorm-1p --position-embedding-type rope --norm-epsilon 1e-6 --rotary-percent 0.25 --swiglu --vocab-size 248320 --rotary-base 10000000 --attention-output-gate --hf-checkpoint /root/models/Qwen3.5-0.8B/ --ref-load /root/models/Qwen3.5-0.8B_torch_dist --save /root/checkpoints/Qwen3.5-0.8B_miles --save-interval 1  --prompt-data /root/datasets/dapo-math-17k/dapo-math-17k.jsonl --input-key prompt --label-key label --apply-chat-template --rollout-shuffle --rm-type deepscaler --num-rollout 2 --rollout-batch-size 4 --n-samples-per-prompt 2 --rollout-max-response-len 1024 --rollout-temperature 0.8 --global-batch-size 8 --balance-data  --optimizer adam --lr 1e-6 --lr-decay-style constant --weight-decay 0.1 --adam-beta1 0.9 --adam-beta2 0.98  --advantage-estimator grpo --kl-loss-coef 0.00 --kl-loss-type k1 --kl-coef 0.00 --entropy-coef 0.00 --eps-clip 0.2   --tensor-model-parallel-size 2 --sequence-parallel --pipeline-model-parallel-size 1 --context-parallel-size 1 --recompute-granularity full --recompute-method uniform --recompute-num-layers 1 --use-dynamic-batch-size --max-tokens-per-gpu 16384  --rollout-num-gpus-per-engine 1 --sglang-mem-fraction-static 0.7 --sglang-cuda-graph-bs-decode 1 2 4 8 16  --ci-test --check-weight-update-skip-list visual --ci-save-model-hash  --attention-dropout 0.0 --hidden-dropout 0.0 --accumulate-allreduce-grads-in-fp32 --attention-softmax-in-fp32 --attention-backend flash --actor-num-nodes 1 --actor-num-gpus-per-node 2 --colocate   --deploy-component all']' returned non-zero exit status 1.",
-    "file": "/root/miles/tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py",
+    "file": "tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
    {
     "context": "",
     "error": "AssertionError: assert False",
-    "file": "/root/miles/tests/fast-gpu/test_dsv41_indexer_select.py",
-    "name": "test_candidate_selection_bypasses_token_replay[torch-None]",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "the process was killed (exit code 255)",
-    "file": "/root/miles/tests/fast-gpu/test_true_on_policy_logprob_chunking.py",
-    "name": "test_true_on_policy_chunking_tp2_low_precision_reduction_errors",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py returned exit code 1",
-    "file": "tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py",
-    "name": "",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "FAILED: tests/fast-gpu/test_dsv41_indexer_select.py returned exit code 1",
     "file": "tests/fast-gpu/test_dsv41_indexer_select.py",
-    "name": "",
+    "last_started": "",
+    "name": "test_candidate_selection_bypasses_token_replay[torch-None]",
     "retried": false
    }
   ],
@@ -409,8 +353,10 @@
   ],
   "missing": 0,
   "name": "test-miles-mi35x (nightly-stage-c-2-gpu-mi350, linux-mi35x-gpu-8)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:09Z",
   "run_id": 49660576491,
   "runner": "linux-mi35x-gpu-8-runner-kdh5l",
   "started_at": "2026-12-16T00:31:26Z",
@@ -423,6 +369,12 @@
   "commit": "",
   "completed_at": "2026-12-16T00:05:59Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
   "error": {
    "excerpt": "Process completed with exit code 1.",
    "infra": null,
@@ -442,6 +394,7 @@
   ],
   "missing": 0,
   "name": "gate",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sgl-amd-mono",
   "run_id": 49680121094,
@@ -456,6 +409,12 @@
   "commit": "2cf8a1f43f6b9d971c5bed6e7c08a2c946dc5381",
   "completed_at": "2026-12-16T03:58:19Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion unit tests"
+   ]
+  },
   "error": null,
   "event": "schedule",
   "extraction": "complete",
@@ -463,15 +422,9 @@
    {
     "context": "",
     "error": "",
-    "file": "sglang/multimodal_gen/test/unit/test_server_args.py",
+    "file": "python/sglang/multimodal_gen/test/unit/test_server_args.py",
+    "last_started": "",
     "name": "TestOffloadDefaults.test_auto_tier_sizes_the_partition_the_pipeline_loads",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "",
-    "file": "sglang/multimodal_gen/test/unit/test_zimage_padding_no_sync.py",
-    "name": "TestZImagePaddingWithoutSync.test_list_lengths",
     "retried": false
    }
   ],
@@ -483,8 +436,10 @@
   ],
   "missing": 0,
   "name": "multimodal-gen-test-1-gpu-amd (rocm10, linux-mi300-1gpu-sglang, 3)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:12Z",
   "run_id": 49690153317,
   "runner": "linux-mi300-1gpu-sglang-runner-ssl4g",
   "started_at": "2026-12-16T03:24:14Z",
@@ -497,14 +452,21 @@
   "commit": "2cf8a1f43f6b9d971c5bed6e7c08a2c946dc5381",
   "completed_at": "2026-12-16T03:20:44Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion server tests (1-GPU)"
+   ]
+  },
   "error": null,
   "event": "schedule",
   "extraction": "complete",
   "failures": [
    {
     "context": "",
-    "error": "",
-    "file": "sglang/multimodal_gen/test/server/test_server_1_gpu.py",
+    "error": "RuntimeError: Scheduler worker exited (pid=26764); restart the server. Possible SIGKILL from a host/cgroup OOM: check memory.events (oom_kill) and kernel logs.\u001b[0;0m",
+    "file": "python/sglang/multimodal_gen/test/server/test_server_1_gpu.py",
+    "last_started": "",
     "name": "TestDiffusionServerOneGpu.test_diffusion_generation[wan2_2_animate_2_14b_ref2v]",
     "retried": false
    }
@@ -517,8 +479,10 @@
   ],
   "missing": 0,
   "name": "multimodal-gen-test-1-gpu-amd (rocm10, linux-mi300-1gpu-sglang, 2)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:15Z",
   "run_id": 49690153317,
   "runner": "linux-mi300-1gpu-sglang-runner-fngcm",
   "started_at": "2026-12-16T02:43:50Z",
@@ -531,15 +495,22 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:04:15Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Nightly Test MI35x ROCm (1-GPU)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
   "failures": [
    {
     "context": "",
-    "error": "\u2717 FAILED: /sglang-checkout/test/registered/kernels/ops/attention/dsv4/test_flydsl_v4nm_decode.py returned exit code -6",
+    "error": "Fatal Python error: Aborted",
     "file": "test/registered/kernels/ops/attention/dsv4/test_flydsl_v4nm_decode.py",
-    "name": "",
+    "last_started": "",
+    "name": "test_decode",
     "retried": false
    }
   ],
@@ -551,8 +522,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-test-1-gpu-mi35x (rocm10, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:18Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-kltqt",
   "started_at": "2026-12-16T02:07:05Z",
@@ -565,15 +538,22 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T02:56:59Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Nightly Test MI35x ROCm (1-GPU)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
   "failures": [
    {
     "context": "",
-    "error": "\u2717 FAILED: /sglang-checkout/test/registered/kernels/ops/attention/dsv4/test_flydsl_v4nm_decode.py returned exit code -6",
+    "error": "Fatal Python error: Aborted",
     "file": "test/registered/kernels/ops/attention/dsv4/test_flydsl_v4nm_decode.py",
-    "name": "",
+    "last_started": "",
+    "name": "test_decode",
     "retried": false
    }
   ],
@@ -585,8 +565,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-test-1-gpu-mi35x (rocm720, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:21Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-9v5qh",
   "started_at": "2026-12-16T02:06:35Z",
@@ -599,15 +581,22 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T02:58:02Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Nightly Test MI35x ROCm (1-GPU)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
   "failures": [
    {
     "context": "",
-    "error": "\u2717 FAILED: /sglang-checkout/test/registered/kernels/ops/attention/dsv4/test_flydsl_v4nm_decode.py returned exit code -6",
+    "error": "Fatal Python error: Aborted",
     "file": "test/registered/kernels/ops/attention/dsv4/test_flydsl_v4nm_decode.py",
-    "name": "",
+    "last_started": "",
+    "name": "test_decode",
     "retried": false
    }
   ],
@@ -619,8 +608,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-test-1-gpu-mi35x (rocm724, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:23Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-m7tkk",
   "started_at": "2026-12-16T02:06:33Z",
@@ -633,6 +624,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T02:51:30Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -641,6 +638,7 @@
     "context": "",
     "error": "Exception: retry() exceed maximum number of retries.",
     "file": "test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py",
+    "last_started": "",
     "name": "TestQwen38FlashNextFP8AMD.test_gsm8k_accuracy",
     "retried": false
    }
@@ -653,8 +651,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm720, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:25Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-2n7q8",
   "started_at": "2026-12-16T02:07:06Z",
@@ -667,6 +667,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T02:51:08Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -675,6 +681,7 @@
     "context": "",
     "error": "Exception: retry() exceed maximum number of retries.",
     "file": "test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py",
+    "last_started": "",
     "name": "TestQwen38FlashNextFP8AMD.test_gsm8k_accuracy",
     "retried": false
    }
@@ -687,8 +694,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm10, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:27Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-twb5j",
   "started_at": "2026-12-16T02:07:06Z",
@@ -701,6 +710,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T02:43:06Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -709,6 +724,7 @@
     "context": "",
     "error": "Exception: retry() exceed maximum number of retries.",
     "file": "test/registered/amd/accuracy/test_qwen38_flash_next_fp8_eval.py",
+    "last_started": "",
     "name": "TestQwen38FlashNextFP8AMD.test_gsm8k_accuracy",
     "retried": false
    }
@@ -721,8 +737,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm724, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:31Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-jzqpw",
   "started_at": "2026-12-16T02:06:27Z",
@@ -735,6 +753,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:44:38Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Accuracy Test ROCm (8-GPU Kimi-K2.6)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -743,6 +767,7 @@
     "context": "",
     "error": "\u2717 TIMEOUT: /sglang-checkout/test/registered/amd/accuracy/mi30x/test_kimi_k26_eval_amd.py after 3600 seconds",
     "file": "test/registered/amd/accuracy/mi30x/test_kimi_k26_eval_amd.py",
+    "last_started": "",
     "name": "",
     "retried": false
    }
@@ -755,8 +780,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-8-gpu-kimi-k26 (rocm10, linux-mi300-8gpu-sglang)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:35Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-8gpu-sglang-runner-mx6wj",
   "started_at": "2026-12-16T02:06:27Z",
@@ -769,6 +796,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:19:58Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Nightly Unit Test ROCm (1-GPU)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -777,6 +810,7 @@
     "context": "",
     "error": "Exception: retry() exceed maximum number of retries.",
     "file": "test/registered/basic_perf/test_score_api.py",
+    "last_started": "",
     "name": "TestScoreAPI.test_score_api_batch_scaling",
     "retried": false
    }
@@ -789,8 +823,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-test-1-gpu-unit (rocm720, linux-mi300-1gpu-sglang) part 1",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:39Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-1gpu-sglang-runner-smxls",
   "started_at": "2026-12-16T02:06:28Z",
@@ -803,6 +839,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:49:46Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Accuracy Test ROCm (8-GPU Kimi-K2.6)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -811,6 +853,7 @@
     "context": "",
     "error": "\u2717 TIMEOUT: /sglang-checkout/test/registered/amd/accuracy/mi30x/test_kimi_k26_eval_amd.py after 3600 seconds",
     "file": "test/registered/amd/accuracy/mi30x/test_kimi_k26_eval_amd.py",
+    "last_started": "",
     "name": "",
     "retried": false
    }
@@ -823,8 +866,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-8-gpu-kimi-k26 (rocm724, linux-mi300-8gpu-sglang)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:41Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-8gpu-sglang-runner-dsjll",
   "started_at": "2026-12-16T02:06:28Z",
@@ -837,6 +882,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:48:26Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Accuracy Test ROCm (8-GPU Kimi-K2.6)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -845,6 +896,7 @@
     "context": "",
     "error": "\u2717 TIMEOUT: /sglang-checkout/test/registered/amd/accuracy/mi30x/test_kimi_k26_eval_amd.py after 3600 seconds",
     "file": "test/registered/amd/accuracy/mi30x/test_kimi_k26_eval_amd.py",
+    "last_started": "",
     "name": "",
     "retried": false
    }
@@ -857,8 +909,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-8-gpu-kimi-k26 (rocm720, linux-mi300-8gpu-sglang)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:43Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-8gpu-sglang-runner-h97pw",
   "started_at": "2026-12-16T02:06:28Z",
@@ -871,6 +925,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T04:13:00Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Accuracy Test ROCm (8-GPU)"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -879,6 +939,7 @@
     "context": "",
     "error": "\u2717 TIMEOUT: /sglang-checkout/test/registered/amd/test_moriep_small.py after 3600 seconds",
     "file": "test/registered/amd/test_moriep_small.py",
+    "last_started": "TestPureDP.test_gsm8k",
     "name": "",
     "retried": false
    }
@@ -891,8 +952,10 @@
   ],
   "missing": 0,
   "name": "Nightly AMD (all ROCm versions) / nightly-8-gpu (rocm724, linux-mi300-8gpu-sglang)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:47Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-8gpu-sglang-runner-c48g2",
   "started_at": "2026-12-16T02:06:28Z",
@@ -1253,6 +1316,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T02:58:18Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -1261,6 +1330,7 @@
     "context": "",
     "error": "Exception: retry() exceed maximum number of retries.",
     "file": "test/registered/kernels/ops/communication/test_amd_custom_allreduce_expandable_segments.py",
+    "last_started": "",
     "name": "TestCustomAllreduceExpandableSegments.test_deterministic",
     "retried": false
    }
@@ -1273,8 +1343,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-sgl-kernel-unit-test-2-gpu-amd (rocm724, linux-mi300-2gpu-sglang)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:50Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-2gpu-sglang-runner-rzdnn",
   "started_at": "2026-12-16T02:13:34Z",
@@ -1287,6 +1359,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:00:24Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -1295,14 +1373,8 @@
     "context": "",
     "error": "Exception: retry() exceed maximum number of retries.",
     "file": "test/registered/kernels/ops/communication/test_amd_custom_allreduce_expandable_segments.py",
+    "last_started": "",
     "name": "TestCustomAllreduceExpandableSegments.test_deterministic",
-    "retried": false
-   },
-   {
-    "context": "",
-    "error": "the process was killed (exit code 255)",
-    "file": "test/registered/kernels/ops/communication/test_amd_deterministic_custom_allreduce.py",
-    "name": "",
     "retried": false
    }
   ],
@@ -1314,8 +1386,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-sgl-kernel-unit-test-2-gpu-amd (rocm720, linux-mi300-2gpu-sglang)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:52Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-2gpu-sglang-runner-fjp6c",
   "started_at": "2026-12-16T02:12:32Z",
@@ -1476,6 +1550,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:10:34Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -1484,6 +1564,7 @@
     "context": "",
     "error": "AssertionError: [aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so",
     "file": "test/registered/kernels/ops/kvcache/test_hicache_page_first_write_back.py",
+    "last_started": "",
     "name": "test_hip_batch_copy_runtime_rejection",
     "retried": false
    }
@@ -1496,8 +1577,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-jit-kernel-unit-test-amd (rocm724, linux-mi300-1gpu-sglang, 2)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:56Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-1gpu-sglang-runner-n4tt5",
   "started_at": "2026-12-16T02:06:46Z",
@@ -1510,6 +1593,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:23:56Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -1518,6 +1607,7 @@
     "context": "",
     "error": "step 'Run JIT kernel unit tests' timed out after 30 minutes",
     "file": "test/registered/kernels/ops/elementwise/test_add_constant.py",
+    "last_started": "test_add_constant[1024-4097]",
     "name": "",
     "retried": false
    }
@@ -1530,8 +1620,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-jit-kernel-unit-test-amd (rocm10, linux-mi300-1gpu-sglang, 1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:51:58Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-1gpu-sglang-runner-bt8g8",
   "started_at": "2026-12-16T02:06:46Z",
@@ -1544,6 +1636,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:21:12Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -1552,6 +1650,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-1]",
     "retried": false
    },
@@ -1559,6 +1658,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-3]",
     "retried": false
    },
@@ -1566,6 +1666,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-8]",
     "retried": false
    },
@@ -1573,6 +1674,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-128]",
     "retried": false
    },
@@ -1580,6 +1682,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-1]",
     "retried": false
    },
@@ -1587,6 +1690,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-3]",
     "retried": false
    },
@@ -1594,6 +1698,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-8]",
     "retried": false
    },
@@ -1601,6 +1706,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-128]",
     "retried": false
    },
@@ -1608,6 +1714,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-1]",
     "retried": false
    },
@@ -1615,6 +1722,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-3]",
     "retried": false
    },
@@ -1622,6 +1730,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-8]",
     "retried": false
    },
@@ -1629,6 +1738,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-128]",
     "retried": false
    },
@@ -1636,6 +1746,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-1]",
     "retried": false
    },
@@ -1643,6 +1754,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-3]",
     "retried": false
    },
@@ -1650,6 +1762,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-8]",
     "retried": false
    },
@@ -1657,6 +1770,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-128]",
     "retried": false
    },
@@ -1664,6 +1778,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-1]",
     "retried": false
    },
@@ -1671,6 +1786,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-3]",
     "retried": false
    },
@@ -1678,6 +1794,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-8]",
     "retried": false
    },
@@ -1685,6 +1802,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-128]",
     "retried": false
    },
@@ -1692,6 +1810,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-1]",
     "retried": false
    },
@@ -1699,6 +1818,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-3]",
     "retried": false
    },
@@ -1706,6 +1826,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-8]",
     "retried": false
    },
@@ -1713,6 +1834,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-128]",
     "retried": false
    },
@@ -1720,6 +1842,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-1]",
     "retried": false
    },
@@ -1727,6 +1850,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-3]",
     "retried": false
    },
@@ -1734,6 +1858,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-8]",
     "retried": false
    },
@@ -1741,6 +1866,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-128]",
     "retried": false
    },
@@ -1748,6 +1874,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-1]",
     "retried": false
    },
@@ -1755,6 +1882,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-3]",
     "retried": false
    },
@@ -1762,6 +1890,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-8]",
     "retried": false
    },
@@ -1769,6 +1898,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-128]",
     "retried": false
    },
@@ -1776,6 +1906,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-1]",
     "retried": false
    },
@@ -1783,6 +1914,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-3]",
     "retried": false
    },
@@ -1790,6 +1922,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-8]",
     "retried": false
    },
@@ -1797,6 +1930,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-128]",
     "retried": false
    },
@@ -1804,6 +1938,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-1]",
     "retried": false
    },
@@ -1811,6 +1946,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-3]",
     "retried": false
    },
@@ -1818,6 +1954,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-8]",
     "retried": false
    },
@@ -1825,6 +1962,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-128]",
     "retried": false
    },
@@ -1832,6 +1970,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-1]",
     "retried": false
    },
@@ -1839,6 +1978,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-3]",
     "retried": false
    },
@@ -1846,6 +1986,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-8]",
     "retried": false
    },
@@ -1853,6 +1994,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-128]",
     "retried": false
    },
@@ -1860,6 +2002,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-1]",
     "retried": false
    },
@@ -1867,6 +2010,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-3]",
     "retried": false
    },
@@ -1874,6 +2018,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-8]",
     "retried": false
    },
@@ -1881,6 +2026,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-128]",
     "retried": false
    },
@@ -1888,6 +2034,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-1-1]",
     "retried": false
    },
@@ -1895,6 +2042,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-1-9]",
     "retried": false
    },
@@ -1902,6 +2050,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-1-128]",
     "retried": false
    },
@@ -1909,6 +2058,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-2-1]",
     "retried": false
    },
@@ -1916,6 +2066,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-2-9]",
     "retried": false
    },
@@ -1923,6 +2074,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-2-128]",
     "retried": false
    },
@@ -1930,6 +2082,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-3-1]",
     "retried": false
    },
@@ -1937,6 +2090,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-3-9]",
     "retried": false
    },
@@ -1944,6 +2098,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-3-128]",
     "retried": false
    },
@@ -1951,6 +2106,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-4-1]",
     "retried": false
    },
@@ -1958,6 +2114,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-4-9]",
     "retried": false
    },
@@ -1965,6 +2122,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-4-128]",
     "retried": false
    },
@@ -1972,6 +2130,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-1-1]",
     "retried": false
    },
@@ -1979,6 +2138,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-1-9]",
     "retried": false
    },
@@ -1986,6 +2146,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-1-128]",
     "retried": false
    },
@@ -1993,6 +2154,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-2-1]",
     "retried": false
    },
@@ -2000,6 +2162,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-2-9]",
     "retried": false
    },
@@ -2007,6 +2170,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-2-128]",
     "retried": false
    },
@@ -2014,6 +2178,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-3-1]",
     "retried": false
    },
@@ -2021,6 +2186,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-3-9]",
     "retried": false
    },
@@ -2028,6 +2194,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-3-128]",
     "retried": false
    },
@@ -2035,6 +2202,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-4-1]",
     "retried": false
    },
@@ -2042,6 +2210,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-4-9]",
     "retried": false
    },
@@ -2049,6 +2218,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-4-128]",
     "retried": false
    },
@@ -2056,6 +2226,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-1-1]",
     "retried": false
    },
@@ -2063,6 +2234,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-1-9]",
     "retried": false
    },
@@ -2070,6 +2242,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-1-128]",
     "retried": false
    },
@@ -2077,6 +2250,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-2-1]",
     "retried": false
    },
@@ -2084,6 +2258,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-2-9]",
     "retried": false
    },
@@ -2091,6 +2266,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-2-128]",
     "retried": false
    },
@@ -2098,6 +2274,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-3-1]",
     "retried": false
    },
@@ -2105,6 +2282,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-3-9]",
     "retried": false
    },
@@ -2112,6 +2290,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-3-128]",
     "retried": false
    },
@@ -2119,6 +2298,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-4-1]",
     "retried": false
    },
@@ -2126,6 +2306,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-4-9]",
     "retried": false
    },
@@ -2133,6 +2314,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-4-128]",
     "retried": false
    },
@@ -2140,6 +2322,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-1-1]",
     "retried": false
    },
@@ -2147,6 +2330,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-1-9]",
     "retried": false
    },
@@ -2154,6 +2338,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-1-128]",
     "retried": false
    },
@@ -2161,6 +2346,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-2-1]",
     "retried": false
    },
@@ -2168,6 +2354,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-2-9]",
     "retried": false
    },
@@ -2175,6 +2362,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-2-128]",
     "retried": false
    },
@@ -2182,6 +2370,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-3-1]",
     "retried": false
    },
@@ -2189,6 +2378,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-3-9]",
     "retried": false
    },
@@ -2196,6 +2386,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-3-128]",
     "retried": false
    },
@@ -2203,6 +2394,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-4-1]",
     "retried": false
    },
@@ -2210,6 +2402,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-4-9]",
     "retried": false
    },
@@ -2217,6 +2410,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-4-128]",
     "retried": false
    },
@@ -2224,6 +2418,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-1-1]",
     "retried": false
    },
@@ -2231,6 +2426,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-1-9]",
     "retried": false
    },
@@ -2238,6 +2434,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-1-128]",
     "retried": false
    },
@@ -2245,6 +2442,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-2-1]",
     "retried": false
    },
@@ -2252,6 +2450,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-2-9]",
     "retried": false
    },
@@ -2259,6 +2458,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-2-128]",
     "retried": false
    },
@@ -2266,6 +2466,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-3-1]",
     "retried": false
    },
@@ -2273,6 +2474,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-3-9]",
     "retried": false
    },
@@ -2280,6 +2482,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-3-128]",
     "retried": false
    },
@@ -2287,6 +2490,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-4-1]",
     "retried": false
    },
@@ -2294,6 +2498,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-4-9]",
     "retried": false
    },
@@ -2301,6 +2506,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-4-128]",
     "retried": false
    },
@@ -2308,6 +2514,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-1-1]",
     "retried": false
    },
@@ -2315,6 +2522,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-1-9]",
     "retried": false
    },
@@ -2322,6 +2530,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-1-128]",
     "retried": false
    },
@@ -2329,6 +2538,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-2-1]",
     "retried": false
    },
@@ -2336,6 +2546,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-2-9]",
     "retried": false
    },
@@ -2343,6 +2554,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-2-128]",
     "retried": false
    },
@@ -2350,6 +2562,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-3-1]",
     "retried": false
    },
@@ -2357,6 +2570,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-3-9]",
     "retried": false
    },
@@ -2364,6 +2578,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-3-128]",
     "retried": false
    },
@@ -2371,6 +2586,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-4-1]",
     "retried": false
    },
@@ -2378,6 +2594,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-4-9]",
     "retried": false
    },
@@ -2385,6 +2602,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-4-128]",
     "retried": false
    },
@@ -2392,6 +2610,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-1-1]",
     "retried": false
    },
@@ -2399,6 +2618,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-1-9]",
     "retried": false
    },
@@ -2406,6 +2626,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-1-128]",
     "retried": false
    },
@@ -2413,6 +2634,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-2-1]",
     "retried": false
    },
@@ -2420,6 +2642,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-2-9]",
     "retried": false
    },
@@ -2427,6 +2650,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-2-128]",
     "retried": false
    },
@@ -2434,6 +2658,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-3-1]",
     "retried": false
    },
@@ -2441,6 +2666,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-3-9]",
     "retried": false
    },
@@ -2448,6 +2674,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-3-128]",
     "retried": false
    },
@@ -2455,6 +2682,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-4-1]",
     "retried": false
    },
@@ -2462,6 +2690,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-4-9]",
     "retried": false
    },
@@ -2469,6 +2698,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-4-128]",
     "retried": false
    },
@@ -2476,6 +2706,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-1-1]",
     "retried": false
    },
@@ -2483,6 +2714,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-1-9]",
     "retried": false
    },
@@ -2490,6 +2722,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-1-128]",
     "retried": false
    },
@@ -2497,6 +2730,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-2-1]",
     "retried": false
    },
@@ -2504,6 +2738,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-2-9]",
     "retried": false
    },
@@ -2511,6 +2746,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-2-128]",
     "retried": false
    },
@@ -2518,6 +2754,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-3-1]",
     "retried": false
    },
@@ -2525,6 +2762,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-3-9]",
     "retried": false
    },
@@ -2532,6 +2770,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-3-128]",
     "retried": false
    },
@@ -2539,6 +2778,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-4-1]",
     "retried": false
    },
@@ -2546,6 +2786,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-4-9]",
     "retried": false
    },
@@ -2553,6 +2794,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-4-128]",
     "retried": false
    },
@@ -2560,6 +2802,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion_writes_only_visible_pages[1]",
     "retried": false
    },
@@ -2567,6 +2810,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion_writes_only_visible_pages[4]",
     "retried": false
    },
@@ -2574,6 +2818,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_nonconsecutive_writes_keep_slot_matching",
     "retried": false
    }
@@ -2586,8 +2831,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-jit-kernel-unit-test-amd (rocm724, linux-mi300-1gpu-sglang, 1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:52:02Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-1gpu-sglang-runner-9rvgq",
   "started_at": "2026-12-16T02:06:46Z",
@@ -2644,6 +2891,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:01:43Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -2652,6 +2905,7 @@
     "context": "",
     "error": "AssertionError: Tensor-likes are not equal!",
     "file": "test/registered/kernels/ops/attention/test_iquest_q1_learned_sink.py",
+    "last_started": "",
     "name": "TestIQuestQ1LearnedSink.test_torch_compile_fullgraph_preserves_outputs",
     "retried": false
    }
@@ -2664,8 +2918,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-jit-kernel-unit-test-amd (rocm720, linux-mi300-1gpu-sglang, 0)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:52:05Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-1gpu-sglang-runner-r4sfd",
   "started_at": "2026-12-16T02:06:46Z",
@@ -2678,6 +2934,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:15:12Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -2686,6 +2948,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/diffusion/test_modulate.py",
+    "last_started": "",
     "name": "test_ltx2_ada_values9[True-table_dtype0-1-1-4096]",
     "retried": false
    },
@@ -2693,6 +2956,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/diffusion/test_modulate.py",
+    "last_started": "",
     "name": "test_ltx2_ada_values9[True-table_dtype0-2-3-2048]",
     "retried": false
    },
@@ -2700,6 +2964,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/diffusion/test_modulate.py",
+    "last_started": "",
     "name": "test_ltx2_ada_values9[True-table_dtype1-1-1-4096]",
     "retried": false
    },
@@ -2707,6 +2972,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/diffusion/test_modulate.py",
+    "last_started": "",
     "name": "test_ltx2_ada_values9[True-table_dtype1-2-3-2048]",
     "retried": false
    },
@@ -2714,6 +2980,7 @@
     "context": "",
     "error": "AssertionError: [aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so",
     "file": "test/registered/kernels/ops/kvcache/test_hicache_page_first_write_back.py",
+    "last_started": "",
     "name": "test_hip_batch_copy_runtime_rejection",
     "retried": false
    },
@@ -2721,6 +2988,7 @@
     "context": "",
     "error": "AttributeError: 'TestGetNewPrebuiltBatchChecksum' object has no attribute 'enterContext'",
     "file": "test/registered/unit/disaggregation/test_kv_checksum.py",
+    "last_started": "",
     "name": "TestGetNewPrebuiltBatchChecksum.test_backend_can_skip_incomparable_checksum",
     "retried": false
    }
@@ -2733,8 +3001,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-jit-kernel-unit-test-amd (rocm720, linux-mi300-1gpu-sglang, 2)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:52:07Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-1gpu-sglang-runner-c8zxg",
   "started_at": "2026-12-16T02:06:46Z",
@@ -2747,6 +3017,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:15:28Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -2755,6 +3031,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-1]",
     "retried": false
    },
@@ -2762,6 +3039,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-3]",
     "retried": false
    },
@@ -2769,6 +3047,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-8]",
     "retried": false
    },
@@ -2776,6 +3055,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-128]",
     "retried": false
    },
@@ -2783,6 +3063,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-1]",
     "retried": false
    },
@@ -2790,6 +3071,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-3]",
     "retried": false
    },
@@ -2797,6 +3079,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-8]",
     "retried": false
    },
@@ -2804,6 +3087,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-128]",
     "retried": false
    },
@@ -2811,6 +3095,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-1]",
     "retried": false
    },
@@ -2818,6 +3103,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-3]",
     "retried": false
    },
@@ -2825,6 +3111,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-8]",
     "retried": false
    },
@@ -2832,6 +3119,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-128]",
     "retried": false
    },
@@ -2839,6 +3127,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-1]",
     "retried": false
    },
@@ -2846,6 +3135,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-3]",
     "retried": false
    },
@@ -2853,6 +3143,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-8]",
     "retried": false
    },
@@ -2860,6 +3151,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-128]",
     "retried": false
    },
@@ -2867,6 +3159,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-1]",
     "retried": false
    },
@@ -2874,6 +3167,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-3]",
     "retried": false
    },
@@ -2881,6 +3175,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-8]",
     "retried": false
    },
@@ -2888,6 +3183,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-128]",
     "retried": false
    },
@@ -2895,6 +3191,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-1]",
     "retried": false
    },
@@ -2902,6 +3199,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-3]",
     "retried": false
    },
@@ -2909,6 +3207,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-8]",
     "retried": false
    },
@@ -2916,6 +3215,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-128]",
     "retried": false
    },
@@ -2923,6 +3223,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-1]",
     "retried": false
    },
@@ -2930,6 +3231,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-3]",
     "retried": false
    },
@@ -2937,6 +3239,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-8]",
     "retried": false
    },
@@ -2944,6 +3247,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-128]",
     "retried": false
    },
@@ -2951,6 +3255,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-1]",
     "retried": false
    },
@@ -2958,6 +3263,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-3]",
     "retried": false
    },
@@ -2965,6 +3271,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-8]",
     "retried": false
    },
@@ -2972,6 +3279,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-128]",
     "retried": false
    },
@@ -2979,6 +3287,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-1]",
     "retried": false
    },
@@ -2986,6 +3295,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-3]",
     "retried": false
    },
@@ -2993,6 +3303,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-8]",
     "retried": false
    },
@@ -3000,6 +3311,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-128]",
     "retried": false
    },
@@ -3007,6 +3319,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-1]",
     "retried": false
    },
@@ -3014,6 +3327,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-3]",
     "retried": false
    },
@@ -3021,6 +3335,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-8]",
     "retried": false
    },
@@ -3028,6 +3343,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-128]",
     "retried": false
    },
@@ -3035,6 +3351,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-1]",
     "retried": false
    },
@@ -3042,6 +3359,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-3]",
     "retried": false
    },
@@ -3049,6 +3367,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-8]",
     "retried": false
    },
@@ -3056,6 +3375,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-128]",
     "retried": false
    },
@@ -3063,6 +3383,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-1]",
     "retried": false
    },
@@ -3070,6 +3391,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-3]",
     "retried": false
    },
@@ -3077,6 +3399,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-8]",
     "retried": false
    },
@@ -3084,6 +3407,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-128]",
     "retried": false
    },
@@ -3091,6 +3415,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-1-1]",
     "retried": false
    },
@@ -3098,6 +3423,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-1-9]",
     "retried": false
    },
@@ -3105,6 +3431,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-1-128]",
     "retried": false
    },
@@ -3112,6 +3439,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-2-1]",
     "retried": false
    },
@@ -3119,6 +3447,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-2-9]",
     "retried": false
    },
@@ -3126,6 +3455,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-2-128]",
     "retried": false
    },
@@ -3133,6 +3463,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-3-1]",
     "retried": false
    },
@@ -3140,6 +3471,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-3-9]",
     "retried": false
    },
@@ -3147,6 +3479,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-3-128]",
     "retried": false
    },
@@ -3154,6 +3487,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-4-1]",
     "retried": false
    },
@@ -3161,6 +3495,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-4-9]",
     "retried": false
    },
@@ -3168,6 +3503,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype0-4-128]",
     "retried": false
    },
@@ -3175,6 +3511,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-1-1]",
     "retried": false
    },
@@ -3182,6 +3519,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-1-9]",
     "retried": false
    },
@@ -3189,6 +3527,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-1-128]",
     "retried": false
    },
@@ -3196,6 +3535,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-2-1]",
     "retried": false
    },
@@ -3203,6 +3543,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-2-9]",
     "retried": false
    },
@@ -3210,6 +3551,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-2-128]",
     "retried": false
    },
@@ -3217,6 +3559,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-3-1]",
     "retried": false
    },
@@ -3224,6 +3567,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-3-9]",
     "retried": false
    },
@@ -3231,6 +3575,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-3-128]",
     "retried": false
    },
@@ -3238,6 +3583,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-4-1]",
     "retried": false
    },
@@ -3245,6 +3591,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-4-9]",
     "retried": false
    },
@@ -3252,6 +3599,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-False-dtype1-4-128]",
     "retried": false
    },
@@ -3259,6 +3607,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-1-1]",
     "retried": false
    },
@@ -3266,6 +3615,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-1-9]",
     "retried": false
    },
@@ -3273,6 +3623,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-1-128]",
     "retried": false
    },
@@ -3280,6 +3631,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-2-1]",
     "retried": false
    },
@@ -3287,6 +3639,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-2-9]",
     "retried": false
    },
@@ -3294,6 +3647,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-2-128]",
     "retried": false
    },
@@ -3301,6 +3655,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-3-1]",
     "retried": false
    },
@@ -3308,6 +3663,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-3-9]",
     "retried": false
    },
@@ -3315,6 +3671,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-3-128]",
     "retried": false
    },
@@ -3322,6 +3679,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-4-1]",
     "retried": false
    },
@@ -3329,6 +3687,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-4-9]",
     "retried": false
    },
@@ -3336,6 +3695,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype0-4-128]",
     "retried": false
    },
@@ -3343,6 +3703,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-1-1]",
     "retried": false
    },
@@ -3350,6 +3711,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-1-9]",
     "retried": false
    },
@@ -3357,6 +3719,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-1-128]",
     "retried": false
    },
@@ -3364,6 +3727,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-2-1]",
     "retried": false
    },
@@ -3371,6 +3735,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-2-9]",
     "retried": false
    },
@@ -3378,6 +3743,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-2-128]",
     "retried": false
    },
@@ -3385,6 +3751,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-3-1]",
     "retried": false
    },
@@ -3392,6 +3759,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-3-9]",
     "retried": false
    },
@@ -3399,6 +3767,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-3-128]",
     "retried": false
    },
@@ -3406,6 +3775,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-4-1]",
     "retried": false
    },
@@ -3413,6 +3783,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-4-9]",
     "retried": false
    },
@@ -3420,6 +3791,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[False-True-dtype1-4-128]",
     "retried": false
    },
@@ -3427,6 +3799,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-1-1]",
     "retried": false
    },
@@ -3434,6 +3807,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-1-9]",
     "retried": false
    },
@@ -3441,6 +3815,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-1-128]",
     "retried": false
    },
@@ -3448,6 +3823,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-2-1]",
     "retried": false
    },
@@ -3455,6 +3831,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-2-9]",
     "retried": false
    },
@@ -3462,6 +3839,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-2-128]",
     "retried": false
    },
@@ -3469,6 +3847,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-3-1]",
     "retried": false
    },
@@ -3476,6 +3855,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-3-9]",
     "retried": false
    },
@@ -3483,6 +3863,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-3-128]",
     "retried": false
    },
@@ -3490,6 +3871,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-4-1]",
     "retried": false
    },
@@ -3497,6 +3879,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-4-9]",
     "retried": false
    },
@@ -3504,6 +3887,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype0-4-128]",
     "retried": false
    },
@@ -3511,6 +3895,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-1-1]",
     "retried": false
    },
@@ -3518,6 +3903,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-1-9]",
     "retried": false
    },
@@ -3525,6 +3911,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-1-128]",
     "retried": false
    },
@@ -3532,6 +3919,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-2-1]",
     "retried": false
    },
@@ -3539,6 +3927,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-2-9]",
     "retried": false
    },
@@ -3546,6 +3935,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-2-128]",
     "retried": false
    },
@@ -3553,6 +3943,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-3-1]",
     "retried": false
    },
@@ -3560,6 +3951,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-3-9]",
     "retried": false
    },
@@ -3567,6 +3959,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-3-128]",
     "retried": false
    },
@@ -3574,6 +3967,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-4-1]",
     "retried": false
    },
@@ -3581,6 +3975,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-4-9]",
     "retried": false
    },
@@ -3588,6 +3983,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-False-dtype1-4-128]",
     "retried": false
    },
@@ -3595,6 +3991,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-1-1]",
     "retried": false
    },
@@ -3602,6 +3999,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-1-9]",
     "retried": false
    },
@@ -3609,6 +4007,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-1-128]",
     "retried": false
    },
@@ -3616,6 +4015,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-2-1]",
     "retried": false
    },
@@ -3623,6 +4023,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-2-9]",
     "retried": false
    },
@@ -3630,6 +4031,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-2-128]",
     "retried": false
    },
@@ -3637,6 +4039,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-3-1]",
     "retried": false
    },
@@ -3644,6 +4047,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-3-9]",
     "retried": false
    },
@@ -3651,6 +4055,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-3-128]",
     "retried": false
    },
@@ -3658,6 +4063,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-4-1]",
     "retried": false
    },
@@ -3665,6 +4071,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-4-9]",
     "retried": false
    },
@@ -3672,6 +4079,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype0-4-128]",
     "retried": false
    },
@@ -3679,6 +4087,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-1-1]",
     "retried": false
    },
@@ -3686,6 +4095,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-1-9]",
     "retried": false
    },
@@ -3693,6 +4103,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-1-128]",
     "retried": false
    },
@@ -3700,6 +4111,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-2-1]",
     "retried": false
    },
@@ -3707,6 +4119,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-2-9]",
     "retried": false
    },
@@ -3714,6 +4127,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-2-128]",
     "retried": false
    },
@@ -3721,6 +4135,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-3-1]",
     "retried": false
    },
@@ -3728,6 +4143,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-3-9]",
     "retried": false
    },
@@ -3735,6 +4151,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-3-128]",
     "retried": false
    },
@@ -3742,6 +4159,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-4-1]",
     "retried": false
    },
@@ -3749,6 +4167,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-4-9]",
     "retried": false
    },
@@ -3756,6 +4175,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion[True-True-dtype1-4-128]",
     "retried": false
    },
@@ -3763,6 +4183,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion_writes_only_visible_pages[1]",
     "retried": false
    },
@@ -3770,6 +4191,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_fused_block_expansion_writes_only_visible_pages[4]",
     "retried": false
    },
@@ -3777,6 +4199,7 @@
     "context": "",
     "error": "RuntimeError: PassManager::run failed",
     "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
     "name": "test_nonconsecutive_writes_keep_slot_matching",
     "retried": false
    }
@@ -3789,8 +4212,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-a-jit-kernel-unit-test-amd (rocm720, linux-mi300-1gpu-sglang, 1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:52:10Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-1gpu-sglang-runner-wqg4j",
   "started_at": "2026-12-16T02:06:46Z",
@@ -4373,14 +4798,21 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:43:32Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
   "failures": [
    {
     "context": "",
-    "error": "\u2717 FAILED: /sglang-checkout/test/registered/e2e/dsv4/test_dsv4_unified_fp8_decode.py returned exit code -6",
+    "error": "python3: /llvm-project/mlir_install/include/mlir/Bindings/Python/IRCore.h:534: mlir::python::mlir::PyMlirContext::ErrorCapture::~ErrorCapture(): Assertion `errors.empty() && \"unhandled captured errors\"' failed.",
     "file": "test/registered/e2e/dsv4/test_dsv4_unified_fp8_decode.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
@@ -4388,6 +4820,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-2-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4395,6 +4828,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-2-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4402,6 +4836,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-4-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4409,6 +4844,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-4-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4416,6 +4852,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-2-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4423,6 +4860,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-2-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4430,6 +4868,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-4-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4437,6 +4876,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-4-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    }
@@ -4449,8 +4889,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-b-test-1-gpu-small-amd-mi35x (rocm10, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:52:13Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-7mvhd",
   "started_at": "2026-12-16T02:07:07Z",
@@ -4463,14 +4905,21 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:39:17Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
   "failures": [
    {
     "context": "",
-    "error": "\u2717 FAILED: /sglang-checkout/test/registered/e2e/dsv4/test_dsv4_unified_fp8_decode.py returned exit code -6",
+    "error": "python3: /llvm-project/mlir_install/include/mlir/Bindings/Python/IRCore.h:534: mlir::python::mlir::PyMlirContext::ErrorCapture::~ErrorCapture(): Assertion `errors.empty() && \"unhandled captured errors\"' failed.",
     "file": "test/registered/e2e/dsv4/test_dsv4_unified_fp8_decode.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
@@ -4478,62 +4927,71 @@
     "context": "",
     "error": "AssertionError: replayssm_rawv",
     "file": "test/registered/kernels/ops/attention/test_fused_kda_conv_recurrent_verify.py",
+    "last_started": "",
     "name": "test_gfx950_srt_verify_matches_triton_chain_verify",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-2-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-2-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-4-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-4-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-2-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-2-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-4-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
    {
     "context": "",
-    "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
+    "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-4-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4541,6 +4999,7 @@
     "context": "",
     "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_equal_scores_resolve_to_the_lowest_positions",
     "retried": false
    },
@@ -4548,6 +5007,7 @@
     "context": "",
     "error": "NotImplementedError: \"index_cpu\" not implemented for 'Float8_e4m3fn'",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_rows_past_the_slab_are_repaired",
     "retried": false
    },
@@ -4555,6 +5015,7 @@
     "context": "",
     "error": "AssertionError: False is not true",
     "file": "test/registered/kernels/ops/moe/test_k3_a8w4_moe_gfx950.py",
+    "last_started": "",
     "name": "TestK3A8W4MoeGfx950.test_count_sort_output_bitwise_equal_to_aiter_sort",
     "retried": false
    },
@@ -4562,6 +5023,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/unit/models/test_inkling2_rocm.py",
+    "last_started": "",
     "name": "test_apply_wo_ud_matches_hipblaslt[64]",
     "retried": false
    }
@@ -4574,8 +5036,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-b-test-1-gpu-small-amd-mi35x (rocm720, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:52:17Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-d9fw2",
   "started_at": "2026-12-16T02:07:23Z",
@@ -4588,14 +5052,21 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:41:12Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
   "failures": [
    {
     "context": "",
-    "error": "\u2717 FAILED: /sglang-checkout/test/registered/e2e/dsv4/test_dsv4_unified_fp8_decode.py returned exit code -6",
+    "error": "python3: /llvm-project/mlir_install/include/mlir/Bindings/Python/IRCore.h:534: mlir::python::mlir::PyMlirContext::ErrorCapture::~ErrorCapture(): Assertion `errors.empty() && \"unhandled captured errors\"' failed.",
     "file": "test/registered/e2e/dsv4/test_dsv4_unified_fp8_decode.py",
+    "last_started": "",
     "name": "",
     "retried": false
    },
@@ -4603,6 +5074,7 @@
     "context": "",
     "error": "AssertionError: replayssm_rawv",
     "file": "test/registered/kernels/ops/attention/test_fused_kda_conv_recurrent_verify.py",
+    "last_started": "",
     "name": "test_gfx950_srt_verify_matches_triton_chain_verify",
     "retried": false
    },
@@ -4610,6 +5082,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-2-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4617,6 +5090,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-2-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4624,6 +5098,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-4-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4631,6 +5106,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[causal-4-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4638,6 +5114,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-2-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4645,6 +5122,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-2-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4652,6 +5130,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-4-mfma32x32x64_bkv64_r2_w2_lds3]",
     "retried": false
    },
@@ -4659,6 +5138,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/kernels/ops/attention/test_prefill_filter_topk_hip.py",
+    "last_started": "",
     "name": "test_scores_are_bitwise_flydsl[two-requests-4-mfma32x32x64_bkv64_r2_w4_lds3]",
     "retried": false
    },
@@ -4666,6 +5146,7 @@
     "context": "",
     "error": "AssertionError: False is not true",
     "file": "test/registered/kernels/ops/moe/test_k3_a8w4_moe_gfx950.py",
+    "last_started": "",
     "name": "TestK3A8W4MoeGfx950.test_count_sort_output_bitwise_equal_to_aiter_sort",
     "retried": false
    },
@@ -4673,6 +5154,7 @@
     "context": "",
     "error": "AssertionError: assert False",
     "file": "test/registered/unit/models/test_inkling2_rocm.py",
+    "last_started": "",
     "name": "test_apply_wo_ud_matches_hipblaslt[64]",
     "retried": false
    }
@@ -4685,8 +5167,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / base-b-test-1-gpu-small-amd-mi35x (rocm724, linux-mi35x-gpu-1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-16T22:52:19Z",
   "run_id": 49698534111,
   "runner": "linux-mi35x-gpu-1-runner-ppcz2",
   "started_at": "2026-12-16T02:07:22Z",
