@@ -4,6 +4,37 @@
   "floor": 0
  },
  "incidents": {
+  "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::step Judge": {
+   "commits": [
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T05:20:38Z",
+   "first_seen": "2026-12-17T06:40:41Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "job_level": "step Judge",
+   "jobs": [
+    154068033871
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::step Judge",
+   "last_run_at": "2026-12-17T05:20:38Z",
+   "last_seen": "2026-12-17T06:40:41Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49982887801
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:nightly (glm53)::step Judge": {
    "commits": [
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
@@ -126,6 +157,149 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr266": {
+   "commits": [
+    "6503acd0e460d486ad37104414410e92d24dca66"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T07:18:59Z",
+   "first_seen": "2026-12-17T07:23:53Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154124811728
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr266",
+   "last_run_at": "2026-12-17T07:18:59Z",
+   "last_seen": "2026-12-17T07:23:53Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49999596773
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr292": {
+   "commits": [
+    "07ef74af6f21420c02ced771e452839f8cf722df"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T09:17:39Z",
+   "first_seen": "2026-12-17T09:25:20Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154191610771
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr292",
+   "last_run_at": "2026-12-17T09:17:39Z",
+   "last_seen": "2026-12-17T09:25:20Z",
+   "name": "",
+   "pr": 292,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50018890001
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr266": {
+   "commits": [
+    "6503acd0e460d486ad37104414410e92d24dca66"
+   ],
+   "context": "",
+   "errors": [
+    "The operation was canceled."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T07:18:59Z",
+   "first_seen": "2026-12-17T07:23:53Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "job_level": "cancelled",
+   "jobs": [
+    154122728836
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr266",
+   "last_run_at": "2026-12-17T07:18:59Z",
+   "last_seen": "2026-12-17T07:23:53Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49999596773
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr292": {
+   "commits": [
+    "07ef74af6f21420c02ced771e452839f8cf722df"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T09:17:39Z",
+   "first_seen": "2026-12-17T09:25:20Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154187257437
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr292",
+   "last_run_at": "2026-12-17T09:17:39Z",
+   "last_seen": "2026-12-17T09:25:20Z",
+   "name": "",
+   "pr": 292,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50018890001
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:02:16Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "job_level": "step Judge",
+   "jobs": [
+    154111659945
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:02:16Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr28": {
    "commits": [
     "11d76c15130f9d42ce39727d02f7723e2db35d53"
@@ -219,6 +393,33 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:test (glm52_mxfp4)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:00Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154111660029
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (glm52_mxfp4)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:00Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:test (glm52_mxfp4)::step Judge #pr292": {
    "commits": [
     "28d3517c1b8cdc9b1e12e07cbf400ebd447ab6b8"
@@ -250,6 +451,33 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:test (glm53)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:00Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154111659990
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (glm53)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:00Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:test (glm53)::step Judge #pr292": {
    "commits": [
     "28d3517c1b8cdc9b1e12e07cbf400ebd447ab6b8"
@@ -276,6 +504,234 @@
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49735597733
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (glm53_flash)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:00Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154111659955
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (glm53_flash)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:00Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr266": {
+   "commits": [
+    "928c51a4996d1b8a66614b919b6567c36192e715"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T07:23:36Z",
+   "first_seen": "2026-12-17T10:02:50Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "job_level": "step Judge",
+   "jobs": [
+    154133236385
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr266",
+   "last_run_at": "2026-12-17T07:23:36Z",
+   "last_seen": "2026-12-17T10:02:50Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50000297956
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr292": {
+   "commits": [
+    "9037ac01d7a998d4d6ecd15740bc4ccd6835a25f"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T09:25:19Z",
+   "first_seen": "2026-12-17T12:18:58Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "job_level": "step Judge",
+   "jobs": [
+    154294950865
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr292",
+   "last_run_at": "2026-12-17T09:25:19Z",
+   "last_seen": "2026-12-17T12:18:58Z",
+   "name": "",
+   "pr": 292,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50020255333
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (glm53_mxfp4_tp2)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:00Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154111660067
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (glm53_mxfp4_tp2)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:00Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (kimi_k31)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:00Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154111659984
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (kimi_k31)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:00Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (muse_spark)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [
+    "The operation was canceled."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "job_level": "cancelled",
+   "jobs": [
+    154111659957
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (muse_spark)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:15Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen35_a17b_fp8)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:00Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154111660002
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen35_a17b_fp8)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:00Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::cancelled #pr266": {
+   "commits": [
+    "a4fe385225e2aab9bd36a31b5323aabdec24644a"
+   ],
+   "context": "",
+   "errors": [],
+   "file": "",
+   "first_run_at": "2026-12-17T06:31:44Z",
+   "first_seen": "2026-12-17T07:19:00Z",
+   "images": [],
+   "job_level": "cancelled",
+   "jobs": [
+    154111660019
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::cancelled #pr266",
+   "last_run_at": "2026-12-17T06:31:44Z",
+   "last_seen": "2026-12-17T07:19:00Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49992735204
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -493,6 +949,37 @@
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49778934880
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr266": {
+   "commits": [
+    "928c51a4996d1b8a66614b919b6567c36192e715"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T07:23:36Z",
+   "first_seen": "2026-12-17T10:11:37Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "job_level": "step Judge",
+   "jobs": [
+    154133236323
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr266",
+   "last_run_at": "2026-12-17T07:23:36Z",
+   "last_seen": "2026-12-17T10:11:37Z",
+   "name": "",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50000297956
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1004,6 +1491,36 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens #pr266": {
+   "commits": [
+    "928c51a4996d1b8a66614b919b6567c36192e715"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/e2e/test_glm53_server.py",
+   "first_run_at": "2026-12-17T07:23:36Z",
+   "first_seen": "2026-12-17T11:54:44Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+   ],
+   "jobs": [
+    154133236350
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens #pr266",
+   "last_run_at": "2026-12-17T07:23:36Z",
+   "last_seen": "2026-12-17T11:54:44Z",
+   "name": "TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50000297956
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr337": {
    "commits": [
     "a3f372d0b4558bec3600576f1c8ea82c9238e7d4"
@@ -1036,7 +1553,8 @@
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr266": {
    "commits": [
-    "c40b4ac29ccf32ddca456441878c652bf89520ea"
+    "c40b4ac29ccf32ddca456441878c652bf89520ea",
+    "928c51a4996d1b8a66614b919b6567c36192e715"
    ],
    "context": "",
    "errors": [
@@ -1046,19 +1564,22 @@
    "first_run_at": "2026-12-15T03:01:07Z",
    "first_seen": "2026-12-15T05:00:37Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    151946800375
+    151946800375,
+    154133236344
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr266",
-   "last_run_at": "2026-12-15T03:01:07Z",
-   "last_seen": "2026-12-15T05:00:37Z",
+   "last_run_at": "2026-12-17T07:23:36Z",
+   "last_seen": "2026-12-17T09:34:13Z",
    "name": "TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens",
    "pr": 266,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49345519357
+    49345519357,
+    50000297956
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1156,7 +1677,8 @@
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelCheck.test_the_weights_and_every_step_are_within_the_bounds": {
    "commits": [
-    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c"
+    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
    ],
    "context": "",
    "errors": [
@@ -1166,19 +1688,22 @@
    "first_run_at": "2026-12-15T09:32:44Z",
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152291267665
+    152291267665,
+    154068034040
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelCheck.test_the_weights_and_every_step_are_within_the_bounds",
-   "last_run_at": "2026-12-15T09:32:44Z",
-   "last_seen": "2026-12-15T12:30:50Z",
+   "last_run_at": "2026-12-17T05:20:38Z",
+   "last_seen": "2026-12-17T09:17:04Z",
    "name": "TestMonokernelCheck.test_the_weights_and_every_step_are_within_the_bounds",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49471046693
+    49471046693,
+    49982887801
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -1186,7 +1711,8 @@
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelFault.test_a_stalled_wait_stops_the_server_without_tokens": {
    "commits": [
-    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c"
+    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
    ],
    "context": "",
    "errors": [
@@ -1196,19 +1722,22 @@
    "first_run_at": "2026-12-15T09:32:44Z",
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152291267665
+    152291267665,
+    154068034040
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelFault.test_a_stalled_wait_stops_the_server_without_tokens",
-   "last_run_at": "2026-12-15T09:32:44Z",
-   "last_seen": "2026-12-15T12:30:50Z",
+   "last_run_at": "2026-12-17T05:20:38Z",
+   "last_seen": "2026-12-17T09:17:04Z",
    "name": "TestMonokernelFault.test_a_stalled_wait_stops_the_server_without_tokens",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49471046693
+    49471046693,
+    49982887801
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -1216,7 +1745,8 @@
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_a_the_tested_batches_run_the_monokernels": {
    "commits": [
-    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c"
+    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
    ],
    "context": "",
    "errors": [
@@ -1226,19 +1756,22 @@
    "first_run_at": "2026-12-15T09:32:44Z",
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152291267665
+    152291267665,
+    154068034040
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_a_the_tested_batches_run_the_monokernels",
-   "last_run_at": "2026-12-15T09:32:44Z",
-   "last_seen": "2026-12-15T12:30:50Z",
+   "last_run_at": "2026-12-17T05:20:38Z",
+   "last_seen": "2026-12-17T09:17:04Z",
    "name": "TestMonokernelVerify.test_a_the_tested_batches_run_the_monokernels",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49471046693
+    49471046693,
+    49982887801
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -1246,7 +1779,8 @@
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_c_covered_steps_match_prefill": {
    "commits": [
-    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c"
+    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
    ],
    "context": "",
    "errors": [
@@ -1256,19 +1790,22 @@
    "first_run_at": "2026-12-15T09:32:44Z",
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152291267665
+    152291267665,
+    154068034040
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_c_covered_steps_match_prefill",
-   "last_run_at": "2026-12-15T09:32:44Z",
-   "last_seen": "2026-12-15T12:30:50Z",
+   "last_run_at": "2026-12-17T05:20:38Z",
+   "last_seen": "2026-12-17T09:17:04Z",
    "name": "TestMonokernelVerify.test_c_covered_steps_match_prefill",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49471046693
+    49471046693,
+    49982887801
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -1276,7 +1813,8 @@
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_d_passkey_deep_in_a_long_prompt": {
    "commits": [
-    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c"
+    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
    ],
    "context": "",
    "errors": [
@@ -1286,19 +1824,22 @@
    "first_run_at": "2026-12-15T09:32:44Z",
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152291267665
+    152291267665,
+    154068034040
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_d_passkey_deep_in_a_long_prompt",
-   "last_run_at": "2026-12-15T09:32:44Z",
-   "last_seen": "2026-12-15T12:30:50Z",
+   "last_run_at": "2026-12-17T05:20:38Z",
+   "last_seen": "2026-12-17T09:17:04Z",
    "name": "TestMonokernelVerify.test_d_passkey_deep_in_a_long_prompt",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49471046693
+    49471046693,
+    49982887801
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -1306,7 +1847,8 @@
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_e_gsm8k_and_accept_length": {
    "commits": [
-    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c"
+    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
    ],
    "context": "",
    "errors": [
@@ -1316,19 +1858,22 @@
    "first_run_at": "2026-12-15T09:32:44Z",
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152291267665
+    152291267665,
+    154068034040
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_e_gsm8k_and_accept_length",
-   "last_run_at": "2026-12-15T09:32:44Z",
-   "last_seen": "2026-12-15T12:30:50Z",
+   "last_run_at": "2026-12-17T05:20:38Z",
+   "last_seen": "2026-12-17T09:17:04Z",
    "name": "TestMonokernelVerify.test_e_gsm8k_and_accept_length",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49471046693
+    49471046693,
+    49982887801
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -3052,7 +3597,8 @@
   },
   "sgl-project/sglang::job:base-a-jit-kernel-benchmark-test-amd (rocm10)::step Run JIT kernel benchmarks::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3062,20 +3608,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:31Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run JIT kernel benchmarks",
    "jobs": [
-    153443819309
+    153443819309,
+    154329382856
    ],
    "key": "sgl-project/sglang::job:base-a-jit-kernel-benchmark-test-amd (rocm10)::step Run JIT kernel benchmarks::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:31Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:54Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3083,7 +3632,8 @@
   },
   "sgl-project/sglang::job:base-a-jit-kernel-unit-test-amd (rocm10)::step Run JIT kernel unit tests::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3093,23 +3643,29 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:14Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run JIT kernel unit tests",
    "jobs": [
     153443819601,
     153443819511,
     153443819532,
-    153443819480
+    153443819480,
+    154329383454,
+    154329383142,
+    154329382980,
+    154329382880
    ],
    "key": "sgl-project/sglang::job:base-a-jit-kernel-unit-test-amd (rocm10)::step Run JIT kernel unit tests::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:14:06Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:52Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3117,7 +3673,8 @@
   },
   "sgl-project/sglang::job:base-a-sgl-kernel-unit-test-2-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3127,20 +3684,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:23Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443819254
+    153443819254,
+    154329382794
    ],
    "key": "sgl-project/sglang::job:base-a-sgl-kernel-unit-test-2-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:23Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:52Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3148,7 +3708,8 @@
   },
   "sgl-project/sglang::job:base-a-sgl-kernel-unit-test-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3158,20 +3719,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:36Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443819265
+    153443819265,
+    154329382733
    ],
    "key": "sgl-project/sglang::job:base-a-sgl-kernel-unit-test-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:36Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:12:04Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3179,7 +3743,8 @@
   },
   "sgl-project/sglang::job:base-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3189,20 +3754,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:18Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443819328
+    153443819328,
+    154329382637
    ],
    "key": "sgl-project/sglang::job:base-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:18Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:51Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3241,7 +3809,8 @@
   },
   "sgl-project/sglang::job:base-b-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3251,20 +3820,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:23Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443820748
+    153443820748,
+    154329384345
    ],
    "key": "sgl-project/sglang::job:base-b-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:23Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:44Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3272,7 +3844,8 @@
   },
   "sgl-project/sglang::job:base-b-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3282,7 +3855,8 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:20Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
@@ -3293,16 +3867,25 @@
     153443820983,
     153443820935,
     153443821094,
-    153443821229
+    153443821229,
+    154329384402,
+    154329384328,
+    154329384418,
+    154329384385,
+    154329384382,
+    154329384347,
+    154329384396,
+    154329384383
    ],
    "key": "sgl-project/sglang::job:base-b-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:15:13Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:14:09Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3310,7 +3893,8 @@
   },
   "sgl-project/sglang::job:base-b-test-1-gpu-small-amd-mi35x (rocm10)::step Run test on a Spur cluster node::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3320,20 +3904,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:21:22Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "job_level": "step Run test on a Spur cluster node",
    "jobs": [
-    153443822162
+    153443822162,
+    154329385477
    ],
    "key": "sgl-project/sglang::job:base-b-test-1-gpu-small-amd-mi35x (rocm10)::step Run test on a Spur cluster node::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:21:22Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:15:04Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3341,7 +3928,8 @@
   },
   "sgl-project/sglang::job:base-b-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3351,20 +3939,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:15Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443820647
+    153443820647,
+    154329384321
    ],
    "key": "sgl-project/sglang::job:base-b-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:15Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:41Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3372,7 +3963,8 @@
   },
   "sgl-project/sglang::job:base-c-test-4-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3382,20 +3974,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:57Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443822095
+    153443822095,
+    154329385302
    ],
    "key": "sgl-project/sglang::job:base-c-test-4-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:57Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:53Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3403,7 +3998,8 @@
   },
   "sgl-project/sglang::job:base-c-test-large-8-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3413,20 +4009,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:29Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443821973
+    153443821973,
+    154329385505
    ],
    "key": "sgl-project/sglang::job:base-c-test-large-8-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:29Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:14:46Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3434,7 +4033,8 @@
   },
   "sgl-project/sglang::job:base-c-test-large-8-gpu-amd-mi35x (rocm10)::step Run test on a Spur cluster node::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3444,20 +4044,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:15:20Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "job_level": "step Run test on a Spur cluster node",
    "jobs": [
-    153443822178
+    153443822178,
+    154329385646
    ],
    "key": "sgl-project/sglang::job:base-c-test-large-8-gpu-amd-mi35x (rocm10)::step Run test on a Spur cluster node::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:15:20Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:15:34Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3651,7 +4254,8 @@
   },
   "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3661,22 +4265,27 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:30Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
     153443916992,
     153443916900,
-    153443916832
+    153443916832,
+    154329444978,
+    154329445301,
+    154329445146
    ],
    "key": "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:58Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:11:45Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3684,7 +4293,8 @@
   },
   "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3694,23 +4304,29 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:26Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
     153443917041,
     153443916838,
     153443916953,
-    153443917004
+    153443917004,
+    154329444940,
+    154329444980,
+    154329444955,
+    154329445050
    ],
    "key": "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:14:11Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:12:17Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3718,7 +4334,8 @@
   },
   "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3728,21 +4345,25 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:14:08Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
     153443916910,
-    153443919554
+    153443919554,
+    154329445035,
+    154329444962
    ],
    "key": "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:14:39Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:13:05Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3750,7 +4371,8 @@
   },
   "sgl-project/sglang::job:extra-b-test-4-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3760,20 +4382,23 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:13:02Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run test",
    "jobs": [
-    153443916795
+    153443916795,
+    154329444792
    ],
    "key": "sgl-project/sglang::job:extra-b-test-4-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:13:02Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:13:17Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3843,7 +4468,8 @@
   },
   "sgl-project/sglang::job:multimodal-gen-test-1-gpu-amd (rocm10)::step Run diffusion unit tests::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3853,23 +4479,29 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:46Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run diffusion unit tests",
    "jobs": [
     153443819505,
     153443819436,
     153443819651,
-    153443819588
+    153443819588,
+    154329383011,
+    154329383118,
+    154329383091,
+    154329383014
    ],
    "key": "sgl-project/sglang::job:multimodal-gen-test-1-gpu-amd (rocm10)::step Run diffusion unit tests::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:23:30Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:22:42Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -3935,7 +4567,8 @@
   },
   "sgl-project/sglang::job:multimodal-gen-test-2-gpu-amd (rocm10)::step Run diffusion server tests (2-GPU)::NameError: name 'register_kernel' is not defined": {
    "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
+    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4",
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
    "context": "",
    "errors": [
@@ -3945,21 +4578,25 @@
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:44Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261217"
    ],
    "job_level": "step Run diffusion server tests (2-GPU)",
    "jobs": [
     153443819523,
-    153443819348
+    153443819348,
+    154329382851,
+    154329382932
    ],
    "key": "sgl-project/sglang::job:multimodal-gen-test-2-gpu-amd (rocm10)::step Run diffusion server tests (2-GPU)::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:14:12Z",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-17T13:18:37Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49804124718
+    49804124718,
+    50060362115
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -4618,7 +5255,8 @@
   },
   "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::step Launch MI355X benchmark": {
    "commits": [
-    "8f7faaf1471732900c7be3941ffcc8dedcb5610e"
+    "8f7faaf1471732900c7be3941ffcc8dedcb5610e",
+    "76115e58bc1e0309133714fce838d078b4d93f0d"
    ],
    "context": "",
    "errors": [
@@ -4632,16 +5270,18 @@
    ],
    "job_level": "step Launch MI355X benchmark",
    "jobs": [
-    152257766922
+    152257766922,
+    154044070473
    ],
    "key": "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::step Launch MI355X benchmark",
-   "last_run_at": "2026-12-15T04:11:03Z",
-   "last_seen": "2026-12-16T08:28:58Z",
+   "last_run_at": "2026-12-17T04:08:21Z",
+   "last_seen": "2026-12-17T09:03:28Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49460975065
+    49460975065,
+    49973252784
    ],
    "workflows": [
     "nightly-amd-mi355x-disagg.yml"
@@ -4742,7 +5382,8 @@
   },
   "sgl-project/sglang::job:publish (gfx950-rocm720, all)::step Build and Push to rocm/sgl-dev": {
    "commits": [
-    "e1eea10b07ce58c9be4e2c8ec719e744d481de9b"
+    "e1eea10b07ce58c9be4e2c8ec719e744d481de9b",
+    "a970386c2129924de3e323fd5009564c80199ebc"
    ],
    "context": "",
    "errors": [
@@ -4754,16 +5395,18 @@
    "images": [],
    "job_level": "step Build and Push to rocm/sgl-dev",
    "jobs": [
-    153331273848
+    153331273848,
+    154217904721
    ],
    "key": "sgl-project/sglang::job:publish (gfx950-rocm720, all)::step Build and Push to rocm/sgl-dev",
-   "last_run_at": "2026-12-16T10:08:30Z",
-   "last_seen": "2026-12-16T12:55:57Z",
+   "last_run_at": "2026-12-17T10:07:50Z",
+   "last_seen": "2026-12-17T13:14:13Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49771526759
+    49771526759,
+    50027935127
    ],
    "workflows": [
     "release-docker-amd-rocm720-nightly.yml"
@@ -4801,7 +5444,8 @@
   "sgl-project/sglang::job:publish (rocm10-mi30x)::step Build image via miles docker/build.py and tag with date": {
    "commits": [
     "b85e101958d7de7cf7bedf137a31d601adcdda6f",
-    "7780d4afbb6b50a4ec465a0b027cbc5efb826753"
+    "7780d4afbb6b50a4ec465a0b027cbc5efb826753",
+    "9e4afec8f720f73d1a791dfe8a6fbd505fefc7f3"
    ],
    "context": "",
    "errors": [
@@ -4814,17 +5458,19 @@
    "job_level": "step Build image via miles docker/build.py and tag with date",
    "jobs": [
     152476714658,
-    153367081701
+    153367081701,
+    154252942061
    ],
    "key": "sgl-project/sglang::job:publish (rocm10-mi30x)::step Build image via miles docker/build.py and tag with date",
-   "last_run_at": "2026-12-16T11:05:45Z",
-   "last_seen": "2026-12-16T11:18:08Z",
+   "last_run_at": "2026-12-17T11:04:51Z",
+   "last_seen": "2026-12-17T11:15:49Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49525752119,
-    49781927277
+    49781927277,
+    50038118035
    ],
    "workflows": [
     "release-docker-amd-miles-rocm10-nightly.yml"
@@ -12144,7 +12790,8 @@
   },
   "sgl-project/sglang::tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12154,19 +12801,22 @@
    "first_run_at": "2026-12-16T00:31:26Z",
    "first_seen": "2026-12-16T03:08:14Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749852
+    152957749852,
+    153846585748
    ],
    "key": "sgl-project/sglang::tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py",
-   "last_run_at": "2026-12-16T00:31:26Z",
-   "last_seen": "2026-12-16T03:08:14Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T09:22:20Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12174,7 +12824,8 @@
   },
   "sgl-project/sglang::tests/e2e/fsdp/r3/test_qwen3_5_35b_a3b_r3.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12184,19 +12835,22 @@
    "first_run_at": "2026-12-16T00:10:40Z",
    "first_seen": "2026-12-16T02:32:55Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
    "key": "sgl-project/sglang::tests/e2e/fsdp/r3/test_qwen3_5_35b_a3b_r3.py",
-   "last_run_at": "2026-12-16T00:10:40Z",
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12204,7 +12858,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12214,19 +12869,22 @@
    "first_run_at": "2026-12-16T00:10:40Z",
    "first_seen": "2026-12-16T02:32:55Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py",
-   "last_run_at": "2026-12-16T00:10:40Z",
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12234,7 +12892,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_lora_ci.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12244,19 +12903,22 @@
    "first_run_at": "2026-12-16T00:10:40Z",
    "first_seen": "2026-12-16T02:32:55Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_lora_ci.py",
-   "last_run_at": "2026-12-16T00:10:40Z",
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12264,7 +12926,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_qwen3_5_35b_a3b_lora_native_ci.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12274,19 +12937,22 @@
    "first_run_at": "2026-12-15T23:29:51Z",
    "first_seen": "2026-12-16T01:14:11Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749307
+    152957749307,
+    153846585907
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_qwen3_5_35b_a3b_lora_native_ci.py",
-   "last_run_at": "2026-12-15T23:29:51Z",
-   "last_seen": "2026-12-16T01:14:11Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T07:43:00Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12294,7 +12960,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12304,19 +12971,22 @@
    "first_run_at": "2026-12-15T23:30:23Z",
    "first_seen": "2026-12-16T01:21:16Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749756
+    152957749756,
+    153846585110
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py",
-   "last_run_at": "2026-12-15T23:30:23Z",
-   "last_seen": "2026-12-16T01:21:16Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T06:44:36Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12324,7 +12994,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_nor3_bf16_sgl_dpattn2x2_meg_tp2pp2.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12334,19 +13005,22 @@
    "first_run_at": "2026-12-15T23:30:23Z",
    "first_seen": "2026-12-16T01:21:16Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749756
+    152957749756,
+    153846585110
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_nor3_bf16_sgl_dpattn2x2_meg_tp2pp2.py",
-   "last_run_at": "2026-12-15T23:30:23Z",
-   "last_seen": "2026-12-16T01:21:16Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T06:44:36Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12354,7 +13028,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12364,19 +13039,22 @@
    "first_run_at": "2026-12-15T23:29:51Z",
    "first_seen": "2026-12-16T01:14:11Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749307
+    152957749307,
+    153846585907
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py",
-   "last_run_at": "2026-12-15T23:29:51Z",
-   "last_seen": "2026-12-16T01:14:11Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T07:43:00Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12384,7 +13062,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35b_a3b_lora_ci.py": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12394,19 +13073,82 @@
    "first_run_at": "2026-12-16T00:10:40Z",
    "first_seen": "2026-12-16T02:32:55Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35b_a3b_lora_ci.py",
-   "last_run_at": "2026-12-16T00:10:40Z",
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
+   ],
+   "workflows": [
+    "nightly-test-amd-miles-rocm10.yml"
+   ]
+  },
+  "sgl-project/sglang::tests/e2e/sglang/test_session_server_multi_role/test_qwen36.py": {
+   "commits": [
+    "fabfcf97c847ffde35231747248352323e37765e"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: Session multi-role e2e: verifier assertions failed in 2 attempted trajectories (completed_samples=96, stages=['session_verify_agent.generate', 'session_verify_agent.run_agent'], first={'stage': 'session_verify_agent.run_agent', 'type': 'AssertionError', 'message': \"tool after no tool"
+   ],
+   "file": "tests/e2e/sglang/test_session_server_multi_role/test_qwen36.py",
+   "first_run_at": "2026-12-16T22:09:36Z",
+   "first_seen": "2026-12-17T09:22:20Z",
+   "images": [
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
+   ],
+   "jobs": [
+    153846585748
+   ],
+   "key": "sgl-project/sglang::tests/e2e/sglang/test_session_server_multi_role/test_qwen36.py",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T09:22:20Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    49917371765
+   ],
+   "workflows": [
+    "nightly-test-amd-miles-rocm10.yml"
+   ]
+  },
+  "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_fully_async_colocate.py": {
+   "commits": [
+    "fabfcf97c847ffde35231747248352323e37765e"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127"
+   ],
+   "file": "tests/e2e/short/test_qwen2.5_0.5B_fully_async_colocate.py",
+   "first_run_at": "2026-12-16T22:09:36Z",
+   "first_seen": "2026-12-17T09:22:20Z",
+   "images": [
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
+   ],
+   "jobs": [
+    153846585748
+   ],
+   "key": "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_fully_async_colocate.py",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T09:22:20Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12414,7 +13156,8 @@
   },
   "sgl-project/sglang::tests/fast-gpu/test_dsv41_indexer_select.py::test_candidate_selection_bypasses_token_replay[torch-None]": {
    "commits": [
-    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a"
+    "7b9d2d4ee0090101088f9b5232ec83d8bdc5499a",
+    "fabfcf97c847ffde35231747248352323e37765e"
    ],
    "context": "",
    "errors": [
@@ -12424,19 +13167,52 @@
    "first_run_at": "2026-12-16T00:31:26Z",
    "first_seen": "2026-12-16T03:08:14Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261215"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261215",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
    ],
    "jobs": [
-    152957749852
+    152957749852,
+    153846585748
    ],
    "key": "sgl-project/sglang::tests/fast-gpu/test_dsv41_indexer_select.py::test_candidate_selection_bypasses_token_replay[torch-None]",
-   "last_run_at": "2026-12-16T00:31:26Z",
-   "last_seen": "2026-12-16T03:08:14Z",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T09:22:20Z",
    "name": "test_candidate_selection_bypasses_token_replay[torch-None]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49660576491
+    49660576491,
+    49917371765
+   ],
+   "workflows": [
+    "nightly-test-amd-miles-rocm10.yml"
+   ]
+  },
+  "sgl-project/sglang::tests/fast-gpu/test_nvme_optimizer_streamed_grads.py::test_capped_store_leaves_no_page_cache_after_a_step_save_load_or_refresh": {
+   "commits": [
+    "fabfcf97c847ffde35231747248352323e37765e"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: so does a resume"
+   ],
+   "file": "tests/fast-gpu/test_nvme_optimizer_streamed_grads.py",
+   "first_run_at": "2026-12-16T22:09:36Z",
+   "first_seen": "2026-12-17T09:22:20Z",
+   "images": [
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261216"
+   ],
+   "jobs": [
+    153846585748
+   ],
+   "key": "sgl-project/sglang::tests/fast-gpu/test_nvme_optimizer_streamed_grads.py::test_capped_store_leaves_no_page_cache_after_a_step_save_load_or_refresh",
+   "last_run_at": "2026-12-16T22:09:36Z",
+   "last_seen": "2026-12-17T09:22:20Z",
+   "name": "test_capped_store_leaves_no_page_cache_after_a_step_save_load_or_refresh",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    49917371765
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -12636,9 +13412,10 @@
     "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_ci.py"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -12769,9 +13546,17 @@
     153443821011,
     153443821094,
     153443821114,
-    153443821229
+    153443821229,
+    154329384328,
+    154329384347,
+    154329384382,
+    154329384383,
+    154329384385,
+    154329384396,
+    154329384402,
+    154329384418
    ],
-   "last_seen": "2026-12-16T13:15:13Z",
+   "last_seen": "2026-12-17T13:14:09Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -12811,9 +13596,10 @@
     "sgl-project/sglang::job:base-a-sgl-kernel-unit-test-2-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443819254
+    153443819254,
+    154329382794
    ],
-   "last_seen": "2026-12-16T13:11:23Z",
+   "last_seen": "2026-12-17T13:11:52Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -12965,9 +13751,10 @@
     "sgl-project/sglang::job:base-b-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443820748
+    153443820748,
+    154329384345
    ],
-   "last_seen": "2026-12-16T13:11:23Z",
+   "last_seen": "2026-12-17T13:11:44Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -13121,9 +13908,10 @@
     "sgl-project/sglang::job:publish (gfx950-rocm720, all)::step Build and Push to rocm/sgl-dev"
    ],
    "jobs": [
-    153331273848
+    153331273848,
+    154217904721
    ],
-   "last_seen": "2026-12-16T12:55:57Z",
+   "last_seen": "2026-12-17T13:14:13Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -13302,6 +14090,27 @@
    "suspect": null,
    "was_in": []
   },
+  "P273b43": {
+   "first_seen": "2026-12-17T07:19:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P273b43",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (kimi_k31)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111659984
+   ],
+   "last_seen": "2026-12-17T07:19:00Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P2767f4": {
    "first_seen": "2026-12-15T05:55:31Z",
    "fix_checked": null,
@@ -13319,6 +14128,27 @@
    "last_seen": "2026-12-15T05:55:31Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P27d2e1": {
+   "first_seen": "2026-12-17T12:18:58Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P27d2e1",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr292"
+   ],
+   "jobs": [
+    154294950865
+   ],
+   "last_seen": "2026-12-17T12:18:58Z",
+   "merged_ids": [],
+   "pr": 292,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -13342,9 +14172,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10081"
-   ]
+   "was_in": []
   },
   "P27ed36": {
    "first_seen": "2026-12-16T03:44:06Z",
@@ -13424,9 +14252,12 @@
    "jobs": [
     153443916832,
     153443916900,
-    153443916992
+    153443916992,
+    154329444978,
+    154329445146,
+    154329445301
    ],
-   "last_seen": "2026-12-16T13:11:58Z",
+   "last_seen": "2026-12-17T13:11:45Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -13602,6 +14433,27 @@
    "suspect": null,
    "was_in": []
   },
+  "P343b91": {
+   "first_seen": "2026-12-17T07:23:53Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P343b91",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr266"
+   ],
+   "jobs": [
+    154122728836
+   ],
+   "last_seen": "2026-12-17T07:23:53Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P34c45d": {
    "first_seen": "2026-12-15T15:44:11Z",
    "fix_checked": null,
@@ -13744,9 +14596,10 @@
     "sgl-project/sglang::job:base-a-jit-kernel-benchmark-test-amd (rocm10)::step Run JIT kernel benchmarks::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443819309
+    153443819309,
+    154329382856
    ],
-   "last_seen": "2026-12-16T13:11:31Z",
+   "last_seen": "2026-12-17T13:11:54Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -13892,9 +14745,10 @@
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr266"
    ],
    "jobs": [
-    151946800375
+    151946800375,
+    154133236344
    ],
-   "last_seen": "2026-12-15T05:00:37Z",
+   "last_seen": "2026-12-17T09:34:13Z",
    "merged_ids": [],
    "pr": 266,
    "report_ids": [],
@@ -14010,9 +14864,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10081"
-   ]
+   "was_in": []
   },
   "P5020ab": {
    "first_seen": "2026-12-16T13:21:22Z",
@@ -14026,9 +14878,10 @@
     "sgl-project/sglang::job:base-b-test-1-gpu-small-amd-mi35x (rocm10)::step Run test on a Spur cluster node::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443822162
+    153443822162,
+    154329385477
    ],
-   "last_seen": "2026-12-16T13:21:22Z",
+   "last_seen": "2026-12-17T13:15:04Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14091,9 +14944,10 @@
     "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_qwen3_5_35b_a3b_lora_native_ci.py"
    ],
    "jobs": [
-    152957749307
+    152957749307,
+    153846585907
    ],
-   "last_seen": "2026-12-16T01:14:11Z",
+   "last_seen": "2026-12-17T07:43:00Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14112,9 +14966,10 @@
     "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::step Launch MI355X benchmark"
    ],
    "jobs": [
-    152257766922
+    152257766922,
+    154044070473
    ],
-   "last_seen": "2026-12-16T08:28:58Z",
+   "last_seen": "2026-12-17T09:03:28Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14264,9 +15119,10 @@
    ],
    "jobs": [
     152476714658,
-    153367081701
+    153367081701,
+    154252942061
    ],
-   "last_seen": "2026-12-16T11:18:08Z",
+   "last_seen": "2026-12-17T11:15:49Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14358,9 +15214,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10029"
-   ]
+   "was_in": []
   },
   "P6384d0": {
    "first_seen": "2026-12-16T14:24:36Z",
@@ -14400,6 +15254,27 @@
    "last_seen": "2026-12-15T04:28:07Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P65f7ba": {
+   "first_seen": "2026-12-17T10:02:50Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P65f7ba",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr266"
+   ],
+   "jobs": [
+    154133236385
+   ],
+   "last_seen": "2026-12-17T10:02:50Z",
+   "merged_ids": [],
+   "pr": 266,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -14447,9 +15322,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10029"
-   ]
+   "was_in": []
   },
   "P6aa958": {
    "first_seen": "2026-12-16T02:32:55Z",
@@ -14463,9 +15336,10 @@
     "sgl-project/sglang::tests/e2e/fsdp/r3/test_qwen3_5_35b_a3b_r3.py"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14484,9 +15358,10 @@
     "sgl-project/sglang::job:base-c-test-large-8-gpu-amd-mi35x (rocm10)::step Run test on a Spur cluster node::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443822178
+    153443822178,
+    154329385646
    ],
-   "last_seen": "2026-12-16T13:15:20Z",
+   "last_seen": "2026-12-17T13:15:34Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14531,6 +15406,27 @@
    "last_seen": "2026-12-16T09:39:31Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P6d5976": {
+   "first_seen": "2026-12-17T07:19:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P6d5976",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (glm53_flash)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111659955
+   ],
+   "last_seen": "2026-12-17T07:19:00Z",
+   "merged_ids": [],
+   "pr": 266,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -14596,9 +15492,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10081"
-   ]
+   "was_in": []
   },
   "P7164d1": {
    "first_seen": "2026-12-15T04:43:31Z",
@@ -14657,6 +15551,48 @@
     153089982779
    ],
    "last_seen": "2026-12-16T10:53:51Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P734bbd": {
+   "first_seen": "2026-12-17T09:25:20Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P734bbd",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr292"
+   ],
+   "jobs": [
+    154187257437
+   ],
+   "last_seen": "2026-12-17T09:25:20Z",
+   "merged_ids": [],
+   "pr": 292,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P735a74": {
+   "first_seen": "2026-12-17T09:22:20Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P735a74",
+   "incidents": [
+    "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_fully_async_colocate.py"
+   ],
+   "jobs": [
+    153846585748
+   ],
+   "last_seen": "2026-12-17T09:22:20Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14747,9 +15683,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10032"
-   ]
+   "was_in": []
   },
   "P77c860": {
    "first_seen": "2026-12-15T07:05:48Z",
@@ -14772,6 +15706,27 @@
    "suspect": null,
    "was_in": []
   },
+  "P794a73": {
+   "first_seen": "2026-12-17T11:54:44Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P794a73",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens #pr266"
+   ],
+   "jobs": [
+    154133236350
+   ],
+   "last_seen": "2026-12-17T11:54:44Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P7a873b": {
    "first_seen": "2026-12-16T13:13:02Z",
    "fix_checked": null,
@@ -14784,9 +15739,10 @@
     "sgl-project/sglang::job:extra-b-test-4-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443916795
+    153443916795,
+    154329444792
    ],
-   "last_seen": "2026-12-16T13:13:02Z",
+   "last_seen": "2026-12-17T13:13:17Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -14942,9 +15898,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10081"
-   ]
+   "was_in": []
   },
   "P7f4d50": {
    "first_seen": "2026-12-15T12:30:50Z",
@@ -14963,9 +15917,10 @@
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_e_gsm8k_and_accept_length"
    ],
    "jobs": [
-    152291267665
+    152291267665,
+    154068034040
    ],
-   "last_seen": "2026-12-15T12:30:50Z",
+   "last_seen": "2026-12-17T09:17:04Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -15036,6 +15991,27 @@
    "suspect": null,
    "was_in": []
   },
+  "P87f0f3": {
+   "first_seen": "2026-12-17T07:19:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P87f0f3",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (qwen35_a17b_fp8)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111660002
+   ],
+   "last_seen": "2026-12-17T07:19:00Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P8872e0": {
    "first_seen": "2026-12-16T13:11:18Z",
    "fix_checked": null,
@@ -15048,11 +16024,33 @@
     "sgl-project/sglang::job:base-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443819328
+    153443819328,
+    154329382637
    ],
-   "last_seen": "2026-12-16T13:11:18Z",
+   "last_seen": "2026-12-17T13:11:51Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P8a917e": {
+   "first_seen": "2026-12-17T10:11:37Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P8a917e",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr266"
+   ],
+   "jobs": [
+    154133236323
+   ],
+   "last_seen": "2026-12-17T10:11:37Z",
+   "merged_ids": [],
+   "pr": 266,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -15120,9 +16118,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10081"
-   ]
+   "was_in": []
   },
   "P90ae91": {
    "first_seen": "2026-12-16T03:08:14Z",
@@ -15136,11 +16132,54 @@
     "sgl-project/sglang::tests/fast-gpu/test_dsv41_indexer_select.py::test_candidate_selection_bypasses_token_replay[torch-None]"
    ],
    "jobs": [
-    152957749852
+    152957749852,
+    153846585748
    ],
-   "last_seen": "2026-12-16T03:08:14Z",
+   "last_seen": "2026-12-17T09:22:20Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P938d05": {
+   "first_seen": "2026-12-17T09:22:20Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P938d05",
+   "incidents": [
+    "sgl-project/sglang::tests/e2e/sglang/test_session_server_multi_role/test_qwen36.py"
+   ],
+   "jobs": [
+    153846585748
+   ],
+   "last_seen": "2026-12-17T09:22:20Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P954892": {
+   "first_seen": "2026-12-17T09:25:20Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P954892",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr292"
+   ],
+   "jobs": [
+    154191610771
+   ],
+   "last_seen": "2026-12-17T09:25:20Z",
+   "merged_ids": [],
+   "pr": 292,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -15178,11 +16217,33 @@
     "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35b_a3b_lora_ci.py"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P95fc1b": {
+   "first_seen": "2026-12-17T07:19:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P95fc1b",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111660019
+   ],
+   "last_seen": "2026-12-17T07:19:00Z",
+   "merged_ids": [],
+   "pr": 266,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -15227,9 +16288,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10081"
-   ]
+   "was_in": []
   },
   "P9c1768": {
    "first_seen": "2026-12-15T05:45:30Z",
@@ -15285,9 +16344,10 @@
     "sgl-project/sglang::job:base-b-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443820647
+    153443820647,
+    154329384321
    ],
-   "last_seen": "2026-12-16T13:11:15Z",
+   "last_seen": "2026-12-17T13:11:41Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -15420,6 +16480,27 @@
    "suspect": null,
    "was_in": []
   },
+  "Pa25f0a": {
+   "first_seen": "2026-12-17T07:19:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pa25f0a",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (glm53)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111659990
+   ],
+   "last_seen": "2026-12-17T07:19:00Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pa336bc": {
    "first_seen": "2026-12-16T14:01:51Z",
    "fix_checked": null,
@@ -15479,9 +16560,13 @@
     153443916838,
     153443916953,
     153443917004,
-    153443917041
+    153443917041,
+    154329444940,
+    154329444955,
+    154329444980,
+    154329445050
    ],
-   "last_seen": "2026-12-16T13:14:11Z",
+   "last_seen": "2026-12-17T13:12:17Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -15551,9 +16636,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10028"
-   ]
+   "was_in": []
   },
   "Pa80749": {
    "first_seen": "2026-12-16T14:28:56Z",
@@ -15612,9 +16695,13 @@
     153443819480,
     153443819511,
     153443819532,
-    153443819601
+    153443819601,
+    154329382880,
+    154329382980,
+    154329383142,
+    154329383454
    ],
-   "last_seen": "2026-12-16T13:14:06Z",
+   "last_seen": "2026-12-17T13:11:52Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -15801,9 +16888,10 @@
     "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_kimi_k3_4layer_lora_ci.py"
    ],
    "jobs": [
-    152957749759
+    152957749759,
+    153846585935
    ],
-   "last_seen": "2026-12-16T02:32:55Z",
+   "last_seen": "2026-12-17T07:39:52Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -15866,9 +16954,11 @@
    ],
    "jobs": [
     153443819348,
-    153443819523
+    153443819523,
+    154329382851,
+    154329382932
    ],
-   "last_seen": "2026-12-16T13:14:12Z",
+   "last_seen": "2026-12-17T13:18:37Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -15908,9 +16998,10 @@
     "sgl-project/sglang::job:base-a-sgl-kernel-unit-test-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443819265
+    153443819265,
+    154329382733
    ],
-   "last_seen": "2026-12-16T13:11:36Z",
+   "last_seen": "2026-12-17T13:12:04Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -15938,6 +17029,27 @@
    "suspect": null,
    "was_in": []
   },
+  "Pb458e4": {
+   "first_seen": "2026-12-17T07:19:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pb458e4",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (muse_spark)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111659957
+   ],
+   "last_seen": "2026-12-17T07:19:15Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pb5bed2": {
    "first_seen": "2026-12-16T14:33:59Z",
    "fix_checked": null,
@@ -15955,6 +17067,48 @@
    "last_seen": "2026-12-16T14:33:59Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pb5daf4": {
+   "first_seen": "2026-12-17T07:02:16Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pb5daf4",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr266"
+   ],
+   "jobs": [
+    154111659945
+   ],
+   "last_seen": "2026-12-17T07:02:16Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pb64d29": {
+   "first_seen": "2026-12-17T07:23:53Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pb64d29",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr266"
+   ],
+   "jobs": [
+    154124811728
+   ],
+   "last_seen": "2026-12-17T07:23:53Z",
+   "merged_ids": [],
+   "pr": 266,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -16045,9 +17199,10 @@
     "sgl-project/sglang::job:base-c-test-large-8-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443821973
+    153443821973,
+    154329385505
    ],
-   "last_seen": "2026-12-16T13:11:29Z",
+   "last_seen": "2026-12-17T13:14:46Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16097,6 +17252,27 @@
    "suspect": null,
    "was_in": []
   },
+  "Pc96afb": {
+   "first_seen": "2026-12-17T06:40:41Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pc96afb",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::step Judge"
+   ],
+   "jobs": [
+    154068033871
+   ],
+   "last_seen": "2026-12-17T06:40:41Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pccb93e": {
    "first_seen": "2026-12-16T01:14:11Z",
    "fix_checked": null,
@@ -16109,9 +17285,10 @@
     "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py"
    ],
    "jobs": [
-    152957749307
+    152957749307,
+    153846585907
    ],
-   "last_seen": "2026-12-16T01:14:11Z",
+   "last_seen": "2026-12-17T07:43:00Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16151,9 +17328,10 @@
     "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_nor3_bf16_sgl_dpattn2x2_meg_tp2pp2.py"
    ],
    "jobs": [
-    152957749756
+    152957749756,
+    153846585110
    ],
-   "last_seen": "2026-12-16T01:21:16Z",
+   "last_seen": "2026-12-17T06:44:36Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16235,9 +17413,10 @@
     "sgl-project/sglang::tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py"
    ],
    "jobs": [
-    152957749852
+    152957749852,
+    153846585748
    ],
-   "last_seen": "2026-12-16T03:08:14Z",
+   "last_seen": "2026-12-17T09:22:20Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16256,9 +17435,10 @@
     "sgl-project/sglang::job:base-c-test-4-gpu-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
    ],
    "jobs": [
-    153443822095
+    153443822095,
+    154329385302
    ],
-   "last_seen": "2026-12-16T13:11:57Z",
+   "last_seen": "2026-12-17T13:11:53Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16386,9 +17566,11 @@
    ],
    "jobs": [
     153443916910,
-    153443919554
+    153443919554,
+    154329444962,
+    154329445035
    ],
-   "last_seen": "2026-12-16T13:14:39Z",
+   "last_seen": "2026-12-17T13:13:05Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16432,9 +17614,13 @@
     153443819436,
     153443819505,
     153443819588,
-    153443819651
+    153443819651,
+    154329383011,
+    154329383014,
+    154329383091,
+    154329383118
    ],
-   "last_seen": "2026-12-16T13:23:30Z",
+   "last_seen": "2026-12-17T13:22:42Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16485,6 +17671,27 @@
    "suspect": null,
    "was_in": []
   },
+  "Pe1afd5": {
+   "first_seen": "2026-12-17T07:19:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pe1afd5",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (glm52_mxfp4)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111660029
+   ],
+   "last_seen": "2026-12-17T07:19:00Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pe2e805": {
    "first_seen": "2026-12-16T01:21:16Z",
    "fix_checked": null,
@@ -16497,9 +17704,10 @@
     "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py"
    ],
    "jobs": [
-    152957749756
+    152957749756,
+    153846585110
    ],
-   "last_seen": "2026-12-16T01:21:16Z",
+   "last_seen": "2026-12-17T06:44:36Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -16586,6 +17794,27 @@
    "last_seen": "2026-12-15T04:43:31Z",
    "merged_ids": [],
    "pr": 163,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Peb25c0": {
+   "first_seen": "2026-12-17T09:22:20Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Peb25c0",
+   "incidents": [
+    "sgl-project/sglang::tests/fast-gpu/test_nvme_optimizer_streamed_grads.py::test_capped_store_leaves_no_page_cache_after_a_step_save_load_or_refresh"
+   ],
+   "jobs": [
+    153846585748
+   ],
+   "last_seen": "2026-12-17T09:22:20Z",
+   "merged_ids": [],
+   "pr": 0,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -16925,6 +18154,27 @@
    "suspect": null,
    "was_in": []
   },
+  "Pfa6f52": {
+   "first_seen": "2026-12-17T07:19:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pfa6f52",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (glm53_mxfp4_tp2)::cancelled #pr266"
+   ],
+   "jobs": [
+    154111660067
+   ],
+   "last_seen": "2026-12-17T07:19:00Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pfb6307": {
    "first_seen": "2026-12-15T04:43:31Z",
    "fix_checked": null,
@@ -17011,5 +18261,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-17T06:34:22Z"
+ "updated": "2026-12-17T13:44:08Z"
 }
