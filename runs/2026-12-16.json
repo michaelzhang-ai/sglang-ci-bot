@@ -722,6 +722,7 @@
   "conclusion": "success",
   "created_at": "2026-12-16T14:07:57Z",
   "event": "schedule",
+  "failed": {},
   "head_sha": "a24f64d7e9b676c21028c1872f27081e8d61d2e4",
   "id": 49815643410,
   "jobs": {
@@ -733,6 +734,9 @@
    "skipped": 0,
    "total": 1
   },
+  "passed": [
+   "publish"
+  ],
   "pr": 0,
   "rocm": [],
   "status": "completed",
