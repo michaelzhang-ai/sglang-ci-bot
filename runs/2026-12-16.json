@@ -1066,6 +1066,13 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T22:09:08Z",
   "event": "schedule",
+  "failed": {
+   "153846262390": "test-miles-mi30x (nightly-stage-c-8-gpu-mi350, linux-mi300-8gpu-sglang, part 2/2)",
+   "153846262830": "test-miles-mi30x (nightly-stage-c-8-gpu-mi350, linux-mi300-8gpu-sglang, part 1/2)",
+   "153846262955": "test-miles-mi30x (nightly-stage-c-4-gpu-mi350, linux-mi300-4gpu-sglang, part 1/2)",
+   "153846262961": "test-miles-mi30x (nightly-stage-c-2-gpu-mi350, linux-mi300-2gpu-sglang)",
+   "153846263364": "test-miles-mi30x (nightly-stage-c-4-gpu-mi350, linux-mi300-4gpu-sglang, part 2/2)"
+  },
   "head_sha": "fabfcf97c847ffde35231747248352323e37765e",
   "id": 49917279065,
   "jobs": {
@@ -1077,6 +1084,7 @@
    "skipped": 0,
    "total": 5
   },
+  "passed": [],
   "pr": 0,
   "rocm": [],
   "status": "completed",
