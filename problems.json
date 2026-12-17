@@ -13219,7 +13219,7 @@
    ]
   }
  },
- "next_rid": 10228,
+ "next_rid": 10249,
  "problems": {
   "P0008fd": {
    "first_seen": "2026-12-16T14:04:33Z",
@@ -14095,8 +14095,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10230",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P273b43",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (kimi_k31)::cancelled #pr266"
@@ -14137,8 +14137,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10248",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P27d2e1",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr292"
@@ -14438,8 +14438,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10238",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P343b91",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr266"
@@ -14782,7 +14782,7 @@
   },
   "P47fe18": {
    "first_seen": "2026-12-16T04:13:00Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10083",
@@ -14803,7 +14803,7 @@
   },
   "P4d69e9": {
    "first_seen": "2026-12-16T02:56:59Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10064",
@@ -14847,7 +14847,7 @@
   },
   "P4dcec2": {
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10223",
@@ -14890,7 +14890,7 @@
   },
   "P5101ef": {
    "first_seen": "2026-12-16T03:44:38Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10082",
@@ -14934,7 +14934,7 @@
   },
   "P529b70": {
    "first_seen": "2026-12-16T01:14:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10056",
@@ -15021,7 +15021,7 @@
   },
   "P573112": {
    "first_seen": "2026-12-16T06:22:14Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10086",
@@ -15063,7 +15063,7 @@
   },
   "P5826c6": {
    "first_seen": "2026-12-16T03:15:12Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10070",
@@ -15087,7 +15087,7 @@
   },
   "P595a0d": {
    "first_seen": "2026-12-16T17:56:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T13:44:08Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10161",
@@ -15263,8 +15263,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10245",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P65f7ba",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53_flash)::step Judge #pr266"
@@ -15415,8 +15415,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10231",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P6d5976",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53_flash)::cancelled #pr266"
@@ -15562,8 +15562,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10243",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P734bbd",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr292"
@@ -15583,8 +15583,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10240",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P735a74",
    "incidents": [
     "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_fully_async_colocate.py"
@@ -15711,8 +15711,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10247",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P794a73",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens #pr266"
@@ -15996,8 +15996,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10232",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P87f0f3",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen35_a17b_fp8)::cancelled #pr266"
@@ -16039,8 +16039,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10246",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P8a917e",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr266"
@@ -16147,8 +16147,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10241",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P938d05",
    "incidents": [
     "sgl-project/sglang::tests/e2e/sglang/test_session_server_multi_role/test_qwen36.py"
@@ -16168,8 +16168,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10244",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P954892",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr292"
@@ -16232,8 +16232,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10233",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "P95fc1b",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::cancelled #pr266"
@@ -16485,8 +16485,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10234",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Pa25f0a",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53)::cancelled #pr266"
@@ -17034,8 +17034,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10237",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Pb458e4",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (muse_spark)::cancelled #pr266"
@@ -17076,8 +17076,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10229",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Pb5daf4",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr266"
@@ -17097,8 +17097,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10239",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Pb64d29",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr266"
@@ -17257,8 +17257,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10228",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Pc96afb",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::step Judge"
@@ -17676,8 +17676,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10235",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Pe1afd5",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm52_mxfp4)::cancelled #pr266"
@@ -17803,8 +17803,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10242",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Peb25c0",
    "incidents": [
     "sgl-project/sglang::tests/fast-gpu/test_nvme_optimizer_streamed_grads.py::test_capped_store_leaves_no_page_cache_after_a_step_save_load_or_refresh"
@@ -18159,8 +18159,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10236",
+   "group_at": "2026-12-17T13:44:08Z",
    "id": "Pfa6f52",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53_mxfp4_tp2)::cancelled #pr266"
