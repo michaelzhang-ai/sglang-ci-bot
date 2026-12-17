@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "floor": 0
  },
  "incidents": {
@@ -12443,7 +12443,7 @@
    ]
   }
  },
- "next_rid": 10167,
+ "next_rid": 10228,
  "problems": {
   "P0008fd": {
    "first_seen": "2026-12-16T14:04:33Z",
@@ -12543,8 +12543,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10167",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P02f119",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3LinearModel-forward] @unit-tests-base #pr163"
@@ -12713,8 +12713,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10168",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P096613",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn] #pr163"
@@ -12783,8 +12783,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10169",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P124c06",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen35_a17b/fp8/gfx950/moe.py] @unit-tests-base #pr163"
@@ -12825,8 +12825,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10170",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P147a28",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py] @unit-tests-base #pr163"
@@ -12846,8 +12846,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10171",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P151c04",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53/draft.py] @unit-tests-base #pr163"
@@ -12888,8 +12888,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10172",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P15a3a9",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid] @unit-tests-base #pr163",
@@ -13025,8 +13025,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10173",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P1c832d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/kernels/test_compiled_dispatch.py::test_first_call_runs_once_then_reuses_its_compiled_callable #pr163"
@@ -13093,8 +13093,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10174",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P21971d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/metadata.py] @unit-tests-base #pr163"
@@ -13156,8 +13156,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10175",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P227702",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] @unit-tests-base #pr163"
@@ -13198,8 +13198,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10176",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P23e980",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward] #pr163"
@@ -13219,8 +13219,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10177",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P23f0c6",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py] #pr163"
@@ -13261,8 +13261,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10178",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P250b97",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py] #pr163"
@@ -13279,7 +13279,7 @@
   },
   "P2649e7": {
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10076",
@@ -13325,11 +13325,11 @@
   },
   "P27e30e": {
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10222",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P27e30e",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/disaggregation/test_disaggregation_pp.py::TestDisaggregationDecodePPAccuracy.setUpClass"
@@ -13348,7 +13348,7 @@
   },
   "P27ed36": {
    "first_seen": "2026-12-16T03:44:06Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10081",
@@ -13390,7 +13390,7 @@
   },
   "P29a7dc": {
    "first_seen": "2026-12-16T08:08:20Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10094",
@@ -13459,8 +13459,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10179",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P2bd00f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/kimi_k31/wide.py] @unit-tests-base #pr163"
@@ -13523,8 +13523,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10208",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P2e5b26",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr321"
@@ -13541,7 +13541,7 @@
   },
   "P30b84f": {
    "first_seen": "2026-12-16T17:56:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10160",
@@ -13565,8 +13565,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10180",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P31688f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward] #pr163"
@@ -13586,8 +13586,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10181",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P336f04",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53/draft.py] #pr163"
@@ -13607,8 +13607,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10216",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P34c45d",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr28"
@@ -13667,7 +13667,7 @@
   },
   "P3be713": {
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10077",
@@ -13692,8 +13692,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10182",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P3e8a1f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_glm53_draft.py::test_the_step_tables_equal_the_torch_ops[seed-2-1] @unit-tests-base #pr163",
@@ -13780,8 +13780,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10183",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P42bcdd",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] #pr163"
@@ -13822,8 +13822,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10184",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P45b9fe",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn] @unit-tests-base #pr163"
@@ -13861,7 +13861,7 @@
   },
   "P4662a4": {
    "first_seen": "2026-12-15T20:37:38Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10050",
@@ -13885,8 +13885,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10204",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P46c304",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr266"
@@ -13903,7 +13903,7 @@
   },
   "P47782f": {
    "first_seen": "2026-12-16T12:13:19Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-17T06:34:22Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10114",
@@ -13975,8 +13975,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10185",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P4dc303",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3LinearModel-forward] #pr163"
@@ -13996,8 +13996,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10223",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P4dcec2",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/disaggregation/test_mori_transfer_engine_e2e.py::TestMoriTransferEngineE2E.setUpClass"
@@ -14148,8 +14148,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10214",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P54d985",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelMtp.test_gsm8k_and_accept_length_on_the_kernels #pr28"
@@ -14190,8 +14190,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10186",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P57a460",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/minimax_m3/spec.py] @unit-tests-base #pr163"
@@ -14342,8 +14342,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10209",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P5f9325",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] @image-baked-mono-unit-tests"
@@ -14431,8 +14431,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10210",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P6a82b8",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py] @image-baked-mono-unit-tests"
@@ -14498,8 +14498,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10219",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P6c5c66",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr337"
@@ -14540,8 +14540,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10205",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P6eb6e6",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr321"
@@ -14582,8 +14582,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10220",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P6f5b1c",
    "incidents": [
     "sgl-project/sglang::test/registered/kv_canary/test_self_e2e_pd_perturb.py::TestPDPerturbSwaFull.setUpClass"
@@ -14605,8 +14605,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10187",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P7164d1",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/gfx950/runner.py] #pr163"
@@ -14668,8 +14668,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10188",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P75b52b",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/minimax_m3/spec.py] #pr163"
@@ -14731,8 +14731,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10211",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P77675e",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]"
@@ -14756,8 +14756,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10207",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P77c860",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr321"
@@ -14907,8 +14907,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10189",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P7e2fd0",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py] @unit-tests-base #pr163"
@@ -14928,8 +14928,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10221",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P7ed364",
    "incidents": [
     "sgl-project/sglang::test/registered/kv_canary/test_self_e2e_pd_baseline.py::TestPDBaselineMha.setUpClass"
@@ -15020,8 +15020,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10206",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P877f04",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelMtp.test_gsm8k_and_accept_length_on_the_kernels #pr321"
@@ -15106,8 +15106,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10224",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P8f563d",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/disaggregation/test_disaggregation_basic.py::TestDisaggregationAccuracy.setUpClass"
@@ -15213,8 +15213,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10225",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P9a32c8",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/disaggregation/test_nixl_transfer_engine_e2e.py::TestNixlTransferEngineAccuracy.setUpClass"
@@ -15299,8 +15299,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10190",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P9d7f83",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward] @unit-tests-base #pr163"
@@ -15320,8 +15320,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10191",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "P9ef432",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/metadata.py] #pr163"
@@ -15404,8 +15404,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10213",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pa23304",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr28"
@@ -15448,8 +15448,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10227",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pa42d27",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (glm53)::step Judge"
@@ -15493,8 +15493,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10218",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pa50189",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr337"
@@ -15535,8 +15535,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10212",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pa68898",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward] @image-baked-mono-unit-tests"
@@ -15996,8 +15996,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10192",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pbdfb97",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3LinearModel-forward] @unit-tests-base #pr163"
@@ -16123,8 +16123,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10215",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pce2f02",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr28"
@@ -16270,8 +16270,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10193",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pd87bd7",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_glm53_draft.py::test_the_step_tables_equal_the_torch_ops[seed-2-1] #pr163",
@@ -16574,8 +16574,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10194",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pe7913f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3LinearForCausalLM-forward] #pr163"
@@ -16595,8 +16595,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10195",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pee23ed",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/minimax_m3/gfx950/runner.py] @unit-tests-base #pr163"
@@ -16616,8 +16616,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10196",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pee37c4",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/kimi_k31/wide.py] #pr163"
@@ -16683,8 +16683,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10197",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Peec432",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/gfx950/runner.py] @unit-tests-base #pr163"
@@ -16704,8 +16704,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10226",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pf0a9af",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_component_residency.py::test_component_offload_decode_holds_only_the_dtype_copies"
@@ -16751,8 +16751,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10217",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pf1e6ff",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr299"
@@ -16824,8 +16824,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10198",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pf461bd",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3LinearModel-forward] #pr163"
@@ -16845,8 +16845,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10199",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pf53224",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid] #pr163",
@@ -16867,8 +16867,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10200",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pf64dcc",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen35_a17b/fp8/gfx950/moe.py] #pr163"
@@ -16888,8 +16888,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10201",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pf7122f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/minimax_m3/gfx950/runner.py] #pr163"
@@ -16930,8 +16930,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10202",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pfb6307",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward] @unit-tests-base #pr163"
@@ -16951,8 +16951,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10203",
+   "group_at": "2026-12-17T06:34:22Z",
    "id": "Pfdc786",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3LinearForCausalLM-forward] @unit-tests-base #pr163"
