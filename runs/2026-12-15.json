@@ -93,6 +93,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-15T10:23:45Z",
   "event": "pull_request_target",
+  "failed": {
+   "153552283094": "test (qwen38_flash_next)",
+   "153572344566": "report"
+  },
   "head_sha": "458f5577500cfd057933b8be15e673113e54bca1",
   "id": 49518025682,
   "jobs": {
@@ -104,6 +108,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 298,
   "rocm": [],
   "status": "completed",
