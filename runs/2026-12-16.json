@@ -539,6 +539,15 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T06:31:30Z",
   "event": "pull_request_target",
+  "failed": {
+   "153228152903": "test (qwen38_flash_next)",
+   "153228152955": "test (glm53)",
+   "153228152983": "test (qwen35_a17b_fp8)",
+   "153228153036": "test (glm53_flash)",
+   "153228153150": "test (deepseek_v41)",
+   "153228153199": "test (glm52_mxfp4)",
+   "153341508685": "report"
+  },
   "head_sha": "28d3517c1b8cdc9b1e12e07cbf400ebd447ab6b8",
   "id": 49735597733,
   "jobs": {
@@ -550,6 +559,13 @@
    "skipped": 0,
    "total": 12
   },
+  "passed": [
+   "plan",
+   "test (common)",
+   "test (glm53_mxfp4_tp2)",
+   "test (kimi_k31)",
+   "test (minimax_m31)"
+  ],
   "pr": 292,
   "rocm": [],
   "status": "completed",
@@ -563,6 +579,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T06:32:50Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "42c194ca950c1de3cf01b21a5f2c29cc2ae16af1",
   "id": 49735793549,
   "jobs": {
@@ -574,6 +591,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 341,
   "rocm": [],
   "status": "completed",
@@ -587,6 +605,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T06:40:52Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "f8162bba26ee8687f6a604c986e15db651a42b62",
   "id": 49736965784,
   "jobs": {
@@ -598,6 +617,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 343,
   "rocm": [],
   "status": "completed",
@@ -611,6 +631,9 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T06:41:30Z",
   "event": "pull_request_target",
+  "failed": {
+   "153228408930": "report"
+  },
   "head_sha": "f8162bba26ee8687f6a604c986e15db651a42b62",
   "id": 49737057008,
   "jobs": {
@@ -622,6 +645,10 @@
    "skipped": 1,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 343,
   "rocm": [],
   "status": "completed",
@@ -635,6 +662,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T07:05:09Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "6901c82709fd0b1f372775f4ba403142507d94ca",
   "id": 49740497406,
   "jobs": {
@@ -646,6 +674,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 342,
   "rocm": [],
   "status": "completed",
@@ -659,6 +688,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T07:07:24Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "a5c73ff2e70ed2f9ebe0c9035992e82713959dee",
   "id": 49740840525,
   "jobs": {
@@ -670,6 +700,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 174,
   "rocm": [],
   "status": "completed",
@@ -683,6 +714,7 @@
   "conclusion": "success",
   "created_at": "2026-12-16T07:07:25Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "43c166238c2171cd597f6946099247095b72b73e",
   "id": 49740840858,
   "jobs": {
@@ -694,6 +726,11 @@
    "skipped": 1,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "report",
+   "test (common)"
+  ],
   "pr": 156,
   "rocm": [],
   "status": "completed",
@@ -707,6 +744,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T07:07:25Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "e84b6b0274422b695d10d802fcc155da560c52f0",
   "id": 49740841051,
   "jobs": {
@@ -718,6 +756,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 159,
   "rocm": [],
   "status": "completed",
@@ -731,6 +770,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T07:07:25Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "34174bc50cda9a68fb86e3ce5f3c72d214314373",
   "id": 49740843332,
   "jobs": {
@@ -742,6 +782,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 180,
   "rocm": [],
   "status": "completed",
@@ -817,6 +858,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153367924152": "test (qwen38_flash_next)",
+   "153444955263": "report"
+  },
   "head_sha": "6a950319225d2f40a69b0607795e8cbb9635524d",
   "id": 49778933010,
   "jobs": {
@@ -828,6 +873,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 165,
   "rocm": [],
   "status": "completed",
@@ -841,6 +890,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153404465286": "test (qwen38_flash_next)",
+   "153548579165": "report"
+  },
   "head_sha": "ca202e967045289359db5accafc5cfc8b904fbe7",
   "id": 49778933426,
   "jobs": {
@@ -852,6 +905,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 164,
   "rocm": [],
   "status": "completed",
@@ -865,6 +922,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153379499092": "test (qwen38_flash_next)",
+   "153481589893": "report"
+  },
   "head_sha": "ff9eb7bb9583753b202f6b557abcdb4772d8afc3",
   "id": 49778933822,
   "jobs": {
@@ -876,6 +937,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 166,
   "rocm": [],
   "status": "completed",
@@ -889,6 +954,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153379827598": "test (qwen38_flash_next)",
+   "153486168620": "report"
+  },
   "head_sha": "73dfde76d4cad70ede970f389b99e9ee1bbdfed9",
   "id": 49778934211,
   "jobs": {
@@ -900,6 +969,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 167,
   "rocm": [],
   "status": "completed",
@@ -913,6 +986,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153367620653": "test (qwen38_flash_next)",
+   "153441259141": "report"
+  },
   "head_sha": "f74a95e9ffddf479a1950993eef5dcbfaae1d070",
   "id": 49778934846,
   "jobs": {
@@ -924,6 +1001,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 170,
   "rocm": [],
   "status": "completed",
@@ -937,6 +1018,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153392376161": "test (qwen38_flash_next)",
+   "153533960342": "report"
+  },
   "head_sha": "83c9b62998af8f33b5fd762dd72010f618f3b769",
   "id": 49778934880,
   "jobs": {
@@ -948,6 +1033,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 171,
   "rocm": [],
   "status": "completed",
@@ -961,6 +1050,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153404953792": "test (qwen38_flash_next)",
+   "153578527182": "report"
+  },
   "head_sha": "1d75e684ab4421dbfcddd5cc2ebd0820881e0ca2",
   "id": 49778935095,
   "jobs": {
@@ -972,6 +1065,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 169,
   "rocm": [],
   "status": "completed",
@@ -985,6 +1082,10 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {
+   "153392103599": "test (qwen38_flash_next)",
+   "153504974980": "report"
+  },
   "head_sha": "5ccd2818431ac466e61eb84c76954edcbe063b1f",
   "id": 49778935134,
   "jobs": {
@@ -996,6 +1097,10 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "plan",
+   "test (common)"
+  ],
   "pr": 163,
   "rocm": [],
   "status": "completed",
@@ -1009,6 +1114,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T10:48:59Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "43ab07fdb630efe875a9fd2c344a58146580a0ea",
   "id": 49778935298,
   "jobs": {
@@ -1020,6 +1126,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 168,
   "rocm": [],
   "status": "completed",
@@ -1243,6 +1350,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T14:43:08Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "62082db63c564a953b702a841b6e741d3ae92df1",
   "id": 49823094450,
   "jobs": {
@@ -1254,6 +1362,7 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 318,
   "rocm": [],
   "status": "completed",
@@ -1399,6 +1508,7 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T22:41:50Z",
   "event": "pull_request_target",
+  "failed": {},
   "head_sha": "351f76e5a1b425a106bf7fcae6557ce4e6339cf6",
   "id": 49923524855,
   "jobs": {
@@ -1410,12 +1520,65 @@
    "skipped": 4,
    "total": 4
   },
+  "passed": [],
   "pr": 342,
   "rocm": [],
   "status": "completed",
   "title": "PR Test (AMD) #342",
   "updated_at": "2026-12-16T22:41:58Z",
   "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/49923524855",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "49931812304": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-16T23:28:18Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "head_sha": "e4fc26a9a98b2ffa503d5fcda425cf2566a53d12",
+  "id": 49931812304,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 344,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #344",
+  "updated_at": "2026-12-16T23:28:33Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/49931812304",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "49935238954": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-16T23:48:51Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "head_sha": "085766e9ff548c5938cc225e72b47c52091736be",
+  "id": 49935238954,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 342,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #342",
+  "updated_at": "2026-12-16T23:48:59Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/49935238954",
   "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  }
 }
