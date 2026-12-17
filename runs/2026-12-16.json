@@ -394,6 +394,7 @@
   "conclusion": "success",
   "created_at": "2026-12-16T09:06:08Z",
   "event": "schedule",
+  "failed": {},
   "head_sha": "cb4f3ce0d99c1fca3fde51c94d8bb0168df92566",
   "id": 49760082469,
   "jobs": {
@@ -405,6 +406,12 @@
    "skipped": 0,
    "total": 4
   },
+  "passed": [
+   "publish (gfx942-rocm1000, all)",
+   "publish (gfx950-rocm1000, all)",
+   "publish-gfx1250",
+   "publish-gfx1250-rocm101"
+  ],
   "pr": 0,
   "rocm": [],
   "status": "completed",
