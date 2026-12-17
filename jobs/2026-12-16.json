@@ -5323,6 +5323,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:44:06Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -5331,6 +5337,7 @@
     "context": "",
     "error": "RuntimeError: Server process exited with code 1",
     "file": "test/registered/mock_model/test_e2e_pd.py",
+    "last_started": "",
     "name": "TestPdTransferCanaryClean.setUpClass",
     "retried": false
    }
@@ -5343,8 +5350,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / call-pr-test-amd-extra (rocm720) / extra-a-test-2-gpu-large-amd (rocm720, linux-mi300-2gpu-sglang, 1)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-17T06:36:11Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-2gpu-sglang-runner-b8xpn",
   "started_at": "2026-12-16T02:13:57Z",
@@ -5357,6 +5366,12 @@
   "commit": "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
   "completed_at": "2026-12-16T03:45:34Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
   "error": null,
   "event": "workflow_dispatch",
   "extraction": "complete",
@@ -5365,6 +5380,7 @@
     "context": "",
     "error": "RuntimeError: Server process exited with code 1",
     "file": "test/registered/kv_canary/test_self_e2e_pd_perturb.py",
+    "last_started": "",
     "name": "TestPDPerturbSwaFull.setUpClass",
     "retried": false
    },
@@ -5372,6 +5388,7 @@
     "context": "",
     "error": "RuntimeError: Server process exited with code 1",
     "file": "test/registered/kv_canary/test_self_e2e_pd_baseline.py",
+    "last_started": "",
     "name": "TestPDBaselineMha.setUpClass",
     "retried": false
    }
@@ -5384,8 +5401,10 @@
   ],
   "missing": 0,
   "name": "PR Test AMD (all ROCm versions) / call-pr-test-amd-extra (rocm720) / extra-a-test-2-gpu-large-amd (rocm720, linux-mi300-2gpu-sglang, 0)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sglang",
+  "reread_at": "2026-12-17T06:36:14Z",
   "run_id": 49698534111,
   "runner": "linux-mi300-2gpu-sglang-runner-jqx8d",
   "started_at": "2026-12-16T02:16:25Z",
@@ -5398,6 +5417,12 @@
   "commit": "",
   "completed_at": "2026-12-16T02:54:48Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
   "error": {
    "excerpt": "Process completed with exit code 1.",
    "infra": null,
@@ -5417,6 +5442,7 @@
   ],
   "missing": 0,
   "name": "gate",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sgl-amd-mono",
   "run_id": 49705512096,
@@ -5431,6 +5457,12 @@
   "commit": "",
   "completed_at": "2026-12-16T03:06:00Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
   "error": {
    "excerpt": "Process completed with exit code 1.",
    "infra": null,
@@ -5450,6 +5482,7 @@
   ],
   "missing": 0,
   "name": "gate",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sgl-amd-mono",
   "run_id": 49707079286,
@@ -5464,77 +5497,93 @@
   "commit": "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
   "completed_at": "2026-12-16T05:36:34Z",
   "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Judge"
+   ]
+  },
   "error": null,
   "event": "schedule",
   "extraction": "complete",
   "failures": [
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "AssertionError: SGLang no longer provides what sgl_amd_mono/deepseek_v41/glue/accept.py reads; repair it and its SGLANG_READS:",
     "file": "test/unit/test_contract.py",
+    "last_started": "",
     "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py]",
     "retried": false
    },
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "AssertionError: SGLang no longer provides what sgl_amd_mono/glm53_flash/spec.py reads; repair it and its SGLANG_READS:",
     "file": "test/unit/test_contract.py",
+    "last_started": "",
     "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
     "retried": false
    },
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "AssertionError: SGLang no longer provides what sgl_amd_mono/qwen38_flash_next/draft.py reads; repair it and its SGLANG_READS:",
     "file": "test/unit/test_contract.py",
+    "last_started": "",
     "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py]",
     "retried": false
    },
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "AssertionError: KimiK3DecoderLayer.forward changed (373da46f0dd3bf07 -> e35e8f7cc99c5b6a). sgl_amd_mono/kimi_k31's wide.Wide._tail_front / _dsa_step reproduces it: read the diff, update wide.Wide._tail_front / _dsa_step if a routed verify step is affected, then put e35e8f7cc99c5b6a here.",
     "file": "test/unit/test_kimi_k31_forward_drift.py",
+    "last_started": "",
     "name": "test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward]",
     "retried": false
    },
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "AssertionError: KimiK3DecoderLayer._run_self_attn changed (c84f01330a176ef9 -> b1a68fb6aa0e511f). sgl_amd_mono/kimi_k3/spec.py's _Built._pre_o_proj reproduces it: read the diff, update _Built._pre_o_proj if a routed decode or verify step is affected, then put b1a68fb6aa0e511f here in the same commit.",
     "file": "test/unit/test_kimi_k3_forward_drift.py",
+    "last_started": "",
     "name": "test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn]",
     "retried": false
    },
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "AssertionError: KimiK3DecoderLayer.forward changed (373da46f0dd3bf07 -> e35e8f7cc99c5b6a). sgl_amd_mono/kimi_k3/spec.py's _Built._layer reproduces it: read the diff, update _Built._layer if a routed decode or verify step is affected, then put e35e8f7cc99c5b6a here in the same commit.",
     "file": "test/unit/test_kimi_k3_forward_drift.py",
+    "last_started": "",
     "name": "test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward]",
     "retried": false
    },
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "ImportError: cannot import name 'resolve_qsa_sparse_backend' from 'sglang.srt.layers.attention.qsa.glue' (/sgl-workspace/sglang/python/sglang/srt/layers/attention/qsa/glue.py)",
     "file": "test/unit/test_qwen38_flash_next_spec.py",
+    "last_started": "",
     "name": "test_a_draft_step_on_shared_sparse_indices_is_refused[qsa]",
     "retried": false
    },
    {
     "context": "image-baked-mono-unit-tests",
-    "error": "",
+    "error": "ImportError: cannot import name 'resolve_qsa_sparse_backend' from 'sglang.srt.layers.attention.qsa.glue' (/sgl-workspace/sglang/python/sglang/srt/layers/attention/qsa/glue.py)",
     "file": "test/unit/test_qwen38_flash_next_spec.py",
+    "last_started": "",
     "name": "test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid]",
     "retried": false
    },
    {
     "context": "",
-    "error": "",
+    "error": "AssertionError: SGLang no longer provides what sgl_amd_mono/deepseek_v41/glue/accept.py reads; repair it and its SGLANG_READS:",
     "file": "test/unit/test_contract.py",
+    "last_started": "",
     "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py]",
     "retried": false
    },
    {
     "context": "",
-    "error": "",
+    "error": "AssertionError: SGLang no longer provides what sgl_amd_mono/glm53_flash/spec.py reads; repair it and its SGLANG_READS:",
     "file": "test/unit/test_contract.py",
+    "last_started": "",
     "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
     "retried": false
    }
@@ -5548,8 +5597,10 @@
   ],
   "missing": 0,
   "name": "nightly (common)",
+  "parser": 2,
   "passed_on_retry": [],
   "repo": "sgl-project/sgl-amd-mono",
+  "reread_at": "2026-12-17T06:36:18Z",
   "run_id": 49725654139,
   "runner": "mono-ci-123-r2",
   "started_at": "2026-12-16T05:20:55Z",
