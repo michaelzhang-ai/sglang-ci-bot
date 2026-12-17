@@ -505,6 +505,13 @@
   "conclusion": "failure",
   "created_at": "2026-12-16T05:20:44Z",
   "event": "schedule",
+  "failed": {
+   "153179468489": "nightly (common)",
+   "153179468524": "nightly (deepseek_v41)",
+   "153179468528": "nightly (qwen38_flash_next)",
+   "153179468559": "nightly (glm53)",
+   "153219793338": "report"
+  },
   "head_sha": "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
   "id": 49725654139,
   "jobs": {
@@ -516,6 +523,9 @@
    "skipped": 0,
    "total": 6
   },
+  "passed": [
+   "plan"
+  ],
   "pr": 0,
   "rocm": [],
   "status": "completed",
