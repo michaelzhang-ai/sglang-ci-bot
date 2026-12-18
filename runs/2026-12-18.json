@@ -79,6 +79,9 @@
   "failed": {
    "154892729001": "nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2..."
   },
+  "failed_jobs": [
+   154892729001
+  ],
   "head_sha": "8ccc88111f685ffd3412eb4e380abf812b613804",
   "id": 50222346536,
   "jobs": {
