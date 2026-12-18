@@ -18615,7 +18615,7 @@
    ]
   }
  },
- "next_rid": 10338,
+ "next_rid": 10344,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -19381,11 +19381,11 @@
   "P16fe72": {
    "apart": null,
    "first_seen": "2026-12-18T08:46:26Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10340",
+   "group_at": "2026-12-18T10:01:06Z",
    "id": "P16fe72",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoAttention-forward]"
@@ -19425,11 +19425,11 @@
   "P1ae87b": {
    "apart": null,
    "first_seen": "2026-12-18T08:46:26Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10341",
+   "group_at": "2026-12-18T10:01:06Z",
    "id": "P1ae87b",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoBlock-forward]"
@@ -20647,8 +20647,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10338",
+   "group_at": "2026-12-18T10:01:06Z",
    "id": "P3db8ce",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr169"
@@ -22186,8 +22186,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10339",
+   "group_at": "2026-12-18T10:01:06Z",
    "id": "P6f5f58",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr299"
@@ -22631,11 +22631,11 @@
   "P7b729a": {
    "apart": null,
    "first_seen": "2026-12-18T08:46:26Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10342",
+   "group_at": "2026-12-18T10:01:06Z",
    "id": "P7b729a",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoModel-forward]"
@@ -22955,8 +22955,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10250",
+   "group_at": "2026-12-17T19:57:02Z",
    "id": "P838258",
    "incidents": [
     "sgl-project/sglang::job:base-b-disaggregation-test-large-8-gpu-amd-mi35x (rocm10)::step Run test_disaggregation::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
@@ -23361,7 +23361,7 @@
   "P938d05": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10241",
@@ -23427,7 +23427,7 @@
   "P95d984": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10062",
@@ -23541,11 +23541,11 @@
   "P98f53d": {
    "apart": null,
    "first_seen": "2026-12-18T08:46:26Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10343",
+   "group_at": "2026-12-18T10:01:06Z",
    "id": "P98f53d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoMoEFeedForward-forward]"
@@ -23588,7 +23588,7 @@
   "P9a32c8": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10225",
@@ -23852,7 +23852,7 @@
   "Pa336bc": {
    "apart": null,
    "first_seen": "2026-12-16T14:01:51Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T10:01:06Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10138",
