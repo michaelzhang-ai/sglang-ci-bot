@@ -6,7 +6,8 @@
  "incidents": {
   "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check image-baked-mono-server-startup::the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' @image-baked-mono-server-startup": {
    "commits": [
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-server-startup",
    "errors": [
@@ -16,22 +17,26 @@
    "first_run_at": "2026-12-17T05:20:38Z",
    "first_seen": "2026-12-17T06:40:41Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
-    154068033871
+    154068033871,
+    154922428154
    ],
    "key": "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check image-baked-mono-server-startup::the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' @image-baked-mono-server-startup",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T06:40:41Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:25:44Z",
    "name": "check image-baked-mono-server-startup",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
-    154068033871
+    154068033871,
+    154922428154
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -1048,6 +1053,105 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr299": {
+   "commits": [
+    "8cbe13fc0800dffffc733f5e23186f81b9fd8fba"
+   ],
+   "context": "",
+   "errors": [
+    "no results: pytest timed out; see the job log"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T14:16:33Z",
+   "first_seen": "2026-12-18T05:34:13Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154828249663
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr299",
+   "last_run_at": "2026-12-17T14:16:33Z",
+   "last_seen": "2026-12-18T05:34:13Z",
+   "name": "check server-tests",
+   "pr": 299,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50073485527
+   ],
+   "specific_jobs": [
+    154828249663
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr169": {
+   "commits": [
+    "86164583a123bab2ebf52362701600e2a27873e6"
+   ],
+   "context": "",
+   "errors": [
+    "the job ended before the check did (its time limit, or the cluster)"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T14:07:41Z",
+   "first_seen": "2026-12-17T18:57:09Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154463574584
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr169",
+   "last_run_at": "2026-12-17T14:07:41Z",
+   "last_seen": "2026-12-17T18:57:09Z",
+   "name": "check server-tests",
+   "pr": 169,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50071673123
+   ],
+   "specific_jobs": [
+    154463574584
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr272": {
+   "commits": [
+    "6439a76d3a54b7c1fc348a851ac8fc66fe4b6cce"
+   ],
+   "context": "",
+   "errors": [
+    "the job ended before the check did (its time limit, or the cluster)"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-17T13:53:35Z",
+   "first_seen": "2026-12-17T18:57:11Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154458849267
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr272",
+   "last_run_at": "2026-12-17T13:53:35Z",
+   "last_seen": "2026-12-17T18:57:11Z",
+   "name": "check server-tests",
+   "pr": 272,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50068856175
+   ],
+   "specific_jobs": [
+    154458849267
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr164": {
    "commits": [
     "ca202e967045289359db5accafc5cfc8b904fbe7"
@@ -1190,8 +1294,7 @@
   },
   "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr169": {
    "commits": [
-    "1d75e684ab4421dbfcddd5cc2ebd0820881e0ca2",
-    "86164583a123bab2ebf52362701600e2a27873e6"
+    "1d75e684ab4421dbfcddd5cc2ebd0820881e0ca2"
    ],
    "context": "",
    "errors": [
@@ -1202,27 +1305,23 @@
    "first_run_at": "2026-12-16T10:48:59Z",
    "first_seen": "2026-12-16T16:09:28Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215"
    ],
    "job_level": "step Judge",
    "jobs": [
-    153404953792,
-    154463574584
+    153404953792
    ],
    "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr169",
-   "last_run_at": "2026-12-17T14:07:41Z",
-   "last_seen": "2026-12-17T18:57:09Z",
+   "last_run_at": "2026-12-16T10:48:59Z",
+   "last_seen": "2026-12-16T16:09:28Z",
    "name": "",
    "pr": 169,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49778935095,
-    50071673123
+    49778935095
    ],
    "specific_jobs": [
-    153404953792,
-    154463574584
+    153404953792
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1293,41 +1392,6 @@
    ],
    "specific_jobs": [
     153392376161
-   ],
-   "workflows": [
-    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
-   ]
-  },
-  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr272": {
-   "commits": [
-    "6439a76d3a54b7c1fc348a851ac8fc66fe4b6cce"
-   ],
-   "context": "",
-   "errors": [
-    "Process completed with exit code 1."
-   ],
-   "exception_sig": "",
-   "file": "",
-   "first_run_at": "2026-12-17T13:53:35Z",
-   "first_seen": "2026-12-17T18:57:11Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
-   ],
-   "job_level": "step Judge",
-   "jobs": [
-    154458849267
-   ],
-   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr272",
-   "last_run_at": "2026-12-17T13:53:35Z",
-   "last_seen": "2026-12-17T18:57:11Z",
-   "name": "",
-   "pr": 272,
-   "repo": "sgl-project/sgl-amd-mono",
-   "runs": [
-    50068856175
-   ],
-   "specific_jobs": [
-    154458849267
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -2645,7 +2709,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -2657,28 +2722,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -3049,7 +3118,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "",
    "errors": [
@@ -3061,28 +3131,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -3214,7 +3288,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -3226,28 +3301,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -3679,7 +3758,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -3691,28 +3771,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -3924,6 +4008,39 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoAttention-forward]": {
+   "commits": [
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: ErgoAttention.forward changed to ec6e2f352c13c5a0. Review the ErgoRunner forward, the layer stages and the attention cache contract before repinning."
+   ],
+   "file": "test/unit/test_ergo_forward_drift.py",
+   "first_run_at": "2026-12-18T05:20:38Z",
+   "first_seen": "2026-12-18T08:46:26Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoAttention-forward]",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
+   "name": "test_served_forward[ErgoAttention-forward]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50231496411
+   ],
+   "specific_jobs": [
+    154922428213
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoAttention-forward] #pr344": {
    "commits": [
     "4d6a19246800ea43f082c3913217f05e74529b24",
@@ -4024,6 +4141,39 @@
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoBlock-forward]": {
+   "commits": [
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: ErgoBlock.forward changed to 5a6b0cf229367622. Review the ErgoRunner forward, the layer stages and the attention cache contract before repinning."
+   ],
+   "file": "test/unit/test_ergo_forward_drift.py",
+   "first_run_at": "2026-12-18T05:20:38Z",
+   "first_seen": "2026-12-18T08:46:26Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoBlock-forward]",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
+   "name": "test_served_forward[ErgoBlock-forward]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50231496411
+   ],
+   "specific_jobs": [
+    154922428213
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
   "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoBlock-forward] #pr344": {
@@ -4128,6 +4278,39 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoMoEFeedForward-forward]": {
+   "commits": [
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: ErgoMoEFeedForward.forward changed to 8d1735857fa09ac0. Review the ErgoRunner forward, the layer stages and the attention cache contract before repinning."
+   ],
+   "file": "test/unit/test_ergo_forward_drift.py",
+   "first_run_at": "2026-12-18T05:20:38Z",
+   "first_seen": "2026-12-18T08:46:26Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoMoEFeedForward-forward]",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
+   "name": "test_served_forward[ErgoMoEFeedForward-forward]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50231496411
+   ],
+   "specific_jobs": [
+    154922428213
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoMoEFeedForward-forward] #pr344": {
    "commits": [
     "4d6a19246800ea43f082c3913217f05e74529b24",
@@ -4228,6 +4411,39 @@
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoModel-forward]": {
+   "commits": [
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: ErgoModel.forward changed to 70eec997a499a997. Review the ErgoRunner forward, the layer stages and the attention cache contract before repinning."
+   ],
+   "file": "test/unit/test_ergo_forward_drift.py",
+   "first_run_at": "2026-12-18T05:20:38Z",
+   "first_seen": "2026-12-18T08:46:26Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoModel-forward]",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
+   "name": "test_served_forward[ErgoModel-forward]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50231496411
+   ],
+   "specific_jobs": [
+    154922428213
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
   "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoModel-forward] #pr344": {
@@ -4662,7 +4878,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -4674,28 +4891,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -4836,7 +5057,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -4848,28 +5070,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -4944,7 +5170,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -4956,28 +5183,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5184,7 +5415,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -5196,28 +5428,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5292,7 +5528,8 @@
   "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[qsa] @image-baked-mono-unit-tests": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -5304,28 +5541,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
    ],
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[qsa] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "name": "test_a_draft_step_on_shared_sparse_indices_is_refused[qsa]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49725654139,
-    49982887801
+    49982887801,
+    50231496411
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5756,6 +5997,41 @@
    ],
    "specific_jobs": [
     153443820796
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::job:base-b-disaggregation-test-large-8-gpu-amd-mi35x (rocm10)::step Run test_disaggregation::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
+   "commits": [
+    "0353a669f65f62d5d4373d0130c4037f936da4f8"
+   ],
+   "context": "",
+   "errors": [
+    "NameError: name 'register_kernel' is not defined"
+   ],
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
+   "file": "",
+   "first_run_at": "2026-12-17T13:09:17Z",
+   "first_seen": "2026-12-18T02:27:52Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "job_level": "step Run test_disaggregation",
+   "jobs": [
+    154329384230
+   ],
+   "key": "sgl-project/sglang::job:base-b-disaggregation-test-large-8-gpu-amd-mi35x (rocm10)::step Run test_disaggregation::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
+   "last_run_at": "2026-12-17T13:09:17Z",
+   "last_seen": "2026-12-18T02:27:52Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50060362115
+   ],
+   "specific_jobs": [
+    154329384230
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -7257,7 +7533,7 @@
     "pr-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm10)::step Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm10)::step Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7265,7 +7541,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:11:26Z",
@@ -7276,7 +7552,7 @@
    "jobs": [
     154455963497
    ],
-   "key": "sgl-project/sglang::job:nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm10)::step Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm10)::step Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:11:26Z",
    "name": "",
@@ -7292,7 +7568,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-1-gpu-zimage-turbo (rocm10)::step Z-Image-Turbo Diffusion Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-1-gpu-zimage-turbo (rocm10)::step Z-Image-Turbo Diffusion Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7300,7 +7576,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:09:01Z",
@@ -7311,7 +7587,7 @@
    "jobs": [
     154455963251
    ],
-   "key": "sgl-project/sglang::job:nightly-1-gpu-zimage-turbo (rocm10)::step Z-Image-Turbo Diffusion Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-1-gpu-zimage-turbo (rocm10)::step Z-Image-Turbo Diffusion Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:09:01Z",
    "name": "",
@@ -7397,7 +7673,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-2-gpu-mi35x-deepseek-r1-mxfp4-tp2 (rocm10)::step Accuracy Test MI35x ROCm (2-GPU DeepSeek-R1-MXFP4 TP2)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-2-gpu-mi35x-deepseek-r1-mxfp4-tp2 (rocm10)::step Accuracy Test MI35x ROCm (2-GPU DeepSeek-R1-MXFP4 TP2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7405,7 +7681,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:11:14Z",
@@ -7416,7 +7692,7 @@
    "jobs": [
     154455963367
    ],
-   "key": "sgl-project/sglang::job:nightly-2-gpu-mi35x-deepseek-r1-mxfp4-tp2 (rocm10)::step Accuracy Test MI35x ROCm (2-GPU DeepSeek-R1-MXFP4 TP2)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-2-gpu-mi35x-deepseek-r1-mxfp4-tp2 (rocm10)::step Accuracy Test MI35x ROCm (2-GPU DeepSeek-R1-MXFP4 TP2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:11:14Z",
    "name": "",
@@ -7467,7 +7743,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-4-gpu-mi35x-deepseek-v41-flash (rocm10)::step Accuracy Test MI35x ROCm (4-GPU DeepSeek-V4.1-Flash)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-4-gpu-mi35x-deepseek-v41-flash (rocm10)::step Accuracy Test MI35x ROCm (4-GPU DeepSeek-V4.1-Flash)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7475,7 +7751,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:07:20Z",
@@ -7486,7 +7762,7 @@
    "jobs": [
     154455963541
    ],
-   "key": "sgl-project/sglang::job:nightly-4-gpu-mi35x-deepseek-v41-flash (rocm10)::step Accuracy Test MI35x ROCm (4-GPU DeepSeek-V4.1-Flash)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-4-gpu-mi35x-deepseek-v41-flash (rocm10)::step Accuracy Test MI35x ROCm (4-GPU DeepSeek-V4.1-Flash)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:07:20Z",
    "name": "",
@@ -7530,7 +7806,7 @@
     "amd-aiter-scout.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m3 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3 MXFP8)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m3 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3 MXFP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7538,7 +7814,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:30:11Z",
@@ -7549,7 +7825,7 @@
    "jobs": [
     154455963886
    ],
-   "key": "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m3 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3 MXFP8)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m3 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3 MXFP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:30:11Z",
    "name": "",
@@ -7565,7 +7841,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m31-flash-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3.1-Flash MXFP4 + DSpark)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m31-flash-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3.1-Flash MXFP4 + DSpark)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7573,7 +7849,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:27:59Z",
@@ -7584,7 +7860,7 @@
    "jobs": [
     154455963714
    ],
-   "key": "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m31-flash-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3.1-Flash MXFP4 + DSpark)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m31-flash-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3.1-Flash MXFP4 + DSpark)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:27:59Z",
    "name": "",
@@ -7600,7 +7876,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu (rocm10)::step Accuracy Test ROCm (8-GPU)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu (rocm10)::step Accuracy Test ROCm (8-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7608,7 +7884,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:11:22Z",
@@ -7619,7 +7895,7 @@
    "jobs": [
     154455963852
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu (rocm10)::step Accuracy Test ROCm (8-GPU)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu (rocm10)::step Accuracy Test ROCm (8-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:11:22Z",
    "name": "",
@@ -7635,7 +7911,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-deepseek-v4-flash (rocm10)::step Accuracy Test ROCm (8-GPU DeepSeek-V4-Flash FP8)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-deepseek-v4-flash (rocm10)::step Accuracy Test ROCm (8-GPU DeepSeek-V4-Flash FP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7643,7 +7919,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:28Z",
@@ -7654,7 +7930,7 @@
    "jobs": [
     154455963567
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-deepseek-v4-flash (rocm10)::step Accuracy Test ROCm (8-GPU DeepSeek-V4-Flash FP8)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-deepseek-v4-flash (rocm10)::step Accuracy Test ROCm (8-GPU DeepSeek-V4-Flash FP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:28Z",
    "name": "",
@@ -7670,7 +7946,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-glm53 (rocm10)::step Accuracy Test ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-glm53 (rocm10)::step Accuracy Test ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7678,7 +7954,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:28Z",
@@ -7689,7 +7965,7 @@
    "jobs": [
     154455964114
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-glm53 (rocm10)::step Accuracy Test ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-glm53 (rocm10)::step Accuracy Test ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:28Z",
    "name": "",
@@ -7740,7 +8016,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-grok2 (rocm10)::step Accuracy Test ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-grok2 (rocm10)::step Accuracy Test ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7748,7 +8024,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:28Z",
@@ -7759,7 +8035,7 @@
    "jobs": [
     154455963419
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-grok2 (rocm10)::step Accuracy Test ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-grok2 (rocm10)::step Accuracy Test ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:28Z",
    "name": "",
@@ -7810,7 +8086,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-hicache (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1 HiCache)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-hicache (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1 HiCache)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7818,7 +8094,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:03:35Z",
@@ -7829,7 +8105,7 @@
    "jobs": [
     154455963188
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-hicache (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1 HiCache)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-hicache (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1 HiCache)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:03:35Z",
    "name": "",
@@ -7845,7 +8121,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7853,7 +8129,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:16:42Z",
@@ -7864,7 +8140,7 @@
    "jobs": [
     154455963315
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:16:42Z",
    "name": "",
@@ -7880,7 +8156,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-ar-fusion (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 AllReduce Fusion)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-ar-fusion (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 AllReduce Fusion)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7888,7 +8164,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:14:41Z",
@@ -7899,7 +8175,7 @@
    "jobs": [
     154455963516
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-ar-fusion (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 AllReduce Fusion)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-ar-fusion (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 AllReduce Fusion)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:14:41Z",
    "name": "",
@@ -7915,7 +8191,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-kv-fp8 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 KV FP8)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-kv-fp8 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 KV FP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7923,7 +8199,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:11:29Z",
@@ -7934,7 +8210,7 @@
    "jobs": [
     154455963320
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-kv-fp8 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 KV FP8)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-kv-fp8 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 KV FP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:11:29Z",
    "name": "",
@@ -7950,7 +8226,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-tp4 (rocm10)::step Accuracy Test MI35x ROCm (DeepSeek-R1-MXFP4 TP4 MTP)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-tp4 (rocm10)::step Accuracy Test MI35x ROCm (DeepSeek-R1-MXFP4 TP4 MTP)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7958,7 +8234,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:54:25Z",
@@ -7969,7 +8245,7 @@
    "jobs": [
     154455963584
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-tp4 (rocm10)::step Accuracy Test MI35x ROCm (DeepSeek-R1-MXFP4 TP4 MTP)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-tp4 (rocm10)::step Accuracy Test MI35x ROCm (DeepSeek-R1-MXFP4 TP4 MTP)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:54:25Z",
    "name": "",
@@ -7985,7 +8261,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-flash (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Flash FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-flash (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Flash FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -7993,7 +8269,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:25:36Z",
@@ -8004,7 +8280,7 @@
    "jobs": [
     154455963793
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-flash (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Flash FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-flash (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Flash FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:25:36Z",
    "name": "",
@@ -8020,7 +8296,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Pro FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Pro FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8028,7 +8304,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:23:30Z",
@@ -8039,7 +8315,7 @@
    "jobs": [
     154455963787
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Pro FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Pro FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:23:30Z",
    "name": "",
@@ -8055,7 +8331,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro-dspark (rocm10)::step Accuracy + DSpark Accept Length Test MI35x ROCm (8-GPU DeepSeek-V4-Pro-DSpark FP4, unified_kv_triton)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro-dspark (rocm10)::step Accuracy + DSpark Accept Length Test MI35x ROCm (8-GPU DeepSeek-V4-Pro-DSpark FP4, unified_kv_triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8063,7 +8339,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T19:01:38Z",
@@ -8074,7 +8350,7 @@
    "jobs": [
     154455963905
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro-dspark (rocm10)::step Accuracy + DSpark Accept Length Test MI35x ROCm (8-GPU DeepSeek-V4-Pro-DSpark FP4, unified_kv_triton)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro-dspark (rocm10)::step Accuracy + DSpark Accept Length Test MI35x ROCm (8-GPU DeepSeek-V4-Pro-DSpark FP4, unified_kv_triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T19:01:38Z",
    "name": "",
@@ -8153,7 +8429,7 @@
     "amd-aiter-scout.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8161,7 +8437,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:58:51Z",
@@ -8172,7 +8448,7 @@
    "jobs": [
     154455964441
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:58:51Z",
    "name": "",
@@ -8216,7 +8492,7 @@
     "amd-aiter-scout.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53-flash (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3-Flash DSA+KDA)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53-flash (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3-Flash DSA+KDA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8224,7 +8500,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:34:10Z",
@@ -8235,7 +8511,7 @@
    "jobs": [
     154455964109
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53-flash (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3-Flash DSA+KDA)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53-flash (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3-Flash DSA+KDA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:34:10Z",
    "name": "",
@@ -8286,7 +8562,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-grok2 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-grok2 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8294,7 +8570,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:21:45Z",
@@ -8305,7 +8581,7 @@
    "jobs": [
     154455963290
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-grok2 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-grok2 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:21:45Z",
    "name": "",
@@ -8349,7 +8625,7 @@
     "amd-aiter-scout.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-kimi-k31-pro (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Kimi-K3.1-Pro)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-kimi-k31-pro (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Kimi-K3.1-Pro)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8357,7 +8633,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:54:02Z",
@@ -8368,7 +8644,7 @@
    "jobs": [
     154455964125
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-kimi-k31-pro (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Kimi-K3.1-Pro)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-kimi-k31-pro (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Kimi-K3.1-Pro)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:54:02Z",
    "name": "",
@@ -8412,7 +8688,7 @@
     "amd-aiter-scout.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-muse-spark (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Muse Spark Open MXFP4 MMMU)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-muse-spark (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Muse Spark Open MXFP4 MMMU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8420,7 +8696,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:53:33Z",
@@ -8431,7 +8707,7 @@
    "jobs": [
     154455963982
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-muse-spark (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Muse Spark Open MXFP4 MMMU)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-muse-spark (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Muse Spark Open MXFP4 MMMU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:53:33Z",
    "name": "",
@@ -8447,7 +8723,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8455,7 +8731,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:57:36Z",
@@ -8466,7 +8742,7 @@
    "jobs": [
     154455963685
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:57:36Z",
    "name": "",
@@ -8482,7 +8758,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35-triton-dcp (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5 Triton DCP)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35-triton-dcp (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5 Triton DCP)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8490,7 +8766,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:32:33Z",
@@ -8501,7 +8777,7 @@
    "jobs": [
     154455963615
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35-triton-dcp (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5 Triton DCP)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35-triton-dcp (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5 Triton DCP)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:32:33Z",
    "name": "",
@@ -8545,7 +8821,7 @@
     "amd-aiter-scout.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen38-mxfp4 (rocm10)::step Accuracy Test + Performance Test MI35x ROCm (8-GPU Qwen3.8-MXFP4)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen38-mxfp4 (rocm10)::step Accuracy Test + Performance Test MI35x ROCm (8-GPU Qwen3.8-MXFP4)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8553,7 +8829,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:59:33Z",
@@ -8564,7 +8840,7 @@
    "jobs": [
     154455964613
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen38-mxfp4 (rocm10)::step Accuracy Test + Performance Test MI35x ROCm (8-GPU Qwen3.8-MXFP4)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen38-mxfp4 (rocm10)::step Accuracy Test + Performance Test MI35x ROCm (8-GPU Qwen3.8-MXFP4)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:59:33Z",
    "name": "",
@@ -8636,7 +8912,7 @@
     "amd-aiter-scout.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-minimax-m27 (rocm10)::step Accuracy Test ROCm (8-GPU MiniMax-M2.7)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-minimax-m27 (rocm10)::step Accuracy Test ROCm (8-GPU MiniMax-M2.7)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8644,7 +8920,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:29Z",
@@ -8655,7 +8931,7 @@
    "jobs": [
     154455964173
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-minimax-m27 (rocm10)::step Accuracy Test ROCm (8-GPU MiniMax-M2.7)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-minimax-m27 (rocm10)::step Accuracy Test ROCm (8-GPU MiniMax-M2.7)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:29Z",
    "name": "",
@@ -8671,7 +8947,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-8-gpu-qwen35 (rocm10)::step Accuracy Test ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-8-gpu-qwen35 (rocm10)::step Accuracy Test ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8679,7 +8955,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:39Z",
@@ -8690,7 +8966,7 @@
    "jobs": [
     154455964480
    ],
-   "key": "sgl-project/sglang::job:nightly-8-gpu-qwen35 (rocm10)::step Accuracy Test ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-8-gpu-qwen35 (rocm10)::step Accuracy Test ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:39Z",
    "name": "",
@@ -8741,7 +9017,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-accuracy-2-gpu-vlm (rocm10)::step Nightly Accuracy Test ROCm (2-GPU VLM MMMU)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-accuracy-2-gpu-vlm (rocm10)::step Nightly Accuracy Test ROCm (2-GPU VLM MMMU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8749,7 +9025,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:52Z",
@@ -8760,7 +9036,7 @@
    "jobs": [
     154455963170
    ],
-   "key": "sgl-project/sglang::job:nightly-accuracy-2-gpu-vlm (rocm10)::step Nightly Accuracy Test ROCm (2-GPU VLM MMMU)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-accuracy-2-gpu-vlm (rocm10)::step Nightly Accuracy Test ROCm (2-GPU VLM MMMU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:52Z",
    "name": "",
@@ -8776,7 +9052,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-accuracy-8-gpu (rocm10)::step Performance Test ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-accuracy-8-gpu (rocm10)::step Performance Test ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8784,7 +9060,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:29Z",
@@ -8795,7 +9071,7 @@
    "jobs": [
     154455963381
    ],
-   "key": "sgl-project/sglang::job:nightly-accuracy-8-gpu (rocm10)::step Performance Test ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-accuracy-8-gpu (rocm10)::step Performance Test ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:29Z",
    "name": "",
@@ -8811,7 +9087,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-accuracy-8-gpu-mi35x (rocm10)::step Performance Test MI35x ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-accuracy-8-gpu-mi35x (rocm10)::step Performance Test MI35x ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -8819,7 +9095,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T18:24:56Z",
@@ -8830,7 +9106,7 @@
    "jobs": [
     154455963582
    ],
-   "key": "sgl-project/sglang::job:nightly-accuracy-8-gpu-mi35x (rocm10)::step Performance Test MI35x ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-accuracy-8-gpu-mi35x (rocm10)::step Performance Test MI35x ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T18:24:56Z",
    "name": "",
@@ -9300,7 +9576,8 @@
   "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::step Launch MI355X benchmark": {
    "commits": [
     "8f7faaf1471732900c7be3941ffcc8dedcb5610e",
-    "76115e58bc1e0309133714fce838d078b4d93f0d"
+    "76115e58bc1e0309133714fce838d078b4d93f0d",
+    "8ccc88111f685ffd3412eb4e380abf812b613804"
    ],
    "context": "",
    "errors": [
@@ -9316,21 +9593,24 @@
    "job_level": "step Launch MI355X benchmark",
    "jobs": [
     152257766922,
-    154044070473
+    154044070473,
+    154892729001
    ],
    "key": "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::step Launch MI355X benchmark",
-   "last_run_at": "2026-12-17T04:08:21Z",
-   "last_seen": "2026-12-17T09:03:28Z",
+   "last_run_at": "2026-12-18T04:08:02Z",
+   "last_seen": "2026-12-18T09:25:10Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49460975065,
-    49973252784
+    49973252784,
+    50222346536
    ],
    "specific_jobs": [
     152257766922,
-    154044070473
+    154044070473,
+    154892729001
    ],
    "workflows": [
     "nightly-amd-mi355x-disagg.yml"
@@ -9410,7 +9690,7 @@
     "nightly-amd-mi355x-disagg.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-perf-2-gpu-text (rocm10)::step Performance Test (2-GPU Text Models)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-perf-2-gpu-text (rocm10)::step Performance Test (2-GPU Text Models)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -9418,7 +9698,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:10:32Z",
@@ -9429,7 +9709,7 @@
    "jobs": [
     154455963702
    ],
-   "key": "sgl-project/sglang::job:nightly-perf-2-gpu-text (rocm10)::step Performance Test (2-GPU Text Models)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-perf-2-gpu-text (rocm10)::step Performance Test (2-GPU Text Models)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:10:32Z",
    "name": "",
@@ -9480,7 +9760,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-test-1-gpu-kernel (rocm10)::step Nightly Kernel Benchmark ROCm (1-GPU)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-test-1-gpu-kernel (rocm10)::step Nightly Kernel Benchmark ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -9488,7 +9768,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:57Z",
@@ -9499,7 +9779,7 @@
    "jobs": [
     154455963233
    ],
-   "key": "sgl-project/sglang::job:nightly-test-1-gpu-kernel (rocm10)::step Nightly Kernel Benchmark ROCm (1-GPU)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-test-1-gpu-kernel (rocm10)::step Nightly Kernel Benchmark ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:57Z",
    "name": "",
@@ -9515,7 +9795,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-test-1-gpu-mi35x (rocm10)::step Nightly Test MI35x ROCm (1-GPU)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-test-1-gpu-mi35x (rocm10)::step Nightly Test MI35x ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -9523,7 +9803,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:11:23Z",
@@ -9534,7 +9814,7 @@
    "jobs": [
     154455963205
    ],
-   "key": "sgl-project/sglang::job:nightly-test-1-gpu-mi35x (rocm10)::step Nightly Test MI35x ROCm (1-GPU)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-test-1-gpu-mi35x (rocm10)::step Nightly Test MI35x ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:11:23Z",
    "name": "",
@@ -9550,7 +9830,7 @@
     "nightly-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:nightly-test-1-gpu-unit (rocm10)::step Nightly Unit Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:nightly-test-1-gpu-unit (rocm10)::step Nightly Unit Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
    ],
@@ -9558,7 +9838,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
    "first_seen": "2026-12-17T16:08:51Z",
@@ -9571,7 +9851,7 @@
     154455963222,
     154455963336
    ],
-   "key": "sgl-project/sglang::job:nightly-test-1-gpu-unit (rocm10)::step Nightly Unit Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:nightly-test-1-gpu-unit (rocm10)::step Nightly Unit Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "last_run_at": "2026-12-17T16:06:47Z",
    "last_seen": "2026-12-17T16:08:54Z",
    "name": "",
@@ -18397,9 +18677,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -18539,9 +18820,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -18614,9 +18896,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10136"
-   ]
+   "was_in": []
   },
   "P06ec08": {
    "apart": null,
@@ -18824,9 +19104,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10137"
-   ]
+   "was_in": []
   },
   "P121b75": {
    "apart": null,
@@ -18959,9 +19237,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10133"
-   ]
+   "was_in": []
   },
   "P15724c": {
    "apart": null,
@@ -19018,7 +19294,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P15d6e8",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-deepseek-v4-flash (rocm10)::step Accuracy Test ROCm (8-GPU DeepSeek-V4-Flash FP8)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-deepseek-v4-flash (rocm10)::step Accuracy Test ROCm (8-GPU DeepSeek-V4-Flash FP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963567
@@ -19102,6 +19378,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P16fe72": {
+   "apart": null,
+   "first_seen": "2026-12-18T08:46:26Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P16fe72",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoAttention-forward]"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "last_seen": "2026-12-18T08:46:26Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P1809b9": {
    "apart": null,
    "first_seen": "2026-12-16T13:11:23Z",
@@ -19124,6 +19422,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P1ae87b": {
+   "apart": null,
+   "first_seen": "2026-12-18T08:46:26Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P1ae87b",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoBlock-forward]"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "last_seen": "2026-12-18T08:46:26Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P1b2238": {
    "apart": null,
    "first_seen": "2026-12-17T16:09:01Z",
@@ -19134,7 +19454,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P1b2238",
    "incidents": [
-    "sgl-project/sglang::job:nightly-1-gpu-zimage-turbo (rocm10)::step Z-Image-Turbo Diffusion Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-1-gpu-zimage-turbo (rocm10)::step Z-Image-Turbo Diffusion Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963251
@@ -19186,9 +19506,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -19376,9 +19697,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10130"
-   ]
+   "was_in": []
   },
   "P223642": {
    "apart": null,
@@ -19894,9 +20213,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10121"
-   ]
+   "was_in": []
   },
   "P2d5bcf": {
    "apart": null,
@@ -20010,9 +20327,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10126"
-   ]
+   "was_in": []
   },
   "P30b84f": {
    "apart": null,
@@ -20068,7 +20383,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P3320e0",
    "incidents": [
-    "sgl-project/sglang::job:nightly-accuracy-2-gpu-vlm (rocm10)::step Nightly Accuracy Test ROCm (2-GPU VLM MMMU)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-accuracy-2-gpu-vlm (rocm10)::step Nightly Accuracy Test ROCm (2-GPU VLM MMMU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963170
@@ -20134,7 +20449,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P3448a9",
    "incidents": [
-    "sgl-project/sglang::job:nightly-accuracy-8-gpu (rocm10)::step Performance Test ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-accuracy-8-gpu (rocm10)::step Performance Test ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963381
@@ -20203,7 +20518,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P35eb8d",
    "incidents": [
-    "sgl-project/sglang::job:nightly-accuracy-8-gpu-mi35x (rocm10)::step Performance Test MI35x ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-accuracy-8-gpu-mi35x (rocm10)::step Performance Test MI35x ROCm (8-GPU GPT-OSS)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963582
@@ -20257,9 +20572,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10129"
-   ]
+   "was_in": []
   },
   "P3a0c7d": {
    "apart": null,
@@ -20324,6 +20637,28 @@
    "last_seen": "2026-12-16T03:41:12Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P3db8ce": {
+   "apart": null,
+   "first_seen": "2026-12-17T18:57:09Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P3db8ce",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr169"
+   ],
+   "jobs": [
+    154463574584
+   ],
+   "last_seen": "2026-12-17T18:57:09Z",
+   "merged_ids": [],
+   "pr": 169,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -20452,7 +20787,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P42e79e",
    "incidents": [
-    "sgl-project/sglang::job:nightly-test-1-gpu-kernel (rocm10)::step Nightly Kernel Benchmark ROCm (1-GPU)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-test-1-gpu-kernel (rocm10)::step Nightly Kernel Benchmark ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963233
@@ -20528,9 +20863,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10124"
-   ]
+   "was_in": []
   },
   "P452535": {
    "apart": null,
@@ -20542,7 +20875,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P452535",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-minimax-m27 (rocm10)::step Accuracy Test ROCm (8-GPU MiniMax-M2.7)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-minimax-m27 (rocm10)::step Accuracy Test ROCm (8-GPU MiniMax-M2.7)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455964173
@@ -20723,7 +21056,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P4be5fb",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-grok2 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-grok2 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963290
@@ -20835,7 +21168,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P4e5907",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-ar-fusion (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 AllReduce Fusion)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-ar-fusion (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 AllReduce Fusion)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963516
@@ -20953,9 +21286,10 @@
    ],
    "jobs": [
     152257766922,
-    154044070473
+    154044070473,
+    154892729001
    ],
-   "last_seen": "2026-12-17T09:03:28Z",
+   "last_seen": "2026-12-18T09:25:10Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -21165,9 +21499,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10132"
-   ]
+   "was_in": []
   },
   "P5a844f": {
    "apart": null,
@@ -21203,7 +21535,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P5c788f",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu (rocm10)::step Accuracy Test ROCm (8-GPU)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu (rocm10)::step Accuracy Test ROCm (8-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963852
@@ -21225,7 +21557,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P5d2171",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963685
@@ -21257,9 +21589,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10122"
-   ]
+   "was_in": []
   },
   "P5e72e6": {
    "apart": null,
@@ -21343,9 +21673,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -21450,7 +21781,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P664189",
    "incidents": [
-    "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m31-flash-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3.1-Flash MXFP4 + DSpark)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m31-flash-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3.1-Flash MXFP4 + DSpark)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963714
@@ -21472,7 +21803,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P664d1a",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Pro FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Pro FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963787
@@ -21546,9 +21877,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -21655,7 +21987,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P6ccaa4",
    "incidents": [
-    "sgl-project/sglang::job:nightly-4-gpu-mi35x-deepseek-v41-flash (rocm10)::step Accuracy Test MI35x ROCm (4-GPU DeepSeek-V4.1-Flash)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-4-gpu-mi35x-deepseek-v41-flash (rocm10)::step Accuracy Test MI35x ROCm (4-GPU DeepSeek-V4.1-Flash)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963541
@@ -21848,6 +22180,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P6f5f58": {
+   "apart": null,
+   "first_seen": "2026-12-18T05:34:13Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P6f5f58",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr299"
+   ],
+   "jobs": [
+    154828249663
+   ],
+   "last_seen": "2026-12-18T05:34:13Z",
+   "merged_ids": [],
+   "pr": 299,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P7164d1": {
    "apart": null,
    "first_seen": "2026-12-15T04:43:31Z",
@@ -21991,7 +22345,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P73cd20",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-kimi-k31-pro (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Kimi-K3.1-Pro)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-kimi-k31-pro (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Kimi-K3.1-Pro)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455964125
@@ -22084,9 +22438,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22125,7 +22480,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P78410a",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455964441
@@ -22261,12 +22616,34 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P7b1a2a",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-hicache (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1 HiCache)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-hicache (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1 HiCache)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963188
    ],
    "last_seen": "2026-12-17T18:03:35Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P7b729a": {
+   "apart": null,
+   "first_seen": "2026-12-18T08:46:26Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P7b729a",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoModel-forward]"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22288,9 +22665,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22571,6 +22949,30 @@
    "suspect": null,
    "was_in": []
   },
+  "P838258": {
+   "apart": null,
+   "first_seen": "2026-12-18T02:27:52Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P838258",
+   "incidents": [
+    "sgl-project/sglang::job:base-b-disaggregation-test-large-8-gpu-amd-mi35x (rocm10)::step Run test_disaggregation::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
+   ],
+   "jobs": [
+    154329384230
+   ],
+   "last_seen": "2026-12-18T02:27:52Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": [
+    "R10120"
+   ]
+  },
   "P840440": {
    "apart": null,
    "first_seen": "2026-12-17T20:40:31Z",
@@ -22615,9 +23017,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10135"
-   ]
+   "was_in": []
   },
   "P86593b": {
    "apart": null,
@@ -22651,7 +23051,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P86929d",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen38-mxfp4 (rocm10)::step Accuracy Test + Performance Test MI35x ROCm (8-GPU Qwen3.8-MXFP4)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen38-mxfp4 (rocm10)::step Accuracy Test + Performance Test MI35x ROCm (8-GPU Qwen3.8-MXFP4)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455964613
@@ -22761,7 +23161,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P8c5edb",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-muse-spark (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Muse Spark Open MXFP4 MMMU)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-muse-spark (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Muse Spark Open MXFP4 MMMU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963982
@@ -22806,7 +23206,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P8e410b",
    "incidents": [
-    "sgl-project/sglang::job:nightly-test-1-gpu-mi35x (rocm10)::step Nightly Test MI35x ROCm (1-GPU)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-test-1-gpu-mi35x (rocm10)::step Nightly Test MI35x ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963205
@@ -22877,7 +23277,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P8fa349",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53-flash (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3-Flash DSA+KDA)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-glm53-flash (rocm10)::step Accuracy Test MI35x ROCm (8-GPU GLM-5.3-Flash DSA+KDA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455964109
@@ -22899,7 +23299,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P906551",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-kv-fp8 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 KV FP8)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-kv-fp8 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4 KV FP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963320
@@ -23058,7 +23458,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P95f068",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4 (rocm10)::step Accuracy Test MI35x ROCm (8-GPU DeepSeek-R1-MXFP4)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963315
@@ -23124,7 +23524,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P97753f",
    "incidents": [
-    "sgl-project/sglang::job:nightly-test-1-gpu-unit (rocm10)::step Nightly Unit Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-test-1-gpu-unit (rocm10)::step Nightly Unit Test ROCm (1-GPU)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963222,
@@ -23132,6 +23532,28 @@
     154455964395
    ],
    "last_seen": "2026-12-17T16:08:54Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P98f53d": {
+   "apart": null,
+   "first_seen": "2026-12-18T08:46:26Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P98f53d",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_ergo_forward_drift.py::test_served_forward[ErgoMoEFeedForward-forward]"
+   ],
+   "jobs": [
+    154922428213
+   ],
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -23205,9 +23627,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10127"
-   ]
+   "was_in": []
   },
   "P9c1768": {
    "apart": null,
@@ -23559,9 +23979,10 @@
    "jobs": [
     152291267691,
     153179468489,
-    154068033817
+    154068033817,
+    154922428213
    ],
-   "last_seen": "2026-12-17T05:40:35Z",
+   "last_seen": "2026-12-18T08:46:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -23589,9 +24010,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10131"
-   ]
+   "was_in": []
   },
   "Pa80749": {
    "apart": null,
@@ -23851,9 +24270,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10125"
-   ]
+   "was_in": []
   },
   "Pacb289": {
    "apart": null,
@@ -23960,10 +24377,9 @@
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr169"
    ],
    "jobs": [
-    153404953792,
-    154463574584
+    153404953792
    ],
-   "last_seen": "2026-12-17T18:57:09Z",
+   "last_seen": "2026-12-16T16:09:28Z",
    "merged_ids": [],
    "pr": 169,
    "report_ids": [],
@@ -24034,9 +24450,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10134"
-   ]
+   "was_in": []
   },
   "Pb458e4": {
    "apart": null,
@@ -24228,7 +24642,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pb954bf",
    "incidents": [
-    "sgl-project/sglang::job:nightly-perf-2-gpu-text (rocm10)::step Performance Test (2-GPU Text Models)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-perf-2-gpu-text (rocm10)::step Performance Test (2-GPU Text Models)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963702
@@ -24303,7 +24717,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pbde0fa",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-qwen35 (rocm10)::step Accuracy Test ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-qwen35 (rocm10)::step Accuracy Test ROCm (8-GPU Qwen 3.5)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455964480
@@ -24325,7 +24739,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pbdf73e",
    "incidents": [
-    "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m3 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3 MXFP8)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-4-gpu-mi35x-minimax-m3 (rocm10)::step Accuracy Test MI35x ROCm (4-GPU MiniMax-M3 MXFP8)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963886
@@ -24429,9 +24843,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10128"
-   ]
+   "was_in": []
   },
   "Pc27014": {
    "apart": null,
@@ -24511,7 +24923,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pc917a3",
    "incidents": [
-    "sgl-project/sglang::job:nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm10)::step Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm10)::step Qwen3.8-Flash-Next-FP8 Accuracy MI35x ROCm::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963497
@@ -24536,9 +24948,10 @@
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check image-baked-mono-server-startup::the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' @image-baked-mono-server-startup"
    ],
    "jobs": [
-    154068033871
+    154068033871,
+    154922428154
    ],
-   "last_seen": "2026-12-17T06:40:41Z",
+   "last_seen": "2026-12-18T08:25:44Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -24555,7 +24968,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pc9f76e",
    "incidents": [
-    "sgl-project/sglang::job:nightly-2-gpu-mi35x-deepseek-r1-mxfp4-tp2 (rocm10)::step Accuracy Test MI35x ROCm (2-GPU DeepSeek-R1-MXFP4 TP2)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-2-gpu-mi35x-deepseek-r1-mxfp4-tp2 (rocm10)::step Accuracy Test MI35x ROCm (2-GPU DeepSeek-R1-MXFP4 TP2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963367
@@ -24577,7 +24990,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pcbf444",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-flash (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Flash FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-flash (rocm10)::step Accuracy + Performance Test MI35x ROCm (8-GPU DeepSeek-V4-Flash FP8 + FP4, triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963793
@@ -24669,7 +25082,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pd096cd",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro-dspark (rocm10)::step Accuracy + DSpark Accept Length Test MI35x ROCm (8-GPU DeepSeek-V4-Pro-DSpark FP4, unified_kv_triton)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-v4-pro-dspark (rocm10)::step Accuracy + DSpark Accept Length Test MI35x ROCm (8-GPU DeepSeek-V4-Pro-DSpark FP4, unified_kv_triton)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963905
@@ -24815,9 +25228,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10079"
-   ]
+   "was_in": []
   },
   "Pd6cffd": {
    "apart": null,
@@ -25126,7 +25537,7 @@
    "group_at": "2026-12-17T19:57:02Z",
    "id": "Pe06418",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr272"
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr272"
    ],
    "jobs": [
     154458849267
@@ -25307,7 +25718,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pe8dc9a",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-glm53 (rocm10)::step Accuracy Test ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-glm53 (rocm10)::step Accuracy Test ROCm (8-GPU GLM-5.3 FP8 DSA)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455964114
@@ -25342,9 +25753,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10120"
-   ]
+   "was_in": []
   },
   "Peab329": {
    "apart": null,
@@ -25422,7 +25831,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pec7951",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-grok2 (rocm10)::step Accuracy Test ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-grok2 (rocm10)::step Accuracy Test ROCm (8-GPU Grok2)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963419
@@ -25444,7 +25853,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Ped19e6",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35-triton-dcp (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5 Triton DCP)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-qwen35-triton-dcp (rocm10)::step Accuracy Test MI35x ROCm (8-GPU Qwen 3.5 Triton DCP)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963615
@@ -25794,7 +26203,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pf52d78",
    "incidents": [
-    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-tp4 (rocm10)::step Accuracy Test MI35x ROCm (DeepSeek-R1-MXFP4 TP4 MTP)::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:nightly-8-gpu-mi35x-deepseek-r1-mxfp4-tp4 (rocm10)::step Accuracy Test MI35x ROCm (DeepSeek-R1-MXFP4 TP4 MTP)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py"
    ],
    "jobs": [
     154455963584
@@ -25922,9 +26331,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10123"
-   ]
+   "was_in": []
   },
   "Pfa6f52": {
    "apart": null,
@@ -26038,5 +26445,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-18T00:58:58Z"
+ "updated": "2026-12-18T10:01:06Z"
 }
