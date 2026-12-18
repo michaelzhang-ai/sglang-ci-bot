@@ -19058,7 +19058,7 @@
    ]
   }
  },
- "next_rid": 10346,
+ "next_rid": 10351,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -20084,8 +20084,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10346",
+   "group_at": "2026-12-18T22:25:36Z",
    "id": "P210b95",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] @unit-tests-base #pr341"
@@ -22202,8 +22202,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10347",
+   "group_at": "2026-12-18T22:25:36Z",
    "id": "P63cfde",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v4/draft_sampler.py] #pr341"
@@ -23195,8 +23195,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10348",
+   "group_at": "2026-12-18T22:25:36Z",
    "id": "P7bb7ef",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] #pr341"
@@ -24302,8 +24302,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10349",
+   "group_at": "2026-12-18T22:25:36Z",
    "id": "P9ffc9f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] @unit-tests-base #pr341"
@@ -25593,7 +25593,7 @@
   "Pd07391": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10058",
@@ -25706,7 +25706,7 @@
   "Pd38056": {
    "apart": null,
    "first_seen": "2026-12-16T17:56:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10163",
@@ -25728,7 +25728,7 @@
   "Pd64693": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10068",
@@ -25752,8 +25752,12 @@
   "Pd6a161": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
+   "fix_pr": {
+    "number": 59173,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10309",
    "group_at": "2026-12-18T00:58:58Z",
@@ -25800,8 +25804,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10350",
+   "group_at": "2026-12-18T22:25:36Z",
    "id": "Pd7f33d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] #pr341"
@@ -25889,7 +25893,7 @@
   "Pdaf759": {
    "apart": null,
    "first_seen": "2026-12-16T16:29:01Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10159",
@@ -26000,7 +26004,7 @@
   "Pdd2c20": {
    "apart": null,
    "first_seen": "2026-12-15T09:32:43Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10032",
@@ -26070,8 +26074,12 @@
   "Pdef1fb": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
+   "fix_pr": {
+    "number": 59167,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10080",
    "group_at": "2026-12-16T22:46:12Z",
@@ -26185,7 +26193,7 @@
   "Pe2e805": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T22:25:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10059",
