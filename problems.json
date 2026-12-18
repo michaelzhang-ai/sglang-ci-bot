@@ -83,6 +83,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T05:20:44Z",
@@ -173,6 +174,39 @@
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log": {
+   "commits": [
+    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+   ],
+   "context": "",
+   "errors": [
+    "no results: pytest timed out; see the job log"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-18T05:20:38Z",
+   "first_seen": "2026-12-18T10:11:34Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    154922428118
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log",
+   "last_run_at": "2026-12-18T05:20:38Z",
+   "last_seen": "2026-12-18T10:11:34Z",
+   "name": "check server-tests",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50231496411
+   ],
+   "specific_jobs": [
+    154922428118
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::step Run on the CI node": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c"
@@ -181,6 +215,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T05:20:44Z",
@@ -216,6 +251,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T06:41:30Z",
@@ -247,6 +283,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T07:18:59Z",
@@ -275,6 +312,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T09:17:39Z",
@@ -303,6 +341,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T08:48:25Z",
@@ -333,6 +372,7 @@
    "errors": [
     "The operation was canceled."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T07:18:59Z",
@@ -366,6 +406,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T09:17:39Z",
@@ -394,6 +435,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T08:48:25Z",
@@ -490,6 +532,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T14:44:02Z",
@@ -525,6 +568,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T06:31:30Z",
@@ -560,6 +604,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T05:00:38Z",
@@ -593,6 +638,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -623,6 +669,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T06:31:30Z",
@@ -656,6 +703,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -719,6 +767,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T06:31:30Z",
@@ -752,6 +801,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -846,6 +896,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -874,6 +925,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -904,6 +956,7 @@
    "errors": [
     "The operation was canceled."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -937,6 +990,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -965,6 +1019,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-17T06:31:44Z",
@@ -1048,6 +1103,39 @@
    ],
    "specific_jobs": [
     154294950922
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr273": {
+   "commits": [
+    "76ce03bf1481dfeb7612256a89368ffc88075200"
+   ],
+   "context": "",
+   "errors": [
+    "no results: pytest timed out; see the job log"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-18T07:01:10Z",
+   "first_seen": "2026-12-18T14:40:29Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+   ],
+   "jobs": [
+    155033329939
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr273",
+   "last_run_at": "2026-12-18T07:01:10Z",
+   "last_seen": "2026-12-18T14:40:29Z",
+   "name": "check server-tests",
+   "pr": 273,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50244621457
+   ],
+   "specific_jobs": [
+    155033329939
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1160,6 +1248,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1195,6 +1284,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1230,6 +1320,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1265,6 +1356,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1300,6 +1392,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1335,6 +1428,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1370,6 +1464,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1405,6 +1500,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T14:49:40Z",
@@ -1440,6 +1536,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T06:31:30Z",
@@ -1475,6 +1572,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T10:23:45Z",
@@ -1512,6 +1610,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T16:15:35Z",
@@ -1547,6 +1646,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T07:10:12Z",
@@ -1582,6 +1682,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T17:05:15Z",
@@ -1617,6 +1718,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:48:59Z",
@@ -1652,6 +1754,7 @@
    "errors": [
     "Error: failed to connect to spurctld"
    ],
+   "exception_msg": "Error: failed to connect to spurctld",
    "exception_sig": "Error: failed to connect to spurctld",
    "file": "",
    "first_run_at": "2026-12-17T14:07:41Z",
@@ -1687,6 +1790,7 @@
    "errors": [
     "Error: failed to connect to spurctld"
    ],
+   "exception_msg": "Error: failed to connect to spurctld",
    "exception_sig": "Error: failed to connect to spurctld",
    "file": "",
    "first_run_at": "2026-12-17T14:07:42Z",
@@ -1722,6 +1826,7 @@
    "errors": [
     "Error: failed to connect to spurctld"
    ],
+   "exception_msg": "Error: failed to connect to spurctld",
    "exception_sig": "Error: failed to connect to spurctld",
    "file": "",
    "first_run_at": "2026-12-17T14:07:41Z",
@@ -1757,6 +1862,7 @@
    "errors": [
     "Error: failed to connect to spurctld"
    ],
+   "exception_msg": "Error: failed to connect to spurctld",
    "exception_sig": "Error: failed to connect to spurctld",
    "file": "",
    "first_run_at": "2026-12-17T14:16:33Z",
@@ -1792,6 +1898,7 @@
    "errors": [
     "Error: failed to connect to spurctld"
    ],
+   "exception_msg": "Error: failed to connect to spurctld",
    "exception_sig": "Error: failed to connect to spurctld",
    "file": "",
    "first_run_at": "2026-12-17T14:16:33Z",
@@ -5613,6 +5720,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -5648,6 +5756,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -5683,6 +5792,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -5724,6 +5834,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -5765,6 +5876,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -5800,6 +5912,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -5835,6 +5948,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -5870,6 +5984,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -5905,6 +6020,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -5940,6 +6056,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -5975,6 +6092,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6010,6 +6128,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6045,6 +6164,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6080,6 +6200,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6115,6 +6236,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6164,6 +6286,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6213,6 +6336,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6248,6 +6372,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6283,6 +6408,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6318,6 +6444,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6353,6 +6480,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6388,6 +6516,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6423,6 +6552,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6458,6 +6588,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6493,6 +6624,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6528,6 +6660,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6563,6 +6696,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T14:05:07Z",
@@ -6598,6 +6732,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T14:05:07Z",
@@ -6633,6 +6768,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -6668,6 +6804,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -6703,6 +6840,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -6738,6 +6876,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -6773,6 +6912,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -6808,6 +6948,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -6843,6 +6984,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6882,6 +7024,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -6921,6 +7064,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -6962,6 +7106,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -7003,6 +7148,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -7040,6 +7186,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -7077,6 +7224,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -7112,6 +7260,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -7147,6 +7296,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -7182,6 +7332,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -7217,6 +7368,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T14:05:07Z",
@@ -7252,6 +7404,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T14:05:07Z",
@@ -7287,6 +7440,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -7322,6 +7476,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -7363,6 +7518,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -7402,6 +7558,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -7432,6 +7589,7 @@
    "errors": [
     "Process completed with exit code 100."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T14:15:13Z",
@@ -7467,6 +7625,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
@@ -7504,6 +7663,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T13:09:17Z",
@@ -7541,6 +7701,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7576,6 +7737,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7611,6 +7773,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7646,6 +7809,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7681,6 +7845,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7716,6 +7881,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7751,6 +7917,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7784,6 +7951,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -7814,6 +7982,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7849,6 +8018,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7884,6 +8054,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7919,6 +8090,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7954,6 +8126,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -7989,6 +8162,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8024,6 +8198,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8059,6 +8234,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8094,6 +8270,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8129,6 +8306,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8164,6 +8342,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8199,6 +8378,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8234,6 +8414,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8269,6 +8450,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8304,6 +8486,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8339,6 +8522,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8374,6 +8558,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8407,6 +8592,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -8437,6 +8623,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8470,6 +8657,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -8500,6 +8688,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8535,6 +8724,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8570,6 +8760,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8603,6 +8794,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -8633,6 +8825,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8666,6 +8859,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -8696,6 +8890,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8731,6 +8926,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8766,6 +8962,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8799,6 +8996,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -8829,6 +9027,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8862,6 +9061,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -8890,6 +9090,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T02:06:17Z",
@@ -8920,6 +9121,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8955,6 +9157,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -8990,6 +9193,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9025,6 +9229,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9060,6 +9265,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9095,6 +9301,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9128,6 +9335,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:17:07Z",
@@ -9156,6 +9364,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T05:45:31Z",
@@ -9184,6 +9393,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:19Z",
@@ -9212,6 +9422,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T05:34:30Z",
@@ -9240,6 +9451,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:20Z",
@@ -9268,6 +9480,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:39:23Z",
@@ -9296,6 +9509,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:50:24Z",
@@ -9324,6 +9538,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:28:22Z",
@@ -9352,6 +9567,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:28:08Z",
@@ -9380,6 +9596,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T04:08:04Z",
@@ -9409,6 +9626,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:03Z",
@@ -9439,6 +9657,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:19Z",
@@ -9467,6 +9686,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:20Z",
@@ -9495,6 +9715,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T05:12:27Z",
@@ -9523,6 +9744,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T05:23:28Z",
@@ -9551,6 +9773,7 @@
    ],
    "context": "",
    "errors": [],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T05:01:25Z",
@@ -9583,6 +9806,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:03Z",
@@ -9625,6 +9849,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:03Z",
@@ -9662,6 +9887,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T04:11:03Z",
@@ -9698,6 +9924,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9733,6 +9960,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9768,6 +9996,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9803,6 +10032,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9838,6 +10068,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T16:06:47Z",
@@ -9877,6 +10108,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:08:30Z",
@@ -9911,6 +10143,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T10:08:30Z",
@@ -9947,6 +10180,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T10:15:10Z",
@@ -9976,12 +10210,14 @@
    "commits": [
     "b85e101958d7de7cf7bedf137a31d601adcdda6f",
     "7780d4afbb6b50a4ec465a0b027cbc5efb826753",
-    "9e4afec8f720f73d1a791dfe8a6fbd505fefc7f3"
+    "9e4afec8f720f73d1a791dfe8a6fbd505fefc7f3",
+    "ff1c778c4e299aa7f4c6b3329987af7a2c3ea27d"
    ],
    "context": "",
    "errors": [
     "CalledProcessError: Command '['docker', 'buildx', 'build', '-f',"
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T11:06:54Z",
@@ -9991,18 +10227,20 @@
    "jobs": [
     152476714658,
     153367081701,
-    154252942061
+    154252942061,
+    155090556454
    ],
    "key": "sgl-project/sglang::job:publish (rocm10-mi30x)::step Build image via miles docker/build.py and tag with date",
-   "last_run_at": "2026-12-17T11:04:51Z",
-   "last_seen": "2026-12-17T11:15:49Z",
+   "last_run_at": "2026-12-18T11:04:44Z",
+   "last_seen": "2026-12-18T11:14:18Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49525752119,
     49781927277,
-    50038118035
+    50038118035,
+    50282054232
    ],
    "workflows": [
     "release-docker-amd-miles-rocm10-nightly.yml"
@@ -10016,6 +10254,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T14:05:07Z",
@@ -10051,6 +10290,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-16T14:10:22Z",
@@ -10086,6 +10326,7 @@
    "errors": [
     "NameError: name 'register_kernel' is not defined"
    ],
+   "exception_msg": "NameError: name 'register_kernel' is not defined",
    "exception_sig": "NameError: name 'register_kernel' is not defined @ layernorm/__init__.py",
    "file": "",
    "first_run_at": "2026-12-17T14:05:07Z",
@@ -10123,6 +10364,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T22:12:07Z",
@@ -10164,6 +10406,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T22:13:46Z",
@@ -10205,6 +10448,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T22:12:06Z",
@@ -10246,6 +10490,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T22:12:06Z",
@@ -10287,6 +10532,7 @@
    "errors": [
     "Process completed with exit code 1."
    ],
+   "exception_msg": "",
    "exception_sig": "",
    "file": "",
    "first_run_at": "2026-12-15T22:12:07Z",
@@ -11729,7 +11975,8 @@
   },
   "sgl-project/sglang::test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py::TestGLM52MXFP4AgentXMI35x.test_agentx_point": {
    "commits": [
-    "a24f64d7e9b676c21028c1872f27081e8d61d2e4"
+    "a24f64d7e9b676c21028c1872f27081e8d61d2e4",
+    "5a035f770d05384acb2df7b29459a6479859d50f"
    ],
    "context": "",
    "errors": [
@@ -11739,24 +11986,30 @@
    "first_run_at": "2026-12-16T14:10:22Z",
    "first_seen": "2026-12-16T14:56:32Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     153485838698,
-    153485838802
+    153485838802,
+    155192706853,
+    155192706890
    ],
    "key": "sgl-project/sglang::test/registered/amd/perf/mi35x/test_glm52_mxfp4_agentx_mi35x.py::TestGLM52MXFP4AgentXMI35x.test_agentx_point",
-   "last_run_at": "2026-12-16T14:10:22Z",
-   "last_seen": "2026-12-16T19:49:21Z",
+   "last_run_at": "2026-12-18T14:09:09Z",
+   "last_seen": "2026-12-18T15:49:10Z",
    "name": "TestGLM52MXFP4AgentXMI35x.test_agentx_point",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49816144682
+    49816144682,
+    50312095571
    ],
    "specific_jobs": [
     153485838698,
-    153485838802
+    153485838802,
+    155192706853,
+    155192706890
    ],
    "workflows": [
     "nightly-benchmark-amd.yml"
@@ -21516,9 +21769,10 @@
    "jobs": [
     152476714658,
     153367081701,
-    154252942061
+    154252942061,
+    155090556454
    ],
-   "last_seen": "2026-12-17T11:15:49Z",
+   "last_seen": "2026-12-18T11:14:18Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22969,9 +23223,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10120"
-   ]
+   "was_in": []
   },
   "P840440": {
    "apart": null,
@@ -24332,9 +24584,11 @@
    ],
    "jobs": [
     153485838698,
-    153485838802
+    153485838802,
+    155192706853,
+    155192706890
    ],
-   "last_seen": "2026-12-16T19:49:21Z",
+   "last_seen": "2026-12-18T15:49:10Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -25296,6 +25550,28 @@
    "last_seen": "2026-12-17T22:21:25Z",
    "merged_ids": [],
    "pr": 344,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pda9323": {
+   "apart": null,
+   "first_seen": "2026-12-18T10:11:34Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pda9323",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log"
+   ],
+   "jobs": [
+    154922428118
+   ],
+   "last_seen": "2026-12-18T10:11:34Z",
+   "merged_ids": [],
+   "pr": 0,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -26377,6 +26653,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pfbbf3b": {
+   "apart": null,
+   "first_seen": "2026-12-18T14:40:29Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pfbbf3b",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr273"
+   ],
+   "jobs": [
+    155033329939
+   ],
+   "last_seen": "2026-12-18T14:40:29Z",
+   "merged_ids": [],
+   "pr": 273,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pfdc786": {
    "apart": null,
    "first_seen": "2026-12-15T04:43:31Z",
@@ -26445,5 +26743,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-18T10:01:06Z"
+ "updated": "2026-12-18T17:53:14Z"
 }
