@@ -18868,7 +18868,7 @@
    ]
   }
  },
- "next_rid": 10344,
+ "next_rid": 10346,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -24197,7 +24197,7 @@
   "Pa51be6": {
    "apart": null,
    "first_seen": "2026-12-16T19:03:20Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10164",
@@ -24336,7 +24336,7 @@
   "Paa883e": {
    "apart": null,
    "first_seen": "2026-12-16T03:15:28Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10072",
@@ -24527,7 +24527,7 @@
   "Pacb289": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10063",
@@ -24551,7 +24551,7 @@
   "Pad49b2": {
    "apart": null,
    "first_seen": "2026-12-16T03:20:44Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10074",
@@ -24573,7 +24573,7 @@
   "Pad72cd": {
    "apart": null,
    "first_seen": "2026-12-16T14:56:32Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10152",
@@ -24665,7 +24665,7 @@
   "Pb1d362": {
    "apart": null,
    "first_seen": "2026-12-16T09:03:18Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10102",
@@ -24933,8 +24933,12 @@
   "Pbd14e8": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
+   "fix_pr": {
+    "number": 59173,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10079",
    "group_at": "2026-12-16T22:46:12Z",
@@ -25259,7 +25263,7 @@
   "Pccb93e": {
    "apart": null,
    "first_seen": "2026-12-16T01:14:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-18T17:53:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10057",
@@ -25560,8 +25564,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10344",
+   "group_at": "2026-12-18T17:53:14Z",
    "id": "Pda9323",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log"
@@ -26659,8 +26663,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10345",
+   "group_at": "2026-12-18T17:53:14Z",
    "id": "Pfbbf3b",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr273"
