@@ -21630,7 +21630,7 @@
    ]
   }
  },
- "next_rid": 10366,
+ "next_rid": 10371,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -21793,8 +21793,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10366",
+   "group_at": "2026-12-19T12:44:31Z",
    "id": "P03a99d",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr341"
@@ -25084,11 +25084,11 @@
   "P676174": {
    "apart": null,
    "first_seen": "2026-12-19T06:33:50Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10367",
+   "group_at": "2026-12-19T12:44:31Z",
    "id": "P676174",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/single_test_file/test_diffusion_bcg_tp2_zimage_turbo.py::TestDiffusionBCGTP2ZImageTurbo.test_zimage_turbo_bcg_generates_under_tp2"
@@ -25339,11 +25339,11 @@
   "P6e54e2": {
    "apart": null,
    "first_seen": "2026-12-19T10:29:55Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10369",
+   "group_at": "2026-12-19T12:44:31Z",
    "id": "P6e54e2",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_mtp_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics"
@@ -25584,11 +25584,11 @@
   "P72a6aa": {
    "apart": null,
    "first_seen": "2026-12-19T07:02:42Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10368",
+   "group_at": "2026-12-19T12:44:31Z",
    "id": "P72a6aa",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[audio_codec]",
@@ -26318,11 +26318,11 @@
   "P82d50d": {
    "apart": null,
    "first_seen": "2026-12-19T10:29:55Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10370",
+   "group_at": "2026-12-19T12:44:31Z",
    "id": "P82d50d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens"
@@ -29303,7 +29303,7 @@
   "Pe4f233": {
    "apart": null,
    "first_seen": "2026-12-19T01:55:34Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10358",
@@ -29439,7 +29439,7 @@
   "Peb25c0": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10242",
@@ -29665,7 +29665,7 @@
   "Pf0a9af": {
    "apart": null,
    "first_seen": "2026-12-17T03:42:46Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10226",
@@ -29687,7 +29687,7 @@
   "Pf1e5cd": {
    "apart": null,
    "first_seen": "2026-12-15T14:15:10Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T12:44:31Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10037",
