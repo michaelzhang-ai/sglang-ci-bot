@@ -192,6 +192,132 @@
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check image-baked-mono-server-startup::the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'? @image-baked-mono-server-startup": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "image-baked-mono-server-startup",
+   "errors": [
+    "the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'?"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check image-baked-mono-server-startup::the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'? @image-baked-mono-server-startup",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "check image-baked-mono-server-startup",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "specific_jobs": [
+    155659897307
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-accuracy": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "gsm8k: monokernels on: server did not start \u00b7 gpqa: monokernels on: server did not start \u00b7 aime26: monokernels on: server did not start"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-accuracy",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "check server-accuracy",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-speed": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "monokernels on: server did not start"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-speed",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "check server-speed",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-startup::TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'?": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'?"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-startup::TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'?",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "check server-startup",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "specific_jobs": [
+    155659897307
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
@@ -2191,6 +2317,186 @@
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelBf16State.test_each_covered_layer_within_its_numerics": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/e2e/test_glm53_flash_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelBf16State.test_each_covered_layer_within_its_numerics",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "TestMonokernelBf16State.test_each_covered_layer_within_its_numerics",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelCheck.test_each_covered_layer_within_its_numerics": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/e2e/test_glm53_flash_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelCheck.test_each_covered_layer_within_its_numerics",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "TestMonokernelCheck.test_each_covered_layer_within_its_numerics",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelDecode.test_covered_steps_match_prefill": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: Server process exited with code -9. Check server logs for errors."
+   ],
+   "file": "test/e2e/test_glm53_flash_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelDecode.test_covered_steps_match_prefill",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "TestMonokernelDecode.test_covered_steps_match_prefill",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelDecode.test_gsm8k_past_the_largest_width": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: Server process exited with code -9. Check server logs for errors."
+   ],
+   "file": "test/e2e/test_glm53_flash_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelDecode.test_gsm8k_past_the_largest_width",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "TestMonokernelDecode.test_gsm8k_past_the_largest_width",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: Server process exited with code -9. Check server logs for errors."
+   ],
+   "file": "test/e2e/test_glm53_flash_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/e2e/test_glm53_flash_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T18:52:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T18:52:47Z",
+   "name": "TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelMtp.test_gsm8k_and_accept_length_on_the_kernels #pr28": {
    "commits": [
     "11d76c15130f9d42ce39727d02f7723e2db35d53"
@@ -2849,6 +3155,39 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py]": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: sgl_amd_mono/deepseek_v41/draft_sampler.py: no file matches kernels/plugin_kernels/nvidia/spec.py"
+   ],
+   "file": "test/unit/test_contract.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T19:09:11Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897320
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py]",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
+   "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "specific_jobs": [
+    155659897320
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] #pr341": {
    "commits": [
     "cd4592947b02708f0cd6b6bee6954797908620df"
@@ -2880,6 +3219,39 @@
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] @image-baked-mono-unit-tests": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "image-baked-mono-unit-tests",
+   "errors": [
+    "AssertionError: sgl_amd_mono/deepseek_v41/draft_sampler.py: no file matches kernels/plugin_kernels/nvidia/spec.py"
+   ],
+   "file": "test/unit/test_contract.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T19:09:11Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897320
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] @image-baked-mono-unit-tests",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
+   "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "specific_jobs": [
+    155659897320
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
   "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] @unit-tests-base #pr341": {
@@ -3079,7 +3451,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -3092,17 +3465,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/accept.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -3110,13 +3485,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -3488,7 +3865,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "",
    "errors": [
@@ -3501,17 +3879,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -3519,13 +3899,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -3691,7 +4073,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -3704,17 +4087,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -3722,13 +4107,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -4194,7 +4581,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -4207,17 +4595,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/qwen38_flash_next/draft.py]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -4225,13 +4615,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5314,7 +5706,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -5327,17 +5720,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -5345,13 +5740,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5493,7 +5890,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -5506,17 +5904,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_run_self_attn]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -5524,13 +5924,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5606,7 +6008,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -5619,17 +6022,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-forward]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -5637,13 +6042,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5851,7 +6258,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -5864,17 +6272,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_a_draft_step_on_shared_sparse_indices_is_refused[hybrid]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -5882,13 +6292,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -5964,7 +6376,8 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-unit-tests",
    "errors": [
@@ -5977,17 +6390,19 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_step_on_shared_sparse_indices_is_refused[qsa] @image-baked-mono-unit-tests",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "name": "test_a_draft_step_on_shared_sparse_indices_is_refused[qsa]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -5995,13 +6410,15 @@
     49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -10618,7 +11035,8 @@
   },
   "sgl-project/sglang::job:publish (gfx950-rocm724, all)::step Build and Push to rocm/sgl-dev": {
    "commits": [
-    "bad1dc8b9e8558860f7eb3f1d9385c66593cc593"
+    "bad1dc8b9e8558860f7eb3f1d9385c66593cc593",
+    "e80ab22ff351664cd683513c9b57e0f50b905190"
    ],
    "context": "",
    "errors": [
@@ -10632,19 +11050,22 @@
    "images": [],
    "job_level": "step Build and Push to rocm/sgl-dev",
    "jobs": [
-    152441720372
+    152441720372,
+    155742389124
    ],
    "key": "sgl-project/sglang::job:publish (gfx950-rocm724, all)::step Build and Push to rocm/sgl-dev",
-   "last_run_at": "2026-12-15T10:15:10Z",
-   "last_seen": "2026-12-15T13:24:19Z",
+   "last_run_at": "2026-12-19T10:07:27Z",
+   "last_seen": "2026-12-19T13:34:36Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49515717096
+    49515717096,
+    50474384333
    ],
    "specific_jobs": [
-    152441720372
+    152441720372,
+    155742389124
    ],
    "workflows": [
     "release-docker-amd-rocm720-nightly.yml"
@@ -12363,7 +12784,8 @@
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_vision_tower.py::test_replicated_video_tower_matches_native_tp1": {
    "commits": [
     "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
-    "c4d8b7912bccf5eae55e3b81032edcd993980498"
+    "c4d8b7912bccf5eae55e3b81032edcd993980498",
+    "baffaeffdfe57a89eac307708a09294333dfc16d"
    ],
    "context": "",
    "errors": [
@@ -12375,27 +12797,31 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261218"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261218",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261219"
    ],
    "jobs": [
     153089982730,
     153089982732,
-    155578509021
+    155578509021,
+    155793910658
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_vision_tower.py::test_replicated_video_tower_matches_native_tp1",
-   "last_run_at": "2026-12-19T01:09:06Z",
-   "last_seen": "2026-12-19T02:31:51Z",
+   "last_run_at": "2026-12-19T13:07:47Z",
+   "last_seen": "2026-12-19T14:13:08Z",
    "name": "test_replicated_video_tower_matches_native_tp1",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49698534111,
-    50423217835
+    50423217835,
+    50491133280
    ],
    "specific_jobs": [
     153089982730,
     153089982732,
-    155578509021
+    155578509021,
+    155793910658
    ],
    "workflows": [
     "amd-aiter-scout.yml",
@@ -12732,7 +13158,8 @@
    "commits": [
     "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
     "c4d8b7912bccf5eae55e3b81032edcd993980498",
-    "4719299cab15377652c12d62253484f5166aa4e0"
+    "4719299cab15377652c12d62253484f5166aa4e0",
+    "baffaeffdfe57a89eac307708a09294333dfc16d"
    ],
    "context": "",
    "errors": [
@@ -12745,24 +13172,27 @@
     "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261218",
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261219"
    ],
    "jobs": [
     153089982621,
     153089982718,
     155578509013,
-    155639534766
+    155639534766,
+    155793910756
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_runtime_utils_regressions.py",
-   "last_run_at": "2026-12-19T04:10:41Z",
-   "last_seen": "2026-12-19T08:02:26Z",
+   "last_run_at": "2026-12-19T13:07:47Z",
+   "last_seen": "2026-12-19T15:36:09Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49698534111,
     50423217835,
-    50441752917
+    50441752917,
+    50491133280
    ],
    "workflows": [
     "amd-aiter-scout.yml",
@@ -21693,9 +22123,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -21870,9 +22301,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22582,9 +23014,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22629,6 +23062,28 @@
     154366668288
    ],
    "last_seen": "2026-12-17T14:17:22Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P1dc47d": {
+   "apart": null,
+   "first_seen": "2026-12-19T18:52:47Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P1dc47d",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check image-baked-mono-server-startup::the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'? @image-baked-mono-server-startup"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "last_seen": "2026-12-19T18:52:47Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -23192,9 +23647,10 @@
     153089982621,
     153089982718,
     155578509013,
-    155639534766
+    155639534766,
+    155793910756
    ],
-   "last_seen": "2026-12-19T08:02:26Z",
+   "last_seen": "2026-12-19T15:36:09Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -23219,15 +23675,11 @@
     153443916992
    ],
    "last_seen": "2026-12-16T13:11:58Z",
-   "merged_ids": [
-    "Pef3fb5"
-   ],
+   "merged_ids": [],
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10365"
-   ]
+   "was_in": []
   },
   "P2a69dc": {
    "apart": null,
@@ -24871,9 +25323,10 @@
    "jobs": [
     153089982730,
     153089982732,
-    155578509021
+    155578509021,
+    155793910658
    ],
-   "last_seen": "2026-12-19T02:31:51Z",
+   "last_seen": "2026-12-19T14:13:08Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -24896,9 +25349,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -25167,9 +25621,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -25756,9 +26211,10 @@
     "sgl-project/sglang::job:publish (gfx950-rocm724, all)::step Build and Push to rocm/sgl-dev"
    ],
    "jobs": [
-    152441720372
+    152441720372,
+    155742389124
    ],
-   "last_seen": "2026-12-15T13:24:19Z",
+   "last_seen": "2026-12-19T13:34:36Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -25803,9 +26259,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -26030,9 +26487,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -26692,6 +27150,33 @@
     153089983297
    ],
    "last_seen": "2026-12-16T20:38:59Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P8f7026": {
+   "apart": null,
+   "first_seen": "2026-12-19T18:52:47Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P8f7026",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelBf16State.test_each_covered_layer_within_its_numerics",
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelCheck.test_each_covered_layer_within_its_numerics",
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelDecode.test_covered_steps_match_prefill",
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelDecode.test_gsm8k_past_the_largest_width",
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens",
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "last_seen": "2026-12-19T18:52:47Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -27482,9 +27967,10 @@
     152291267691,
     153179468489,
     154068033817,
-    154922428213
+    154922428213,
+    155659897320
    ],
-   "last_seen": "2026-12-18T08:46:26Z",
+   "last_seen": "2026-12-19T19:09:11Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -27554,6 +28040,28 @@
    "last_seen": "2026-12-16T14:10:50Z",
    "merged_ids": [],
    "pr": 167,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pa97874": {
+   "apart": null,
+   "first_seen": "2026-12-19T19:09:11Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pa97874",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py]"
+   ],
+   "jobs": [
+    155659897320
+   ],
+   "last_seen": "2026-12-19T19:09:11Z",
+   "merged_ids": [],
+   "pr": 0,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -28538,6 +29046,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pca6b88": {
+   "apart": null,
+   "first_seen": "2026-12-19T19:09:11Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pca6b88",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] @image-baked-mono-unit-tests"
+   ],
+   "jobs": [
+    155659897320
+   ],
+   "last_seen": "2026-12-19T19:09:11Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pcbf444": {
    "apart": null,
    "first_seen": "2026-12-17T18:25:36Z",
@@ -29036,6 +29566,30 @@
     153443919554
    ],
    "last_seen": "2026-12-16T13:14:39Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pdceffc": {
+   "apart": null,
+   "first_seen": "2026-12-19T18:52:47Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pdceffc",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-accuracy",
+    "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-speed",
+    "sgl-project/sgl-amd-mono::job:nightly (glm53_flash)::check server-startup::TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'?"
+   ],
+   "jobs": [
+    155659897307
+   ],
+   "last_seen": "2026-12-19T18:52:47Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -30131,5 +30685,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-19T12:44:31Z"
+ "updated": "2026-12-19T19:16:29Z"
 }
