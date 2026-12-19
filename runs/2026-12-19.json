@@ -668,6 +668,40 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/50491133280",
   "workflow": "pr-test-amd.yml"
  },
+ "50496557563": {
+  "attempt": 1,
+  "conclusion": "success",
+  "created_at": "2026-12-19T14:04:23Z",
+  "event": "schedule",
+  "failed": {},
+  "failed_jobs": [],
+  "head_sha": "fc969a676cf88e76881a5c946bf4f62471d730d4",
+  "id": 50496557563,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 6,
+   "queued": 0,
+   "running": 0,
+   "skipped": 12,
+   "total": 18
+  },
+  "passed": [
+   "dsv4-pro-1k1k-8k1k-fixed-length-bench-mi35x",
+   "dsv4-pro-70k300-fixed-length-bench-mi35x",
+   "minimax-m3-mxfp4-fixed-length-bench-mi35x",
+   "minimax-m3-mxfp8-fixed-length-bench-mi35x",
+   "qwen35-fp8-fixed-length-bench-mi35x",
+   "qwen35-mxfp4-fixed-length-bench-mi35x"
+  ],
+  "pr": 0,
+  "rocm": [],
+  "status": "completed",
+  "title": "Nightly Benchmark (AMD)",
+  "updated_at": "2026-12-19T17:51:52Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/50496557563",
+  "workflow": "nightly-benchmark-amd.yml"
+ },
  "50496683549": {
   "attempt": 1,
   "conclusion": "success",
