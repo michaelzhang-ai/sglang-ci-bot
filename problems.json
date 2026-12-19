@@ -8,40 +8,49 @@
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
-    "5581f62ee5d6410e50c2fa474b682369be627c0d"
+    "5581f62ee5d6410e50c2fa474b682369be627c0d",
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
    ],
    "context": "image-baked-mono-server-startup",
    "errors": [
     "the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail'"
    ],
    "file": "",
-   "first_run_at": "2026-12-16T05:20:44Z",
-   "first_seen": "2026-12-16T06:24:50Z",
+   "first_run_at": "2026-12-15T09:36:40Z",
+   "first_seen": "2026-12-15T10:25:40Z",
    "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
    "jobs": [
+    152291267713,
     153179468524,
     154068033871,
-    154922428154
+    154922428154,
+    155659897309
    ],
    "key": "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check image-baked-mono-server-startup::the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' @image-baked-mono-server-startup",
-   "last_run_at": "2026-12-18T05:20:38Z",
-   "last_seen": "2026-12-18T08:25:44Z",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T09:06:54Z",
    "name": "check image-baked-mono-server-startup",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
+    49471046693,
     49725654139,
     49982887801,
-    50231496411
+    50231496411,
+    50448130182
    ],
    "specific_jobs": [
+    152291267713,
     153179468524,
     154068033871,
-    154922428154
+    154922428154,
+    155659897309
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -56,12 +65,14 @@
     "gsm8k: monokernels on: server did not start"
    ],
    "file": "",
-   "first_run_at": "2026-12-16T05:20:44Z",
-   "first_seen": "2026-12-16T06:24:50Z",
+   "first_run_at": "2026-12-15T09:36:40Z",
+   "first_seen": "2026-12-15T10:25:40Z",
    "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215"
    ],
    "jobs": [
+    152291267713,
     153179468524
    ],
    "key": "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check server-accuracy",
@@ -71,6 +82,7 @@
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
+    49471046693,
     49725654139
    ],
    "workflows": [
@@ -86,12 +98,14 @@
     "TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail'"
    ],
    "file": "",
-   "first_run_at": "2026-12-16T05:20:44Z",
-   "first_seen": "2026-12-16T06:24:50Z",
+   "first_run_at": "2026-12-15T09:36:40Z",
+   "first_seen": "2026-12-15T10:25:40Z",
    "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215"
    ],
    "jobs": [
+    152291267713,
     153179468524
    ],
    "key": "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail'",
@@ -101,9 +115,11 @@
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
+    49471046693,
     49725654139
    ],
    "specific_jobs": [
+    152291267713,
     153179468524
    ],
    "workflows": [
@@ -178,6 +194,7 @@
   },
   "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy": {
    "commits": [
+    "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
     "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
    ],
    "context": "",
@@ -185,12 +202,14 @@
     "gsm8k: monokernels on: server did not start"
    ],
    "file": "",
-   "first_run_at": "2026-12-17T05:20:38Z",
-   "first_seen": "2026-12-17T09:17:04Z",
+   "first_run_at": "2026-12-15T09:32:44Z",
+   "first_seen": "2026-12-15T12:30:50Z",
    "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
+    152291267665,
     154068034040
    ],
    "key": "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy",
@@ -200,6 +219,7 @@
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
+    49471046693,
     49982887801
    ],
    "workflows": [
@@ -216,13 +236,15 @@
     "TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
    ],
    "file": "",
-   "first_run_at": "2026-12-16T05:20:44Z",
-   "first_seen": "2026-12-16T06:48:16Z",
+   "first_run_at": "2026-12-15T09:32:44Z",
+   "first_seen": "2026-12-15T12:30:50Z",
    "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
    ],
    "jobs": [
+    152291267665,
     153179468528,
     154068034040
    ],
@@ -233,10 +255,12 @@
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
+    49471046693,
     49725654139,
     49982887801
    ],
    "specific_jobs": [
+    152291267665,
     153179468528,
     154068034040
    ],
@@ -591,6 +615,72 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' #pr28": {
+   "commits": [
+    "11d76c15130f9d42ce39727d02f7723e2db35d53"
+   ],
+   "context": "",
+   "errors": [
+    "TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail'"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-15T14:44:02Z",
+   "first_seen": "2026-12-15T14:49:39Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+   ],
+   "jobs": [
+    152279325972
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' #pr28",
+   "last_run_at": "2026-12-15T14:44:02Z",
+   "last_seen": "2026-12-15T14:49:39Z",
+   "name": "check server-startup",
+   "pr": 28,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49443682642
+   ],
+   "specific_jobs": [
+    152279325972
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' #pr321": {
+   "commits": [
+    "21b33e19584666b4eaa54d05ab0ab15a8cb4549c"
+   ],
+   "context": "",
+   "errors": [
+    "TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail'"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-15T05:00:38Z",
+   "first_seen": "2026-12-15T05:09:18Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+   ],
+   "jobs": [
+    152256297044
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' #pr321",
+   "last_run_at": "2026-12-15T05:00:38Z",
+   "last_seen": "2026-12-15T05:09:18Z",
+   "name": "check server-startup",
+   "pr": 321,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49389425477
+   ],
+   "specific_jobs": [
+    152256297044
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-tests::the job ended before the check did (its time limit, or the cluster) #pr292": {
    "commits": [
     "9037ac01d7a998d4d6ecd15740bc4ccd6835a25f"
@@ -624,73 +714,34 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
-  "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr28": {
+  "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr341": {
    "commits": [
-    "11d76c15130f9d42ce39727d02f7723e2db35d53"
+    "41758c74bf4613ab54a97b40d779b74380acfa19"
    ],
    "context": "",
    "errors": [
-    "Process completed with exit code 1."
+    "did not run: none of its test files is in the checkout"
    ],
-   "exception_msg": "",
-   "exception_sig": "",
    "file": "",
-   "first_run_at": "2026-12-15T14:44:02Z",
-   "first_seen": "2026-12-15T14:49:39Z",
+   "first_run_at": "2026-12-19T02:13:04Z",
+   "first_seen": "2026-12-19T06:11:46Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
    ],
-   "job_level": "step Judge",
    "jobs": [
-    152279325972
+    155607648301
    ],
-   "key": "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr28",
-   "last_run_at": "2026-12-15T14:44:02Z",
-   "last_seen": "2026-12-15T14:49:39Z",
-   "name": "",
-   "pr": 28,
+   "key": "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr341",
+   "last_run_at": "2026-12-19T02:13:04Z",
+   "last_seen": "2026-12-19T06:11:46Z",
+   "name": "check kernel-tests",
+   "pr": 341,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    49443682642
+    50430189721
    ],
    "specific_jobs": [
-    152279325972
-   ],
-   "workflows": [
-    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
-   ]
-  },
-  "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr321": {
-   "commits": [
-    "21b33e19584666b4eaa54d05ab0ab15a8cb4549c"
-   ],
-   "context": "",
-   "errors": [
-    "Process completed with exit code 1."
-   ],
-   "exception_msg": "",
-   "exception_sig": "",
-   "file": "",
-   "first_run_at": "2026-12-15T05:00:38Z",
-   "first_seen": "2026-12-15T05:09:18Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
-   ],
-   "job_level": "step Judge",
-   "jobs": [
-    152256297044
-   ],
-   "key": "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr321",
-   "last_run_at": "2026-12-15T05:00:38Z",
-   "last_seen": "2026-12-15T05:09:18Z",
-   "name": "",
-   "pr": 321,
-   "repo": "sgl-project/sgl-amd-mono",
-   "runs": [
-    49389425477
-   ],
-   "specific_jobs": [
-    152256297044
+    155607648301
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1397,6 +1448,39 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr28": {
+   "commits": [
+    "11d76c15130f9d42ce39727d02f7723e2db35d53"
+   ],
+   "context": "",
+   "errors": [
+    "TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-15T14:49:40Z",
+   "first_seen": "2026-12-15T15:44:11Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+   ],
+   "jobs": [
+    152279326009
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr28",
+   "last_run_at": "2026-12-15T14:49:40Z",
+   "last_seen": "2026-12-15T15:44:11Z",
+   "name": "check server-startup",
+   "pr": 28,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49443682642
+   ],
+   "specific_jobs": [
+    152279326009
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr292": {
    "commits": [
     "9037ac01d7a998d4d6ecd15740bc4ccd6835a25f"
@@ -1425,6 +1509,140 @@
    ],
    "specific_jobs": [
     154294950922
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr298": {
+   "commits": [
+    "458f5577500cfd057933b8be15e673113e54bca1"
+   ],
+   "context": "",
+   "errors": [
+    "TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-15T10:23:45Z",
+   "first_seen": "2026-12-15T16:44:30Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+   ],
+   "jobs": [
+    152692912826,
+    153552283094
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr298",
+   "last_run_at": "2026-12-15T16:18:33Z",
+   "last_seen": "2026-12-16T16:01:44Z",
+   "name": "check server-startup",
+   "pr": 298,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49518025682
+   ],
+   "specific_jobs": [
+    152692912826,
+    153552283094
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr299": {
+   "commits": [
+    "796066826f78426d029f3d625e529a26881e2132"
+   ],
+   "context": "",
+   "errors": [
+    "TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-15T16:15:35Z",
+   "first_seen": "2026-12-15T17:10:52Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+   ],
+   "jobs": [
+    152679900506
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr299",
+   "last_run_at": "2026-12-15T16:15:35Z",
+   "last_seen": "2026-12-15T17:10:52Z",
+   "name": "check server-startup",
+   "pr": 299,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49501026482
+   ],
+   "specific_jobs": [
+    152679900506
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr321": {
+   "commits": [
+    "21b33e19584666b4eaa54d05ab0ab15a8cb4549c"
+   ],
+   "context": "",
+   "errors": [
+    "TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-15T07:10:12Z",
+   "first_seen": "2026-12-15T08:04:58Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
+   ],
+   "jobs": [
+    152256297152
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr321",
+   "last_run_at": "2026-12-15T07:10:12Z",
+   "last_seen": "2026-12-15T08:04:58Z",
+   "name": "check server-startup",
+   "pr": 321,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49389425477
+   ],
+   "specific_jobs": [
+    152256297152
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr337": {
+   "commits": [
+    "a3f372d0b4558bec3600576f1c8ea82c9238e7d4"
+   ],
+   "context": "",
+   "errors": [
+    "TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
+   ],
+   "file": "",
+   "first_run_at": "2026-12-15T17:05:15Z",
+   "first_seen": "2026-12-15T18:00:02Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215"
+   ],
+   "jobs": [
+    152732280062
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr337",
+   "last_run_at": "2026-12-15T17:05:15Z",
+   "last_seen": "2026-12-15T18:00:02Z",
+   "name": "check server-startup",
+   "pr": 337,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    49587093456
+   ],
+   "specific_jobs": [
+    152732280062
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1590,188 +1808,6 @@
    ],
    "specific_jobs": [
     154458849267
-   ],
-   "workflows": [
-    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
-   ]
-  },
-  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr28": {
-   "commits": [
-    "11d76c15130f9d42ce39727d02f7723e2db35d53"
-   ],
-   "context": "",
-   "errors": [
-    "Process completed with exit code 1."
-   ],
-   "exception_msg": "",
-   "exception_sig": "",
-   "file": "",
-   "first_run_at": "2026-12-15T14:49:40Z",
-   "first_seen": "2026-12-15T15:44:11Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
-   ],
-   "job_level": "step Judge",
-   "jobs": [
-    152279326009
-   ],
-   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr28",
-   "last_run_at": "2026-12-15T14:49:40Z",
-   "last_seen": "2026-12-15T15:44:11Z",
-   "name": "",
-   "pr": 28,
-   "repo": "sgl-project/sgl-amd-mono",
-   "runs": [
-    49443682642
-   ],
-   "specific_jobs": [
-    152279326009
-   ],
-   "workflows": [
-    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
-   ]
-  },
-  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr298": {
-   "commits": [
-    "458f5577500cfd057933b8be15e673113e54bca1"
-   ],
-   "context": "",
-   "errors": [
-    "Process completed with exit code 1."
-   ],
-   "exception_msg": "",
-   "exception_sig": "",
-   "file": "",
-   "first_run_at": "2026-12-15T10:23:45Z",
-   "first_seen": "2026-12-15T16:44:30Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
-   ],
-   "job_level": "step Judge",
-   "jobs": [
-    152692912826,
-    153552283094
-   ],
-   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr298",
-   "last_run_at": "2026-12-15T16:18:33Z",
-   "last_seen": "2026-12-16T16:01:44Z",
-   "name": "",
-   "pr": 298,
-   "repo": "sgl-project/sgl-amd-mono",
-   "runs": [
-    49518025682
-   ],
-   "specific_jobs": [
-    152692912826,
-    153552283094
-   ],
-   "workflows": [
-    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
-   ]
-  },
-  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr299": {
-   "commits": [
-    "796066826f78426d029f3d625e529a26881e2132"
-   ],
-   "context": "",
-   "errors": [
-    "Process completed with exit code 1."
-   ],
-   "exception_msg": "",
-   "exception_sig": "",
-   "file": "",
-   "first_run_at": "2026-12-15T16:15:35Z",
-   "first_seen": "2026-12-15T17:10:52Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
-   ],
-   "job_level": "step Judge",
-   "jobs": [
-    152679900506
-   ],
-   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr299",
-   "last_run_at": "2026-12-15T16:15:35Z",
-   "last_seen": "2026-12-15T17:10:52Z",
-   "name": "",
-   "pr": 299,
-   "repo": "sgl-project/sgl-amd-mono",
-   "runs": [
-    49501026482
-   ],
-   "specific_jobs": [
-    152679900506
-   ],
-   "workflows": [
-    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
-   ]
-  },
-  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr321": {
-   "commits": [
-    "21b33e19584666b4eaa54d05ab0ab15a8cb4549c"
-   ],
-   "context": "",
-   "errors": [
-    "Process completed with exit code 1."
-   ],
-   "exception_msg": "",
-   "exception_sig": "",
-   "file": "",
-   "first_run_at": "2026-12-15T07:10:12Z",
-   "first_seen": "2026-12-15T08:04:58Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214"
-   ],
-   "job_level": "step Judge",
-   "jobs": [
-    152256297152
-   ],
-   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr321",
-   "last_run_at": "2026-12-15T07:10:12Z",
-   "last_seen": "2026-12-15T08:04:58Z",
-   "name": "",
-   "pr": 321,
-   "repo": "sgl-project/sgl-amd-mono",
-   "runs": [
-    49389425477
-   ],
-   "specific_jobs": [
-    152256297152
-   ],
-   "workflows": [
-    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
-   ]
-  },
-  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr337": {
-   "commits": [
-    "a3f372d0b4558bec3600576f1c8ea82c9238e7d4"
-   ],
-   "context": "",
-   "errors": [
-    "Process completed with exit code 1."
-   ],
-   "exception_msg": "",
-   "exception_sig": "",
-   "file": "",
-   "first_run_at": "2026-12-15T17:05:15Z",
-   "first_seen": "2026-12-15T18:00:02Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215"
-   ],
-   "job_level": "step Judge",
-   "jobs": [
-    152732280062
-   ],
-   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr337",
-   "last_run_at": "2026-12-15T17:05:15Z",
-   "last_seen": "2026-12-15T18:00:02Z",
-   "name": "",
-   "pr": 337,
-   "repo": "sgl-project/sgl-amd-mono",
-   "runs": [
-    49587093456
-   ],
-   "specific_jobs": [
-    152732280062
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -2275,6 +2311,36 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_mtp_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/e2e/test_qwen35_a17b_fp8_mtp_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T10:29:55Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897277
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_mtp_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T10:29:55Z",
+   "name": "TestMonokernelCheck.test_each_new_launch_within_its_numerics",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr337": {
    "commits": [
     "a3f372d0b4558bec3600576f1c8ea82c9238e7d4"
@@ -2303,6 +2369,39 @@
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens": {
+   "commits": [
+    "37ea81e84ef81d0044a8e1e010e9babe4d07fe9a"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: unexpectedly None : the server kept running"
+   ],
+   "file": "test/e2e/test_qwen35_a17b_fp8_server.py",
+   "first_run_at": "2026-12-19T05:18:49Z",
+   "first_seen": "2026-12-19T10:29:55Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218"
+   ],
+   "jobs": [
+    155659897277
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens",
+   "last_run_at": "2026-12-19T05:18:49Z",
+   "last_seen": "2026-12-19T10:29:55Z",
+   "name": "TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    50448130182
+   ],
+   "specific_jobs": [
+    155659897277
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr266": {
@@ -7313,44 +7412,6 @@
     "nightly-benchmark-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
-   "commits": [
-    "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
-   ],
-   "context": "",
-   "errors": [
-    "NameError: name 'register_kernel' is not defined"
-   ],
-   "exception_msg": "NameError: name 'register_kernel' is not defined",
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
-   "file": "",
-   "first_run_at": "2026-12-16T13:09:01Z",
-   "first_seen": "2026-12-16T13:11:30Z",
-   "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
-   ],
-   "job_level": "step Run test",
-   "jobs": [
-    153443916992,
-    153443916900
-   ],
-   "key": "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
-   "last_run_at": "2026-12-16T13:09:01Z",
-   "last_seen": "2026-12-16T13:11:32Z",
-   "name": "",
-   "pr": 0,
-   "repo": "sgl-project/sglang",
-   "runs": [
-    49804124718
-   ],
-   "specific_jobs": [
-    153443916992,
-    153443916900
-   ],
-   "workflows": [
-    "pr-test-amd.yml"
-   ]
-  },
   "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py": {
    "commits": [
     "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
@@ -7363,12 +7424,14 @@
    "exception_sig": "NameError: name 'register_kernel' is not defined @ attention/__init__.py",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
-   "first_seen": "2026-12-16T13:11:58Z",
+   "first_seen": "2026-12-16T13:11:30Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261216"
    ],
    "job_level": "step Run test",
    "jobs": [
+    153443916992,
+    153443916900,
     153443916832
    ],
    "key": "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py",
@@ -7381,6 +7444,8 @@
     49804124718
    ],
    "specific_jobs": [
+    153443916992,
+    153443916900,
     153443916832
    ],
    "workflows": [
@@ -7427,7 +7492,7 @@
     "pr-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py": {
    "commits": [
     "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
    ],
@@ -7436,7 +7501,7 @@
     "NameError: name 'register_kernel' is not defined"
    ],
    "exception_msg": "NameError: name 'register_kernel' is not defined",
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ attention/__init__.py",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:11:26Z",
@@ -7450,7 +7515,7 @@
     153443916953,
     153443917004
    ],
-   "key": "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py",
    "last_run_at": "2026-12-16T13:09:01Z",
    "last_seen": "2026-12-16T13:14:11Z",
    "name": "",
@@ -7511,7 +7576,7 @@
     "pr-test-amd.yml"
    ]
   },
-  "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined": {
+  "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py": {
    "commits": [
     "5d2d0b1fbe2baf409948eae1a9b0eae0a788e8b4"
    ],
@@ -7520,7 +7585,7 @@
     "NameError: name 'register_kernel' is not defined"
    ],
    "exception_msg": "NameError: name 'register_kernel' is not defined",
-   "exception_sig": "NameError: name 'register_kernel' is not defined",
+   "exception_sig": "NameError: name 'register_kernel' is not defined @ attention/__init__.py",
    "file": "",
    "first_run_at": "2026-12-16T13:09:01Z",
    "first_seen": "2026-12-16T13:14:08Z",
@@ -7532,7 +7597,7 @@
     153443916910,
     153443919554
    ],
-   "key": "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined",
+   "key": "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py",
    "last_run_at": "2026-12-16T13:09:01Z",
    "last_seen": "2026-12-16T13:14:39Z",
    "name": "",
@@ -7925,7 +7990,8 @@
   },
   "sgl-project/sglang::job:multimodal-gen-test-1-gpu-amd (rocm724)::runner-lost": {
    "commits": [
-    "47a7e2e0a1c646e92c9e5efec4982c70f0e3c984"
+    "47a7e2e0a1c646e92c9e5efec4982c70f0e3c984",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [],
@@ -7937,19 +8003,22 @@
    "images": [],
    "job_level": "runner-lost",
    "jobs": [
-    153089982779
+    153089982779,
+    155639534813
    ],
    "key": "sgl-project/sglang::job:multimodal-gen-test-1-gpu-amd (rocm724)::runner-lost",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T10:53:51Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T06:03:55Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::job:multimodal-gen-test-2-gpu-amd (rocm10)::step Install dependencies": {
@@ -10171,7 +10240,8 @@
    "commits": [
     "8f7faaf1471732900c7be3941ffcc8dedcb5610e",
     "76115e58bc1e0309133714fce838d078b4d93f0d",
-    "8ccc88111f685ffd3412eb4e380abf812b613804"
+    "8ccc88111f685ffd3412eb4e380abf812b613804",
+    "f37ce257de4ff81968e1f7d58d63f378f8a18c75"
    ],
    "context": "",
    "errors": [
@@ -10189,23 +10259,26 @@
    "jobs": [
     152257766922,
     154044070473,
-    154892729001
+    154892729001,
+    155638664239
    ],
    "key": "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::step Launch MI355X benchmark",
-   "last_run_at": "2026-12-18T04:08:02Z",
-   "last_seen": "2026-12-18T09:25:10Z",
+   "last_run_at": "2026-12-19T04:07:47Z",
+   "last_seen": "2026-12-19T08:26:37Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49460975065,
     49973252784,
-    50222346536
+    50222346536,
+    50441475980
    ],
    "specific_jobs": [
     152257766922,
     154044070473,
-    154892729001
+    154892729001,
+    155638664239
    ],
    "workflows": [
     "nightly-amd-mi355x-disagg.yml"
@@ -10582,7 +10655,8 @@
     "b85e101958d7de7cf7bedf137a31d601adcdda6f",
     "7780d4afbb6b50a4ec465a0b027cbc5efb826753",
     "9e4afec8f720f73d1a791dfe8a6fbd505fefc7f3",
-    "ff1c778c4e299aa7f4c6b3329987af7a2c3ea27d"
+    "ff1c778c4e299aa7f4c6b3329987af7a2c3ea27d",
+    "00e34fcad4bdc15a90ce780c3f40307389ef8b8c"
    ],
    "context": "",
    "errors": [
@@ -10599,11 +10673,12 @@
     152476714658,
     153367081701,
     154252942061,
-    155090556454
+    155090556454,
+    155758471253
    ],
    "key": "sgl-project/sglang::job:publish (rocm10-mi30x)::step Build image via miles docker/build.py and tag with date",
-   "last_run_at": "2026-12-18T11:04:44Z",
-   "last_seen": "2026-12-18T11:14:18Z",
+   "last_run_at": "2026-12-19T11:04:13Z",
+   "last_seen": "2026-12-19T11:15:44Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -10611,7 +10686,8 @@
     49525752119,
     49781927277,
     50038118035,
-    50282054232
+    50282054232,
+    50479569903
    ],
    "workflows": [
     "release-docker-amd-miles-rocm10-nightly.yml"
@@ -11048,7 +11124,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[minimax_h3_t2va_2gpu_h100]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [],
@@ -11056,22 +11133,26 @@
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T10:18:47Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982443
+    153089982443,
+    155639534723
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[minimax_h3_t2va_2gpu_h100]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T10:18:47Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T06:33:50Z",
    "name": "TestDiffusionServerTwoGpu.test_diffusion_generation[minimax_h3_t2va_2gpu_h100]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[mova_360p_tp2]": {
@@ -11097,6 +11178,36 @@
    "repo": "sgl-project/sglang",
    "runs": [
     49548129636
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/single_test_file/test_diffusion_bcg_tp2_zimage_turbo.py::TestDiffusionBCGTP2ZImageTurbo.test_zimage_turbo_bcg_generates_under_tp2": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "python/sglang/multimodal_gen/test/single_test_file/test_diffusion_bcg_tp2_zimage_turbo.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T06:33:50Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534723
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/single_test_file/test_diffusion_bcg_tp2_zimage_turbo.py::TestDiffusionBCGTP2ZImageTurbo.test_zimage_turbo_bcg_generates_under_tp2",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T06:33:50Z",
+   "name": "TestDiffusionBCGTP2ZImageTurbo.test_zimage_turbo_bcg_generates_under_tp2",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -11316,6 +11427,906 @@
     "amd-aiter-scout.yml"
    ]
   },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[audio_codec]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[audio_codec]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[audio_codec]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[av_drift]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[av_drift]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[av_drift]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[frame_count]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[frame_count]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[frame_count]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[frame_rate]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[frame_rate]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[frame_rate]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[matroska]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[matroska]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[matroska]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[mono]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[mono]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[mono]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[pixel_format]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[pixel_format]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[pixel_format]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[sample_rate]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[sample_rate]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[sample_rate]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[silent]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[silent]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[silent]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[size]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[size]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[size]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[subtitle_stream]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[subtitle_stream]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[subtitle_stream]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[valid]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[valid]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[valid]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[video_codec]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[video_codec]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_each_fixture_trips_its_check[video_codec]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_falls_back_to_ffprobe_without_pyav": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_falls_back_to_ffprobe_without_pyav",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_falls_back_to_ffprobe_without_pyav",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[audio_codec]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[audio_codec]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[audio_codec]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[av_drift]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[av_drift]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[av_drift]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[frame_count]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[frame_count]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[frame_count]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[frame_rate]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[frame_rate]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[frame_rate]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[matroska]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[matroska]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[matroska]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[missing]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[missing]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[missing]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[mono]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[mono]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[mono]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[pixel_format]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[pixel_format]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[pixel_format]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[sample_rate]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[sample_rate]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[sample_rate]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[silent]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[silent]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[silent]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[size]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[size]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[size]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[subtitle_stream]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[subtitle_stream]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[subtitle_stream]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[truncated]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[truncated]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[truncated]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[valid]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[valid]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[valid]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[video_codec]": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[video_codec]",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_in_process_read_matches_ffprobe[video_codec]",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_validation_spawns_no_process": {
+   "commits": [
+    "4719299cab15377652c12d62253484f5166aa4e0"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt"
+   ],
+   "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+   "first_run_at": "2026-12-19T04:10:41Z",
+   "first_seen": "2026-12-19T07:02:42Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_validation_spawns_no_process",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
+   "name": "test_validation_spawns_no_process",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    50441752917
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_pi_h3.py::test_dwd_refiner_frame_layout": {
    "commits": [
     "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
@@ -11511,7 +12522,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[1-left-17]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
@@ -11522,32 +12534,38 @@
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[1-left-17]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T17:56:11Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_native_hybrid_encoder_matches_hf[1-left-17]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "specific_jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[1-right-17]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
@@ -11558,32 +12576,38 @@
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[1-right-17]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T17:56:11Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_native_hybrid_encoder_matches_hf[1-right-17]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "specific_jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[2-left-17]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
@@ -11594,32 +12618,38 @@
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[2-left-17]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T17:56:11Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_native_hybrid_encoder_matches_hf[2-left-17]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "specific_jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[2-right-17]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
@@ -11630,32 +12660,38 @@
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py::test_native_hybrid_encoder_matches_hf[2-right-17]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T17:56:11Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_native_hybrid_encoder_matches_hf[2-right-17]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "specific_jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_conv3d_patch.py::TestWanVaeMathAttention.test_explicit_math_attention_is_bit_exact": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
@@ -11666,32 +12702,37 @@
    "first_seen": "2026-12-16T13:53:59Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm720-mi30x-20261216",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
     153089982718,
-    153089985615
+    153089985615,
+    155639534766
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_conv3d_patch.py::TestWanVaeMathAttention.test_explicit_math_attention_is_bit_exact",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T19:03:20Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T08:02:26Z",
    "name": "TestWanVaeMathAttention.test_explicit_math_attention_is_bit_exact",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "specific_jobs": [
     153089985615
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_runtime_utils_regressions.py": {
    "commits": [
     "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
-    "c4d8b7912bccf5eae55e3b81032edcd993980498"
+    "c4d8b7912bccf5eae55e3b81032edcd993980498",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
@@ -11703,22 +12744,25 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261215",
     "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261218"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261218",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
     153089982621,
     153089982718,
-    155578509013
+    155578509013,
+    155639534766
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_runtime_utils_regressions.py",
-   "last_run_at": "2026-12-19T01:09:06Z",
-   "last_seen": "2026-12-19T04:21:08Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T08:02:26Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49698534111,
-    50423217835
+    50423217835,
+    50441752917
    ],
    "workflows": [
     "amd-aiter-scout.yml",
@@ -11791,302 +12835,362 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[10-False]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f0/materialized.mp4']' returned non-zero exit status 127."
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f0/materialized.mp4']' returned non-zero exit status 127.",
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f0/materialized.mp4']' returned non-zero exit status 127."
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[10-False]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_materialized_video_uses_ffmpeg[10-False]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[10-True]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f1/materialized.mp4']' returned non-zero exit status 127."
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f1/materialized.mp4']' returned non-zero exit status 127.",
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f1/materialized.mp4']' returned non-zero exit status 127."
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[10-True]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_materialized_video_uses_ffmpeg[10-True]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[100-False]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f2/materialized.mp4']' returned non-zero exit status 127."
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f2/materialized.mp4']' returned non-zero exit status 127.",
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f2/materialized.mp4']' returned non-zero exit status 127."
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[100-False]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_materialized_video_uses_ffmpeg[100-False]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[100-True]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f3/materialized.mp4']' returned non-zero exit status 127."
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-0/test_materialized_video_uses_f3/materialized.mp4']' returned non-zero exit status 127.",
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f3/materialized.mp4']' returned non-zero exit status 127."
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_materialized_video_uses_ffmpeg[100-True]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_materialized_video_uses_ffmpeg[100-True]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[slow-cpu]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th2/ref_slow.mp4']' retur"
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th2/ref_slow.mp4']' retur",
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th2/ref_slow.mp4']' retur"
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[slow-cpu]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_request_preset_reaches_the_encoder[slow-cpu]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[slow-cuda]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th3/ref_slow.mp4']' retur"
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th3/ref_slow.mp4']' retur",
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th3/ref_slow.mp4']' retur"
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[slow-cuda]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_request_preset_reaches_the_encoder[slow-cuda]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[ultrafast-cpu]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th0/ref_ultrafast.mp"
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th0/ref_ultrafast.mp",
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th0/ref_ultrafast.mp"
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[ultrafast-cpu]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_request_preset_reaches_the_encoder[ultrafast-cpu]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[ultrafast-cuda]": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th1/ref_ultrafast.mp"
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_request_preset_reaches_th1/ref_ultrafast.mp",
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th1/ref_ultrafast.mp"
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_request_preset_reaches_the_encoder[ultrafast-cuda]",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_request_preset_reaches_the_encoder[ultrafast-cuda]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_saved_video_carries_the_configured_preset": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'fast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_saved_video_carries_the_c0/ref_fast.mp4']' retur"
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'fast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-0/test_saved_video_carries_the_c0/ref_fast.mp4']' retur",
+    "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'fast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_saved_video_carries_the_c0/ref_fast.mp4']' retur"
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_saved_video_carries_the_configured_preset",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_saved_video_carries_the_configured_preset",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_saved_video_decodes_to_every_frame": {
    "commits": [
-    "6c8a78f7bccb983b54da745953a1ebf26de19a2f"
+    "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
+    "4719299cab15377652c12d62253484f5166aa4e0"
    ],
    "context": "",
    "errors": [
-    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_frames', '-show_entries', 'stream=nb_read_frames,codec_name', '-of', 'csv=p=0', '/tmp/pytest-of-root/pytest-0/test_saved_video_decodes_to_ev0/clip.mp4']' returned non-zero exit status 127."
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_frames', '-show_entries', 'stream=nb_read_frames,codec_name', '-of', 'csv=p=0', '/tmp/pytest-of-root/pytest-0/test_saved_video_decodes_to_ev0/clip.mp4']' returned non-zero exit status 127.",
+    "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_frames', '-show_entries', 'stream=nb_read_frames,codec_name', '-of', 'csv=p=0', '/tmp/pytest-of-root/pytest-1/test_saved_video_decodes_to_ev0/clip.mp4']' returned non-zero exit status 127."
    ],
    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T12:13:19Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215"
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261215",
+    "rocm/sgl-dev:v1.0.0-rocm724-mi30x-20261218"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_saved_video_decodes_to_every_frame",
-   "last_run_at": "2026-12-16T02:06:17Z",
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_run_at": "2026-12-19T04:10:41Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "name": "test_saved_video_decodes_to_every_frame",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49698534111
+    49698534111,
+    50441752917
    ],
    "workflows": [
-    "amd-aiter-scout.yml"
+    "amd-aiter-scout.yml",
+    "pr-test-amd.yml"
    ]
   },
   "sgl-project/sglang::test/registered/amd/accuracy/mi30x/test_kimi_k26_eval_amd.py": {
@@ -20683,6 +21787,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P03a99d": {
+   "apart": null,
+   "first_seen": "2026-12-19T06:11:46Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P03a99d",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr341"
+   ],
+   "jobs": [
+    155607648301
+   ],
+   "last_seen": "2026-12-19T06:11:46Z",
+   "merged_ids": [],
+   "pr": 341,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P03c5c0": {
    "apart": null,
    "first_seen": "2026-12-16T15:15:43Z",
@@ -20890,7 +22016,7 @@
   },
   "P07ca8b": {
    "apart": null,
-   "first_seen": "2026-12-16T06:24:50Z",
+   "first_seen": "2026-12-15T10:25:40Z",
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
@@ -20902,6 +22028,7 @@
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail'"
    ],
    "jobs": [
+    152291267713,
     153179468524
    ],
    "last_seen": "2026-12-16T06:24:50Z",
@@ -21885,9 +23012,10 @@
     153089984536,
     153089984587,
     153089985615,
+    155639534766,
     155639536017
    ],
-   "last_seen": "2026-12-19T05:32:36Z",
+   "last_seen": "2026-12-19T08:02:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22063,9 +23191,10 @@
    "jobs": [
     153089982621,
     153089982718,
-    155578509013
+    155578509013,
+    155639534766
    ],
-   "last_seen": "2026-12-19T04:21:08Z",
+   "last_seen": "2026-12-19T08:02:26Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -22082,18 +23211,23 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P29f490",
    "incidents": [
-    "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py"
    ],
    "jobs": [
+    153443916832,
     153443916900,
     153443916992
    ],
-   "last_seen": "2026-12-16T13:11:32Z",
-   "merged_ids": [],
+   "last_seen": "2026-12-16T13:11:58Z",
+   "merged_ids": [
+    "Pef3fb5"
+   ],
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": []
+   "was_in": [
+    "R10365"
+   ]
   },
   "P2a69dc": {
    "apart": null,
@@ -22263,7 +23397,7 @@
    "group_at": "2026-12-17T06:34:22Z",
    "id": "P2e5b26",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr321"
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr321"
    ],
    "jobs": [
     152256297152
@@ -22533,7 +23667,7 @@
    "group_at": "2026-12-17T06:34:22Z",
    "id": "P34c45d",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr28"
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr28"
    ],
    "jobs": [
     152279326009
@@ -23031,9 +24165,10 @@
    ],
    "jobs": [
     153089982698,
-    153089982716
+    153089982716,
+    155639534921
    ],
-   "last_seen": "2026-12-16T17:56:11Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -23348,9 +24483,10 @@
    "jobs": [
     152257766922,
     154044070473,
-    154892729001
+    154892729001,
+    155638664239
    ],
-   "last_seen": "2026-12-18T09:25:10Z",
+   "last_seen": "2026-12-19T08:26:37Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -23578,9 +24714,10 @@
     152476714658,
     153367081701,
     154252942061,
-    155090556454
+    155090556454,
+    155758471253
    ],
-   "last_seen": "2026-12-18T11:14:18Z",
+   "last_seen": "2026-12-19T11:15:44Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -23944,6 +25081,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P676174": {
+   "apart": null,
+   "first_seen": "2026-12-19T06:33:50Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P676174",
+   "incidents": [
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/single_test_file/test_diffusion_bcg_tp2_zimage_turbo.py::TestDiffusionBCGTP2ZImageTurbo.test_zimage_turbo_bcg_generates_under_tp2"
+   ],
+   "jobs": [
+    155639534723
+   ],
+   "last_seen": "2026-12-19T06:33:50Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P685b28": {
    "apart": null,
    "first_seen": "2026-12-15T22:12:21Z",
@@ -24177,6 +25336,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P6e54e2": {
+   "apart": null,
+   "first_seen": "2026-12-19T10:29:55Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P6e54e2",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_mtp_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics"
+   ],
+   "jobs": [
+    155659897277
+   ],
+   "last_seen": "2026-12-19T10:29:55Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P6ea5b6": {
    "apart": null,
    "first_seen": "2026-12-17T13:54:13Z",
@@ -24209,7 +25390,7 @@
    "group_at": "2026-12-17T06:34:22Z",
    "id": "P6eb6e6",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr321"
+    "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' #pr321"
    ],
    "jobs": [
     152256297044
@@ -24390,9 +25571,61 @@
     "sgl-project/sglang::job:multimodal-gen-test-1-gpu-amd (rocm724)::runner-lost"
    ],
    "jobs": [
-    153089982779
+    153089982779,
+    155639534813
    ],
-   "last_seen": "2026-12-16T10:53:51Z",
+   "last_seen": "2026-12-19T06:03:55Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P72a6aa": {
+   "apart": null,
+   "first_seen": "2026-12-19T07:02:42Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P72a6aa",
+   "incidents": [
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[audio_codec]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[av_drift]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[frame_count]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[frame_rate]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[matroska]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[mono]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[pixel_format]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[sample_rate]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[silent]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[size]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[subtitle_stream]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[valid]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_each_fixture_trips_its_check[video_codec]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_falls_back_to_ffprobe_without_pyav",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[audio_codec]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[av_drift]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[frame_count]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[frame_rate]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[matroska]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[missing]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[mono]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[pixel_format]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[sample_rate]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[silent]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[size]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[subtitle_stream]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[truncated]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[valid]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_in_process_read_matches_ffprobe[video_codec]",
+    "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py::test_validation_spawns_no_process"
+   ],
+   "jobs": [
+    155639534921
+   ],
+   "last_seen": "2026-12-19T07:02:42Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -25082,6 +26315,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P82d50d": {
+   "apart": null,
+   "first_seen": "2026-12-19T10:29:55Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P82d50d",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens"
+   ],
+   "jobs": [
+    155659897277
+   ],
+   "last_seen": "2026-12-19T10:29:55Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P836fcb": {
    "apart": null,
    "first_seen": "2026-12-17T16:08:53Z",
@@ -25358,7 +26613,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "P8e0e6c",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr298"
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr298"
    ],
    "jobs": [
     152692912826,
@@ -25514,7 +26769,7 @@
   },
   "P932195": {
    "apart": null,
-   "first_seen": "2026-12-16T06:48:16Z",
+   "first_seen": "2026-12-15T12:30:50Z",
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
@@ -25526,6 +26781,7 @@
     "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
    ],
    "jobs": [
+    152291267665,
     153179468528,
     154068034040
    ],
@@ -26151,7 +27407,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pa4e99a",
    "incidents": [
-    "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:extra-a-test-1-gpu-small-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py"
    ],
    "jobs": [
     153443916838,
@@ -26176,7 +27432,7 @@
    "group_at": "2026-12-17T06:34:22Z",
    "id": "Pa50189",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr337"
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr337"
    ],
    "jobs": [
     152732280062
@@ -27214,7 +28470,7 @@
   },
   "Pc96afb": {
    "apart": null,
-   "first_seen": "2026-12-16T06:24:50Z",
+   "first_seen": "2026-12-15T10:25:40Z",
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
@@ -27225,11 +28481,13 @@
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check image-baked-mono-server-startup::the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' @image-baked-mono-server-startup"
    ],
    "jobs": [
+    152291267713,
     153179468524,
     154068033871,
-    154922428154
+    154922428154,
+    155659897309
    ],
-   "last_seen": "2026-12-18T08:25:44Z",
+   "last_seen": "2026-12-19T09:06:54Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -27337,7 +28595,7 @@
    "group_at": "2026-12-17T06:34:22Z",
    "id": "Pce2f02",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::step Judge #pr28"
+    "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail' #pr28"
    ],
    "jobs": [
     152279325972
@@ -27771,7 +29029,7 @@
    "group_at": "2026-12-16T22:46:12Z",
    "id": "Pdc031e",
    "incidents": [
-    "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined"
+    "sgl-project/sglang::job:extra-a-test-2-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py"
    ],
    "jobs": [
     153443916910,
@@ -28382,30 +29640,6 @@
    "suspect": null,
    "was_in": []
   },
-  "Pef3fb5": {
-   "apart": null,
-   "first_seen": "2026-12-16T13:11:58Z",
-   "fix_checked": null,
-   "fix_pr": null,
-   "fix_tried": null,
-   "group": "R10365",
-   "group_at": "2026-12-19T05:42:36Z",
-   "id": "Pef3fb5",
-   "incidents": [
-    "sgl-project/sglang::job:extra-a-test-1-gpu-large-amd (rocm10)::step Run test::NameError: name 'register_kernel' is not defined @ attention/__init__.py"
-   ],
-   "jobs": [
-    153443916832
-   ],
-   "last_seen": "2026-12-16T13:11:58Z",
-   "merged_ids": [],
-   "pr": 0,
-   "report_ids": [],
-   "suspect": null,
-   "was_in": [
-    "R10120"
-   ]
-  },
   "Pef8cf2": {
    "apart": null,
    "first_seen": "2026-12-17T16:09:00Z",
@@ -28469,9 +29703,10 @@
     152554892156,
     153089982443,
     153089982457,
-    155639534672
+    155639534672,
+    155639534723
    ],
-   "last_seen": "2026-12-19T05:21:09Z",
+   "last_seen": "2026-12-19T06:33:50Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -28488,7 +29723,7 @@
    "group_at": "2026-12-17T06:34:22Z",
    "id": "Pf1e6ff",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Judge #pr299"
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed. #pr299"
    ],
    "jobs": [
     152679900506
@@ -28544,9 +29779,10 @@
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py::test_saved_video_decodes_to_every_frame"
    ],
    "jobs": [
-    153089982698
+    153089982698,
+    155639534921
    ],
-   "last_seen": "2026-12-16T12:13:19Z",
+   "last_seen": "2026-12-19T07:02:42Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -28895,5 +30131,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-19T05:42:36Z"
+ "updated": "2026-12-19T12:44:31Z"
 }
