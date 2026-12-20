@@ -487,15 +487,20 @@
   "jobs": {
    "cancelled": 0,
    "failed": 0,
-   "passed": 2,
-   "queued": 11,
-   "running": 1,
+   "passed": 7,
+   "queued": 5,
+   "running": 2,
    "skipped": 0,
    "total": 14
   },
   "passed": [
    "plan",
-   "test (common)"
+   "test (common)",
+   "test (deepseek_v41)",
+   "test (ergo)",
+   "test (glm52_mxfp4)",
+   "test (kimi_k31)",
+   "test (muse_spark)"
   ],
   "pr": 341,
   "rocm": [],
