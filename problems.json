@@ -25434,7 +25434,7 @@
    ]
   }
  },
- "next_rid": 10388,
+ "next_rid": 10391,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -25620,7 +25620,7 @@
   "P03c5c0": {
    "apart": null,
    "first_seen": "2026-12-16T15:15:43Z",
-   "fix_checked": "2026-12-16T22:46:12Z",
+   "fix_checked": "2026-12-20T12:50:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10154",
@@ -26986,7 +26986,7 @@
   "P27ed36": {
    "apart": null,
    "first_seen": "2026-12-16T03:44:06Z",
-   "fix_checked": "2026-12-17T06:34:22Z",
+   "fix_checked": "2026-12-20T12:50:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10081",
@@ -27032,8 +27032,12 @@
   "P29a7dc": {
    "apart": null,
    "first_seen": "2026-12-16T08:08:20Z",
-   "fix_checked": "2026-12-17T06:34:22Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-20T12:50:41Z",
+   "fix_pr": {
+    "number": 59516,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10094",
    "group_at": "2026-12-16T22:46:12Z",
@@ -27335,7 +27339,7 @@
   "P30b84f": {
    "apart": null,
    "first_seen": "2026-12-16T17:56:11Z",
-   "fix_checked": "2026-12-17T06:34:22Z",
+   "fix_checked": "2026-12-20T12:50:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10160",
@@ -27607,8 +27611,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10389",
+   "group_at": "2026-12-20T12:50:41Z",
    "id": "P36a4d9",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr341"
@@ -27692,7 +27696,7 @@
   "P3be713": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-17T06:34:22Z",
+   "fix_checked": "2026-12-20T12:50:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10077",
@@ -28076,7 +28080,7 @@
   "P47782f": {
    "apart": null,
    "first_seen": "2026-12-16T12:13:19Z",
-   "fix_checked": "2026-12-17T06:34:22Z",
+   "fix_checked": "2026-12-20T12:50:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10114",
@@ -28263,7 +28267,7 @@
   "P4dcec2": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-17T13:44:08Z",
+   "fix_checked": "2026-12-20T12:50:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10223",
@@ -32009,11 +32013,11 @@
   "Pae376e": {
    "apart": null,
    "first_seen": "2026-12-20T06:00:14Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-20T12:50:41Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10388",
+   "group_at": "2026-12-20T12:50:41Z",
    "id": "Pae376e",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_performance_metrics.py::test_worker_releases_the_probe_pool_before_the_next_request"
@@ -33899,8 +33903,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10390",
+   "group_at": "2026-12-20T12:50:41Z",
    "id": "Ped6508",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53_flash)::check server-startup::TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'? #pr341"
