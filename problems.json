@@ -23873,7 +23873,7 @@
    ]
   }
  },
- "next_rid": 10376,
+ "next_rid": 10382,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -24242,7 +24242,7 @@
   "P070544": {
    "apart": null,
    "first_seen": "2026-12-16T03:01:43Z",
-   "fix_checked": "2026-12-16T22:46:12Z",
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10066",
@@ -28565,11 +28565,11 @@
   "P817014": {
    "apart": null,
    "first_seen": "2026-12-19T22:19:35Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10381",
+   "group_at": "2026-12-19T23:59:31Z",
    "id": "P817014",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/models/test_deepseek_v4_amd_tp4.py"
@@ -30245,11 +30245,11 @@
   "Pafd08f": {
    "apart": null,
    "first_seen": "2026-12-19T22:13:47Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10380",
+   "group_at": "2026-12-19T23:59:31Z",
    "id": "Pafd08f",
    "incidents": [
     "sgl-project/sglang::test/registered/debug_utils/test_dumper.py::TestDumperHttp.test_all_ranks_consistent[standalone]",
@@ -30342,11 +30342,11 @@
   "Pb28c25": {
    "apart": null,
    "first_seen": "2026-12-19T21:11:40Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10376",
+   "group_at": "2026-12-19T23:59:31Z",
    "id": "Pb28c25",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/accuracy/mi30x/test_grok2_eval_amd.py::TestGrok2EvalAMD.test_grok2_accuracy"
@@ -30588,11 +30588,11 @@
   "Pbae1ba": {
    "apart": null,
    "first_seen": "2026-12-19T21:41:52Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10377",
+   "group_at": "2026-12-19T23:59:31Z",
    "id": "Pbae1ba",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/lora/test_dense_lora_routing_graph.py::test_bounded_replay_uses_live_tail_rows_and_padding"
@@ -30849,11 +30849,11 @@
   "Pc58458": {
    "apart": null,
    "first_seen": "2026-12-19T21:44:32Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10378",
+   "group_at": "2026-12-19T23:59:31Z",
    "id": "Pc58458",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/moe/test_fp8_per_token_to_per_tensor_quant.py"
@@ -31704,11 +31704,11 @@
   "Pe07ba4": {
    "apart": null,
    "first_seen": "2026-12-19T21:55:46Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10379",
+   "group_at": "2026-12-19T23:59:31Z",
    "id": "Pe07ba4",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/test_muse_spark_sp_aux_pack.py::TestMuseSpAuxPack.test_declining_projector_keeps_the_packed_gather"
@@ -31865,7 +31865,7 @@
   "Pe50569": {
    "apart": null,
    "first_seen": "2026-12-16T03:19:58Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-19T23:59:31Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10073",
