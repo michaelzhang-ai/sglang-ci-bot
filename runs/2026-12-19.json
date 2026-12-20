@@ -484,8 +484,8 @@
    "cancelled": 0,
    "failed": 0,
    "passed": 2,
-   "queued": 12,
-   "running": 0,
+   "queued": 11,
+   "running": 1,
    "skipped": 0,
    "total": 14
   },
