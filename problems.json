@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-19",
+  "day": "2026-12-20",
   "floor": 0
  },
  "incidents": {
@@ -25147,7 +25147,7 @@
    ]
   }
  },
- "next_rid": 10382,
+ "next_rid": 10388,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -25610,7 +25610,7 @@
   "P0a6c77": {
    "apart": null,
    "first_seen": "2026-12-16T15:15:43Z",
-   "fix_checked": "2026-12-16T22:46:12Z",
+   "fix_checked": "2026-12-20T05:37:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10155",
@@ -26211,9 +26211,9 @@
   "P1f6af9": {
    "apart": null,
    "first_seen": "2026-12-15T15:32:00Z",
-   "fix_checked": "2026-12-16T22:46:12Z",
+   "fix_checked": "2026-12-20T05:37:41Z",
    "fix_pr": {
-    "number": 58828,
+    "number": 59078,
     "repo": "sgl-project/sglang",
     "source": "code"
    },
@@ -26670,7 +26670,7 @@
   "P27e30e": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-17T06:34:22Z",
+   "fix_checked": "2026-12-20T05:37:41Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10222",
@@ -26970,11 +26970,11 @@
   "P2ee450": {
    "apart": null,
    "first_seen": "2026-12-20T02:25:28Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-20T05:37:41Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10384",
+   "group_at": "2026-12-20T05:37:41Z",
    "id": "P2ee450",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3vl_srt_text.py::test_fp32_encoder_keeps_the_fused_residual_norm_on_cuda"
@@ -27403,11 +27403,11 @@
   "P3d7910": {
    "apart": null,
    "first_seen": "2026-12-20T05:15:52Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-20T05:37:41Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10387",
+   "group_at": "2026-12-20T05:37:41Z",
    "id": "P3d7910",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_registry.py::test_model_id_with_a_shared_short_name[TurboWan2.1-T2V-1.3B-Diffusers-False-Wan_Animate_2_14B_Config]"
@@ -28178,11 +28178,11 @@
   "P5663cc": {
    "apart": null,
    "first_seen": "2026-12-20T02:45:54Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-20T05:37:41Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10386",
+   "group_at": "2026-12-20T05:37:41Z",
    "id": "P5663cc",
    "incidents": [
     "sgl-project/sglang::test/registered/sampling/test_penalty.py::TestPenalty.test_presence_penalty_reduces_topic_repetition"
@@ -28687,11 +28687,15 @@
   "P662902": {
    "apart": null,
    "first_seen": "2026-12-20T00:25:25Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-20T05:37:41Z",
+   "fix_pr": {
+    "number": 53493,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10382",
+   "group_at": "2026-12-20T05:37:41Z",
    "id": "P662902",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_qwen3vl_srt_text.py::test_fused_weight_counts_as_loaded_only_with_all_its_shards",
@@ -30910,8 +30914,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10383",
+   "group_at": "2026-12-20T05:37:41Z",
    "id": "P9dd893",
    "incidents": [
     "sgl-project/sglang::job:base-a-jit-kernel-unit-test-amd (rocm10)::step Run JIT kernel unit tests"
@@ -31818,11 +31822,15 @@
   "Pb3dd4c": {
    "apart": null,
    "first_seen": "2026-12-20T02:41:12Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-20T05:37:41Z",
+   "fix_pr": {
+    "number": 59723,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10385",
+   "group_at": "2026-12-20T05:37:41Z",
    "id": "Pb3dd4c",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_ulysses_peer_devices.py::test_minimax_h3_declares_it_for_pipelined_dense_attention"
