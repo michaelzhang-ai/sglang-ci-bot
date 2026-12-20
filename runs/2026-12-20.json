@@ -342,6 +342,37 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/50589842640",
   "workflow": "nightly-test-amd.yml"
  },
+ "50600531840": {
+  "attempt": 1,
+  "conclusion": null,
+  "created_at": "2026-12-20T08:13:19Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [],
+  "head_sha": "cb94c24d27fab635793fdf2275e448f1d0069aae",
+  "id": 50600531840,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 3,
+   "queued": 9,
+   "running": 2,
+   "skipped": 0,
+   "total": 14
+  },
+  "passed": [
+   "plan",
+   "test (common)",
+   "test (minimax_m31)"
+  ],
+  "pr": 341,
+  "rocm": [],
+  "status": "queued",
+  "title": "PR Test (AMD) #341",
+  "updated_at": "2026-12-20T11:28:33Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/50600531840",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "50605341455": {
   "attempt": 1,
   "conclusion": "success",
@@ -373,6 +404,35 @@
   "updated_at": "2026-12-20T12:31:40Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/50605341455",
   "workflow": "release-docker-amd-rocm10.yml"
+ },
+ "50606746373": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-20T09:19:09Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   156153675777
+  ],
+  "head_sha": "9e9e408ec5fdf3d15a126d0ec9067eb1a46a9dba",
+  "id": 50606746373,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 350,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #350",
+  "updated_at": "2026-12-20T09:19:20Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/50606746373",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  },
  "50611316785": {
   "attempt": 1,
