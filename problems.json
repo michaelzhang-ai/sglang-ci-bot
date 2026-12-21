@@ -25663,7 +25663,7 @@
    ]
   }
  },
- "next_rid": 10392,
+ "next_rid": 10394,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -30057,8 +30057,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10393",
+   "group_at": "2026-12-21T21:17:39Z",
    "id": "P7684a5",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_kimi_k31_server.py::TestMonokernelKimiK31.test_covered_steps_match_prefill #pr341"
@@ -30520,11 +30520,11 @@
   "P7ef5b5": {
    "apart": null,
    "first_seen": "2026-12-21T13:36:15Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-21T21:17:39Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10392",
+   "group_at": "2026-12-21T21:17:39Z",
    "id": "P7ef5b5",
    "incidents": [
     "sgl-project/sglang::test/registered/pp/test_pp_single_node_extra.py::TestQwenMoePPAccuracy.test_pp_consistency"
@@ -32445,7 +32445,7 @@
   "Pb1d362": {
    "apart": null,
    "first_seen": "2026-12-16T09:03:18Z",
-   "fix_checked": "2026-12-18T17:53:14Z",
+   "fix_checked": "2026-12-21T21:17:39Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10102",
@@ -32809,12 +32809,8 @@
   "Pbd14e8": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-18T17:53:14Z",
-   "fix_pr": {
-    "number": 59173,
-    "repo": "sgl-project/sglang",
-    "source": "code"
-   },
+   "fix_checked": "2026-12-21T21:17:39Z",
+   "fix_pr": null,
    "fix_tried": null,
    "group": "R10079",
    "group_at": "2026-12-16T22:46:12Z",
@@ -33214,7 +33210,7 @@
   "Pccb93e": {
    "apart": null,
    "first_seen": "2026-12-16T01:14:11Z",
-   "fix_checked": "2026-12-18T17:53:14Z",
+   "fix_checked": "2026-12-21T21:17:39Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10057",
@@ -33263,7 +33259,7 @@
   "Pd07391": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": "2026-12-18T22:25:36Z",
+   "fix_checked": "2026-12-21T21:17:39Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10058",
@@ -33379,7 +33375,7 @@
   "Pd38056": {
    "apart": null,
    "first_seen": "2026-12-16T17:56:11Z",
-   "fix_checked": "2026-12-18T22:25:36Z",
+   "fix_checked": "2026-12-21T21:17:39Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10163",
@@ -33403,7 +33399,7 @@
   "Pd64693": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": "2026-12-18T22:25:36Z",
+   "fix_checked": "2026-12-21T21:17:39Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10068",
@@ -33430,12 +33426,8 @@
   "Pd6a161": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-18T22:25:36Z",
-   "fix_pr": {
-    "number": 59173,
-    "repo": "sgl-project/sglang",
-    "source": "code"
-   },
+   "fix_checked": "2026-12-21T21:17:39Z",
+   "fix_pr": null,
    "fix_tried": null,
    "group": "R10309",
    "group_at": "2026-12-18T00:58:58Z",
