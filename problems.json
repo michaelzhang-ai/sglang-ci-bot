@@ -25583,7 +25583,7 @@
    ]
   }
  },
- "next_rid": 10391,
+ "next_rid": 10392,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -26487,11 +26487,15 @@
   "P1b0702": {
    "apart": null,
    "first_seen": "2026-12-21T01:45:28Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_pr": {
+    "number": 60027,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10391",
+   "group_at": "2026-12-21T11:10:32Z",
    "id": "P1b0702",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/multimodal_gen/test_minimax_h3_step_contract.py::test_online_adaln_admission_capacity_boundary"
@@ -31074,7 +31078,7 @@
   "P938d05": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": "2026-12-18T10:01:06Z",
+   "fix_checked": "2026-12-21T11:10:32Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10241",
@@ -31141,7 +31145,7 @@
   "P95d984": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-18T10:01:06Z",
+   "fix_checked": "2026-12-21T11:10:32Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10062",
@@ -31305,7 +31309,7 @@
   "P9a32c8": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-18T10:01:06Z",
+   "fix_checked": "2026-12-21T11:10:32Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10225",
@@ -31661,7 +31665,7 @@
   "Pa336bc": {
    "apart": null,
    "first_seen": "2026-12-16T14:01:51Z",
-   "fix_checked": "2026-12-18T10:01:06Z",
+   "fix_checked": "2026-12-21T11:10:32Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10138",
@@ -31920,7 +31924,7 @@
   "Paa883e": {
    "apart": null,
    "first_seen": "2026-12-16T03:15:28Z",
-   "fix_checked": "2026-12-18T17:53:14Z",
+   "fix_checked": "2026-12-21T11:10:32Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10072",
@@ -32115,7 +32119,7 @@
   "Pacb289": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-18T17:53:14Z",
+   "fix_checked": "2026-12-21T11:10:32Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10063",
@@ -32164,8 +32168,12 @@
   "Pad72cd": {
    "apart": null,
    "first_seen": "2026-12-16T14:56:32Z",
-   "fix_checked": "2026-12-18T17:53:14Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_pr": {
+    "number": 58969,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10152",
    "group_at": "2026-12-16T22:46:12Z",
