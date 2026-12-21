@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-20",
+  "day": "2026-12-21",
   "floor": 0
  },
  "incidents": {
@@ -26357,7 +26357,7 @@
   "P16fe72": {
    "apart": null,
    "first_seen": "2026-12-18T08:46:26Z",
-   "fix_checked": "2026-12-18T10:01:06Z",
+   "fix_checked": "2026-12-21T00:42:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10340",
@@ -29900,7 +29900,7 @@
   "P77675e": {
    "apart": null,
    "first_seen": "2026-12-15T09:32:43Z",
-   "fix_checked": "2026-12-17T19:57:02Z",
+   "fix_checked": "2026-12-21T00:42:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10211",
@@ -30220,7 +30220,7 @@
   "P7d2bd5": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
+   "fix_checked": "2026-12-21T00:42:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10078",
@@ -30247,8 +30247,12 @@
   "P7e2721": {
    "apart": null,
    "first_seen": "2026-12-16T17:56:11Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-21T00:42:59Z",
+   "fix_pr": {
+    "number": 59977,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10162",
    "group_at": "2026-12-16T22:46:12Z",
@@ -30294,7 +30298,7 @@
   "P7ed364": {
    "apart": null,
    "first_seen": "2026-12-16T03:45:34Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
+   "fix_checked": "2026-12-21T00:42:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10221",
@@ -30795,8 +30799,12 @@
   "P8ef9e1": {
    "apart": null,
    "first_seen": "2026-12-16T03:10:34Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-21T00:42:59Z",
+   "fix_pr": {
+    "number": 59663,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10069",
    "group_at": "2026-12-16T22:46:12Z",
@@ -30822,9 +30830,9 @@
   "P8f563d": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
+   "fix_checked": "2026-12-21T00:42:59Z",
    "fix_pr": {
-    "number": 58874,
+    "number": 59821,
     "repo": "sgl-project/sglang",
     "source": "code"
    },
@@ -30925,7 +30933,7 @@
   "P90ae91": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
+   "fix_checked": "2026-12-21T00:42:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10067",
