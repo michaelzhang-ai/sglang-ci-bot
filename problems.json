@@ -26239,7 +26239,7 @@
    ]
   }
  },
- "next_rid": 10398,
+ "next_rid": 10409,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -26315,7 +26315,7 @@
   "P02ccdd": {
    "apart": null,
    "first_seen": "2026-12-16T14:44:28Z",
-   "fix_checked": "2026-12-19T19:16:29Z",
+   "fix_checked": "2026-12-22T19:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10151",
@@ -26619,7 +26619,7 @@
   "P070544": {
    "apart": null,
    "first_seen": "2026-12-16T03:01:43Z",
-   "fix_checked": "2026-12-19T23:59:31Z",
+   "fix_checked": "2026-12-22T19:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10066",
@@ -26714,8 +26714,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10405",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "P0a3942",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/inject.py] @image-baked-mono-unit-tests"
@@ -27055,7 +27055,7 @@
   "P167c09": {
    "apart": null,
    "first_seen": "2026-12-15T10:25:40Z",
-   "fix_checked": "2026-12-16T22:46:12Z",
+   "fix_checked": "2026-12-22T19:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10033",
@@ -27223,8 +27223,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10407",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "P1bf549",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'?"
@@ -27419,8 +27419,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10400",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "P20968b",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr171"
@@ -29828,8 +29828,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10404",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "P61b1f6",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr167"
@@ -30847,11 +30847,15 @@
   "P78b245": {
    "apart": null,
    "first_seen": "2026-12-22T17:21:49Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-22T19:37:29Z",
+   "fix_pr": {
+    "number": 356,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10406",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "P78b245",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/inject.py]"
@@ -30919,8 +30923,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10401",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "P79e106",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr170"
@@ -31343,7 +31347,7 @@
   "P817014": {
    "apart": null,
    "first_seen": "2026-12-19T22:19:35Z",
-   "fix_checked": "2026-12-19T23:59:31Z",
+   "fix_checked": "2026-12-22T19:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10381",
@@ -32409,8 +32413,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10402",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "P9f2c11",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr168"
@@ -32541,8 +32545,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10399",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "Pa2126b",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::cancelled"
@@ -33211,7 +33215,7 @@
   "Pafd08f": {
    "apart": null,
    "first_seen": "2026-12-19T22:13:47Z",
-   "fix_checked": "2026-12-19T23:59:31Z",
+   "fix_checked": "2026-12-22T19:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10380",
@@ -33246,8 +33250,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10408",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "Pb0154d",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check image-baked-mono-server-startup::the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'? @image-baked-mono-server-startup"
@@ -34463,11 +34467,15 @@
   "Pdaf64b": {
    "apart": null,
    "first_seen": "2026-12-22T16:34:15Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-22T19:37:29Z",
+   "fix_pr": {
+    "number": 60546,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10403",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "Pdaf64b",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_deepseek_v41_flash_eval_mi35x.py::TestDeepseekV41FlashEvalMI35x.test_deepseek_v41_flash_gsm8k_accuracy"
@@ -34743,8 +34751,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10398",
+   "group_at": "2026-12-22T19:37:29Z",
    "id": "Pe01888",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check server-startup::TP4: the server did not start: TypeError: DsparkVerifyEpilogue.__init__() got an unexpected keyword argument 'fused_accept_tail'"
@@ -35449,7 +35457,7 @@
   "Pf2cbe4": {
    "apart": null,
    "first_seen": "2026-12-16T06:43:08Z",
-   "fix_checked": "2026-12-19T19:16:29Z",
+   "fix_checked": "2026-12-22T19:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10087",
