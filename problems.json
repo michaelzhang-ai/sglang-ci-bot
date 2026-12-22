@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-21",
+  "day": "2026-12-22",
   "floor": 0
  },
  "incidents": {
@@ -25766,7 +25766,7 @@
    ]
   }
  },
- "next_rid": 10394,
+ "next_rid": 10395,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -27679,7 +27679,7 @@
   "P302c30": {
    "apart": null,
    "first_seen": "2026-12-19T05:03:31Z",
-   "fix_checked": "2026-12-19T05:42:36Z",
+   "fix_checked": "2026-12-22T02:51:35Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10363",
@@ -27750,7 +27750,7 @@
   "P31c684": {
    "apart": null,
    "first_seen": "2026-12-19T05:01:34Z",
-   "fix_checked": "2026-12-19T05:42:36Z",
+   "fix_checked": "2026-12-22T02:51:35Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10362",
@@ -29465,7 +29465,7 @@
   "P676174": {
    "apart": null,
    "first_seen": "2026-12-19T06:33:50Z",
-   "fix_checked": "2026-12-19T12:44:31Z",
+   "fix_checked": "2026-12-22T02:51:35Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10367",
@@ -29729,7 +29729,7 @@
   "P6e54e2": {
    "apart": null,
    "first_seen": "2026-12-19T10:29:55Z",
-   "fix_checked": "2026-12-19T12:44:31Z",
+   "fix_checked": "2026-12-22T02:51:35Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10369",
@@ -31879,7 +31879,7 @@
   "Pa2d09c": {
    "apart": null,
    "first_seen": "2026-12-19T01:42:36Z",
-   "fix_checked": "2026-12-19T05:42:36Z",
+   "fix_checked": "2026-12-22T02:51:35Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10354",
@@ -33233,7 +33233,7 @@
   "Pc96c17": {
    "apart": null,
    "first_seen": "2026-12-19T04:58:58Z",
-   "fix_checked": "2026-12-19T05:42:36Z",
+   "fix_checked": "2026-12-22T02:51:35Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10361",
@@ -33636,8 +33636,12 @@
   "Pd988d1": {
    "apart": null,
    "first_seen": "2026-12-19T05:21:04Z",
-   "fix_checked": "2026-12-19T05:42:36Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-22T02:51:35Z",
+   "fix_pr": {
+    "number": 58734,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10364",
    "group_at": "2026-12-19T05:42:36Z",
@@ -34053,7 +34057,7 @@
   "Pe2e805": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": "2026-12-18T22:25:36Z",
+   "fix_checked": "2026-12-22T02:51:35Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10059",
@@ -34764,8 +34768,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10394",
+   "group_at": "2026-12-22T02:51:35Z",
    "id": "Pf6228a",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::step Set up runner #pr356"
