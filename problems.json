@@ -27582,7 +27582,7 @@
    ]
   }
  },
- "next_rid": 10412,
+ "next_rid": 10439,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -27781,7 +27781,7 @@
   "P03c5c0": {
    "apart": null,
    "first_seen": "2026-12-16T15:15:43Z",
-   "fix_checked": "2026-12-20T12:50:41Z",
+   "fix_checked": "2026-12-23T10:51:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10154",
@@ -27927,11 +27927,15 @@
   "P0643a3": {
    "apart": null,
    "first_seen": "2026-12-23T02:48:06Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-23T10:51:46Z",
+   "fix_pr": {
+    "number": 60755,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10416",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P0643a3",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_attend_wrapper_adds_and_drops_the_batch_dim"
@@ -28212,8 +28216,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10419",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P11bd95",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] #pr266"
@@ -28555,8 +28559,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10434",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P19cc85",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (deepseek_v41)::check server-startup::TP4: the server did not start: ImportError: cannot import name 'topk_transform_paged' from 'sglang.kernels.ops.attention.dsv4' (___init__.py)"
@@ -29365,9 +29369,9 @@
   "P29a7dc": {
    "apart": null,
    "first_seen": "2026-12-16T08:08:20Z",
-   "fix_checked": "2026-12-20T12:50:41Z",
+   "fix_checked": "2026-12-23T10:51:46Z",
    "fix_pr": {
-    "number": 59516,
+    "number": 60577,
     "repo": "sgl-project/sglang",
     "source": "code"
    },
@@ -30118,8 +30122,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10412",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P3e787c",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[minimax_h3_ref2va_video_audio_2gpu_h100]",
@@ -30242,8 +30246,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10420",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P4212fe",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/inject.py] @unit-tests-base #pr266"
@@ -30396,8 +30400,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10438",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P454ff7",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (kimi_k31)::check server-startup::the job ended before the check did (NODE_FAIL NodeDown) #pr341"
@@ -30557,11 +30561,15 @@
   "P48f9ca": {
    "apart": null,
    "first_seen": "2026-12-23T02:48:06Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-23T10:51:46Z",
+   "fix_pr": {
+    "number": 60755,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10417",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P48f9ca",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_applies_with_explicit_groups"
@@ -31092,8 +31100,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10413",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P590adc",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_c_covered_steps_match_prefill #pr292"
@@ -31164,8 +31172,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10437",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P5a4ea1",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53)::check server-tests::the job ended before the check did (NODE_FAIL NodeDown) #pr341"
@@ -31350,8 +31358,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10421",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P5ecc99",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] #pr266"
@@ -31565,8 +31573,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10430",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P6468e7",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/spec.py] @image-baked-mono-unit-tests"
@@ -31836,8 +31844,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10418",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P6b7ebf",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-speed::median TPOT, base \u2192 PR: conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7) (no loss over _% at conc [_, _]) #pr341"
@@ -31858,8 +31866,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10422",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P6bdd16",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_draft_forward_drift.py::test_drifted_source_disables_the_fused_draft #pr266"
@@ -32171,11 +32179,11 @@
   "P7087a3": {
    "apart": null,
    "first_seen": "2026-12-23T02:04:14Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-23T10:51:46Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10414",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P7087a3",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_1_gpu.py::TestDiffusionServerOneGpu.test_diffusion_generation[ltx_2_3_hq_pipeline]",
@@ -32478,8 +32486,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10415",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P76c7a8",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4HipRadixBackend' object has no attribute 'enable_decode_dp_for_prefill_cp' #pr292"
@@ -33138,8 +33146,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10423",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P81b76d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/draft_sampler.py] @unit-tests-base #pr266"
@@ -33223,11 +33231,15 @@
   "P83494d": {
    "apart": null,
    "first_seen": "2026-12-23T07:42:59Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-23T10:51:46Z",
+   "fix_pr": {
+    "number": 364,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10431",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P83494d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/spec.py]"
@@ -33492,8 +33504,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10424",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P88d5f8",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_draft.py::test_build_votes_and_draft_forward_routing #pr266",
@@ -34044,8 +34056,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10425",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "P97f617",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/glm53_flash/spec.py] @unit-tests-base #pr266"
@@ -35313,8 +35325,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10426",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pb588df",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_attend] @unit-tests-base #pr266"
@@ -35677,11 +35689,11 @@
   "Pbe4c1c": {
    "apart": null,
    "first_seen": "2026-12-23T07:42:59Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-23T10:51:46Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10432",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pbe4c1c",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_attend]"
@@ -35750,8 +35762,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10427",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pc17613",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_draft_forward_drift.py::test_the_served_draft_source_has_not_drifted[sglang.srt.models.dflash-DFlashAttention-forward] #pr266"
@@ -36060,8 +36072,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10428",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pcd5f3e",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_attend] #pr266"
@@ -36793,8 +36805,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10435",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pe13b13",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: ImportError: cannot import name 'topk_transform_paged' from 'sglang.kernels.ops.attention.dsv4' (___init__.py) #pr341"
@@ -36982,8 +36994,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10429",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pe60cc8",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v41/glue/inject.py] #pr266"
@@ -37327,8 +37339,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10433",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pef45cc",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3DecoderLayer-_attend] @image-baked-mono-unit-tests"
@@ -37371,8 +37383,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10436",
+   "group_at": "2026-12-23T10:51:46Z",
    "id": "Pf03daa",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'? #pr117"
@@ -37412,7 +37424,7 @@
   "Pf1e5cd": {
    "apart": null,
    "first_seen": "2026-12-15T14:15:10Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-23T10:51:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10037",
