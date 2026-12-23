@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "floor": 0
  },
  "incidents": {
@@ -26415,7 +26415,7 @@
    ]
   }
  },
- "next_rid": 10409,
+ "next_rid": 10412,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -26917,7 +26917,7 @@
   "P0a6c77": {
    "apart": null,
    "first_seen": "2026-12-16T15:15:43Z",
-   "fix_checked": "2026-12-20T05:37:41Z",
+   "fix_checked": "2026-12-23T01:43:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10155",
@@ -27572,7 +27572,7 @@
   "P1f6af9": {
    "apart": null,
    "first_seen": "2026-12-15T15:32:00Z",
-   "fix_checked": "2026-12-20T05:37:41Z",
+   "fix_checked": "2026-12-23T01:43:59Z",
    "fix_pr": {
     "number": 59078,
     "repo": "sgl-project/sglang",
@@ -28055,7 +28055,7 @@
   "P27e30e": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-20T05:37:41Z",
+   "fix_checked": "2026-12-23T01:43:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10222",
@@ -28360,8 +28360,12 @@
   "P2ee450": {
    "apart": null,
    "first_seen": "2026-12-20T02:25:28Z",
-   "fix_checked": "2026-12-20T05:37:41Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-23T01:43:59Z",
+   "fix_pr": {
+    "number": 59752,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10384",
    "group_at": "2026-12-20T05:37:41Z",
@@ -28822,8 +28826,12 @@
   "P3d7910": {
    "apart": null,
    "first_seen": "2026-12-20T05:15:52Z",
-   "fix_checked": "2026-12-20T05:37:41Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-23T01:43:59Z",
+   "fix_pr": {
+    "number": 59960,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10387",
    "group_at": "2026-12-20T05:37:41Z",
@@ -29280,8 +29288,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10409",
+   "group_at": "2026-12-23T01:43:59Z",
    "id": "P4c1613",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/kernels/test_glm53_flash_kernels.py::TestMonoGlm53FlashKernels.test_graph_replays_equal_the_eager_step #pr341"
@@ -31604,11 +31612,11 @@
   "P81dac6": {
    "apart": null,
    "first_seen": "2026-12-23T01:42:38Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-23T01:43:59Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10411",
+   "group_at": "2026-12-23T01:43:59Z",
    "id": "P81dac6",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/speculative/test_eagle_utils.py"
@@ -31807,8 +31815,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10410",
+   "group_at": "2026-12-23T01:43:59Z",
    "id": "P86b35b",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4HipRadixBackend' object has no attribute 'enable_decode_dp_for_prefill_cp' #pr341"
@@ -33869,7 +33877,7 @@
   "Pbae1ba": {
    "apart": null,
    "first_seen": "2026-12-19T21:41:52Z",
-   "fix_checked": "2026-12-19T23:59:31Z",
+   "fix_checked": "2026-12-23T01:43:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10377",
@@ -35057,7 +35065,7 @@
   "Pe07ba4": {
    "apart": null,
    "first_seen": "2026-12-19T21:55:46Z",
-   "fix_checked": "2026-12-19T23:59:31Z",
+   "fix_checked": "2026-12-23T01:43:59Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10379",
