@@ -27829,7 +27829,7 @@
    ]
   }
  },
- "next_rid": 10439,
+ "next_rid": 10445,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -28848,7 +28848,7 @@
   "P1b0702": {
    "apart": null,
    "first_seen": "2026-12-21T01:45:28Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": {
     "number": 60027,
     "repo": "sgl-project/sglang",
@@ -29744,8 +29744,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10441",
+   "group_at": "2026-12-23T19:16:40Z",
    "id": "P2c6e2b",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr266"
@@ -31107,8 +31107,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10439",
+   "group_at": "2026-12-23T19:16:40Z",
    "id": "P5126c1",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'? #pr266"
@@ -31148,7 +31148,7 @@
   "P529b70": {
    "apart": null,
    "first_seen": "2026-12-16T01:14:11Z",
-   "fix_checked": "2026-12-20T19:34:10Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10056",
@@ -31888,8 +31888,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10443",
+   "group_at": "2026-12-23T19:16:40Z",
    "id": "P64aee5",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: ImportError: cannot import name 'topk_transform_paged' from 'sglang.kernels.ops.attention.dsv4' (___init__.py) #pr117"
@@ -32106,7 +32106,7 @@
   "P6aa958": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-20T19:34:10Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10061",
@@ -32407,8 +32407,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10444",
+   "group_at": "2026-12-23T19:16:40Z",
    "id": "P6efd57",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr266"
@@ -33339,7 +33339,7 @@
   "P7ef5b5": {
    "apart": null,
    "first_seen": "2026-12-21T13:36:15Z",
-   "fix_checked": "2026-12-21T21:17:39Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10392",
@@ -33714,8 +33714,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10440",
+   "group_at": "2026-12-23T19:16:40Z",
    "id": "P86741d",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr266"
@@ -34177,7 +34177,7 @@
   "P90ae91": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": "2026-12-21T00:42:59Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10067",
@@ -34231,7 +34231,7 @@
   "P938d05": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10241",
@@ -34298,7 +34298,7 @@
   "P95d984": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10062",
@@ -35345,7 +35345,7 @@
   "Pacb289": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-23T19:16:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10063",
@@ -36289,8 +36289,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10442",
+   "group_at": "2026-12-23T19:16:40Z",
    "id": "Pc943d9",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16-mtp, glm51-fp4-mi355x-ep16-mtp-sglang, amd/GLM-5.1-MX...)::runner-lost"
