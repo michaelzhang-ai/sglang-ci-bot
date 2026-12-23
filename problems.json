@@ -874,6 +874,39 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'? #pr266": {
+   "commits": [
+    "3897220b3eb2c046d0994eb284acf0c4e067baab"
+   ],
+   "context": "",
+   "errors": [
+    "TP4: the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'?"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-23T09:02:57Z",
+   "first_seen": "2026-12-23T15:24:22Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261223"
+   ],
+   "jobs": [
+    158611291536
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'? #pr266",
+   "last_run_at": "2026-12-23T09:02:57Z",
+   "last_seen": "2026-12-23T15:24:22Z",
+   "name": "check server-startup",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    51293152717
+   ],
+   "specific_jobs": [
+    158611291536
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4HipRadixBackend' object has no attribute 'enable_decode_dp_for_prefill_cp' #pr292": {
    "commits": [
     "7fae69d13d2bb74388859e88164a104a8d7ef44f"
@@ -935,6 +968,39 @@
    ],
    "specific_jobs": [
     157998687211
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: ImportError: cannot import name 'topk_transform_paged' from 'sglang.kernels.ops.attention.dsv4' (___init__.py) #pr117": {
+   "commits": [
+    "25622ecf9483d9ae8a4797edd968e55cb0120e32"
+   ],
+   "context": "",
+   "errors": [
+    "TP4: the server did not start: ImportError: cannot import name 'topk_transform_paged' from 'sglang.kernels.ops.attention.dsv4' (/sgl-workspace/sglang/python/sglang/kernels/ops/attention/dsv4/__init__.py)"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-23T10:08:18Z",
+   "first_seen": "2026-12-23T17:06:56Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261223"
+   ],
+   "jobs": [
+    158619819739
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: ImportError: cannot import name 'topk_transform_paged' from 'sglang.kernels.ops.attention.dsv4' (___init__.py) #pr117",
+   "last_run_at": "2026-12-23T10:08:18Z",
+   "last_seen": "2026-12-23T17:06:56Z",
+   "name": "check server-startup",
+   "pr": 117,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    51305661652
+   ],
+   "specific_jobs": [
+    158619819739
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1133,6 +1199,39 @@
    ],
    "specific_jobs": [
     154294950752
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr266": {
+   "commits": [
+    "3897220b3eb2c046d0994eb284acf0c4e067baab"
+   ],
+   "context": "",
+   "errors": [
+    "did not run: none of its test files is in the checkout"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-23T09:02:57Z",
+   "first_seen": "2026-12-23T15:26:00Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261223"
+   ],
+   "jobs": [
+    158611291741
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr266",
+   "last_run_at": "2026-12-23T09:02:57Z",
+   "last_seen": "2026-12-23T15:26:00Z",
+   "name": "check kernel-tests",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    51293152717
+   ],
+   "specific_jobs": [
+    158611291741
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -1392,7 +1491,8 @@
   },
   "sgl-project/sgl-amd-mono::job:test (glm53_flash)::check server-startup::TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'? #pr266": {
    "commits": [
-    "928c51a4996d1b8a66614b919b6567c36192e715"
+    "928c51a4996d1b8a66614b919b6567c36192e715",
+    "3897220b3eb2c046d0994eb284acf0c4e067baab"
    ],
    "context": "",
    "errors": [
@@ -1402,22 +1502,26 @@
    "first_run_at": "2026-12-17T07:23:36Z",
    "first_seen": "2026-12-17T10:02:50Z",
    "images": [
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261223"
    ],
    "jobs": [
-    154133236385
+    154133236385,
+    158611291531
    ],
    "key": "sgl-project/sgl-amd-mono::job:test (glm53_flash)::check server-startup::TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'? #pr266",
-   "last_run_at": "2026-12-17T07:23:36Z",
-   "last_seen": "2026-12-17T10:02:50Z",
+   "last_run_at": "2026-12-23T09:02:57Z",
+   "last_seen": "2026-12-23T14:47:53Z",
    "name": "check server-startup",
    "pr": 266,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    50000297956
+    50000297956,
+    51293152717
    ],
    "specific_jobs": [
-    154133236385
+    154133236385,
+    158611291531
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -2397,6 +2501,39 @@
    ],
    "specific_jobs": [
     157366817221
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr266": {
+   "commits": [
+    "3897220b3eb2c046d0994eb284acf0c4e067baab"
+   ],
+   "context": "",
+   "errors": [
+    "no results: pytest timed out; see the job log"
+   ],
+   "file": "",
+   "first_run_at": "2026-12-23T09:02:57Z",
+   "first_seen": "2026-12-23T17:47:24Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261223"
+   ],
+   "jobs": [
+    158611291547
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr266",
+   "last_run_at": "2026-12-23T09:02:57Z",
+   "last_seen": "2026-12-23T17:47:24Z",
+   "name": "check server-tests",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    51293152717
+   ],
+   "specific_jobs": [
+    158611291547
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -3488,6 +3625,36 @@
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr266": {
+   "commits": [
+    "3897220b3eb2c046d0994eb284acf0c4e067baab"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/e2e/test_qwen35_a17b_fp8_server.py",
+   "first_run_at": "2026-12-23T09:02:57Z",
+   "first_seen": "2026-12-23T16:25:01Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261223"
+   ],
+   "jobs": [
+    158611291734
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr266",
+   "last_run_at": "2026-12-23T09:02:57Z",
+   "last_seen": "2026-12-23T16:25:01Z",
+   "name": "TestMonokernelCheck.test_each_new_launch_within_its_numerics",
+   "pr": 266,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    51293152717
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr337": {
    "commits": [
     "a3f372d0b4558bec3600576f1c8ea82c9238e7d4"
@@ -3703,7 +3870,8 @@
     "41758c74bf4613ab54a97b40d779b74380acfa19",
     "e9a13c20c0212c7e1aee9b2727b32c7d608925a2",
     "cb94c24d27fab635793fdf2275e448f1d0069aae",
-    "624a7182dba8e54c7e44109eb5a007f413f92dba"
+    "624a7182dba8e54c7e44109eb5a007f413f92dba",
+    "6647e2a86da2d33e330bb9190af05d8ebbd749d8"
    ],
    "context": "",
    "errors": [
@@ -3715,18 +3883,20 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261218",
     "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261219",
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261220"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261220",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261223"
    ],
    "jobs": [
     155607648310,
     155867465847,
     156192832588,
     156560858529,
-    157502927680
+    157502927680,
+    158444773588
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr341",
-   "last_run_at": "2026-12-21T05:13:07Z",
-   "last_seen": "2026-12-21T13:59:25Z",
+   "last_run_at": "2026-12-23T07:14:09Z",
+   "last_seen": "2026-12-23T13:08:33Z",
    "name": "TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens",
    "pr": 341,
    "repo": "sgl-project/sgl-amd-mono",
@@ -3734,14 +3904,16 @@
     50430189721,
     50455084086,
     50600531840,
-    50733512188
+    50733512188,
+    51273789797
    ],
    "specific_jobs": [
     155607648310,
     155867465847,
     156192832588,
     156560858529,
-    157502927680
+    157502927680,
+    158444773588
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
@@ -12454,6 +12626,35 @@
     "nightly-amd-mi355x-disagg.yml"
    ]
   },
+  "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16-mtp, glm51-fp4-mi355x-ep16-mtp-sglang, amd/GLM-5.1-MX...)::runner-lost": {
+   "commits": [
+    "735a02ceebb366b1d94d819656b77b6bb487e4b5"
+   ],
+   "context": "",
+   "errors": [],
+   "exception_msg": "",
+   "exception_sig": "",
+   "file": "",
+   "first_run_at": "2026-12-23T04:08:24Z",
+   "first_seen": "2026-12-23T16:57:53Z",
+   "images": [],
+   "job_level": "runner-lost",
+   "jobs": [
+    158474352939
+   ],
+   "key": "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16-mtp, glm51-fp4-mi355x-ep16-mtp-sglang, amd/GLM-5.1-MX...)::runner-lost",
+   "last_run_at": "2026-12-23T04:08:24Z",
+   "last_seen": "2026-12-23T16:57:53Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    51244103585
+   ],
+   "workflows": [
+    "nightly-amd-mi355x-disagg.yml"
+   ]
+  },
   "sgl-project/sglang::job:nightly-perf-2-gpu-text (rocm10)::step Performance Test (2-GPU Text Models)::NameError: name 'register_kernel' is not defined @ layernorm/__init__.py": {
    "commits": [
     "0353a669f65f62d5d4373d0130c4037f936da4f8"
@@ -12757,7 +12958,8 @@
     "00e34fcad4bdc15a90ce780c3f40307389ef8b8c",
     "5082bc2a9ca7c33eab03f3be342a0304ebfbdcc2",
     "1ecf889dd35ac8ca25b088eeacb3efc5b2f0cc7f",
-    "a393d19f2aa02942ac95fb5cc34fbb98b59defcc"
+    "a393d19f2aa02942ac95fb5cc34fbb98b59defcc",
+    "55a4cbd6a9524f607afd48d281c904b0f391b428"
    ],
    "context": "",
    "errors": [
@@ -12778,11 +12980,12 @@
     155758471253,
     156185529034,
     156726358864,
-    157590084003
+    157590084003,
+    158528719772
    ],
    "key": "sgl-project/sglang::job:publish (rocm10-mi30x)::step Build image via miles docker/build.py and tag with date",
-   "last_run_at": "2026-12-22T11:05:11Z",
-   "last_seen": "2026-12-22T11:15:41Z",
+   "last_run_at": "2026-12-23T11:05:05Z",
+   "last_seen": "2026-12-23T11:16:50Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -12794,7 +12997,8 @@
     50479569903,
     50616874748,
     50786668192,
-    51041362965
+    51041362965,
+    51316525176
    ],
    "workflows": [
     "release-docker-amd-miles-rocm10-nightly.yml"
@@ -13220,7 +13424,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_1_gpu.py::TestDiffusionServerOneGpu.test_diffusion_generation[ltx_2_3_hq_pipeline]": {
    "commits": [
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
@@ -13230,22 +13435,26 @@
    "first_run_at": "2026-12-23T01:09:51Z",
    "first_seen": "2026-12-23T02:48:06Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_1_gpu.py::TestDiffusionServerOneGpu.test_diffusion_generation[ltx_2_3_hq_pipeline]",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:48:06Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:44:59Z",
    "name": "TestDiffusionServerOneGpu.test_diffusion_generation[ltx_2_3_hq_pipeline]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -13253,7 +13462,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_1_gpu.py::TestDiffusionServerOneGpu.test_diffusion_generation[sana_wm_ti2v]": {
    "commits": [
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
@@ -13263,22 +13473,26 @@
    "first_run_at": "2026-12-23T01:09:51Z",
    "first_seen": "2026-12-23T02:13:20Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
-    158192828657
+    158192828657,
+    158609055801
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_1_gpu.py::TestDiffusionServerOneGpu.test_diffusion_generation[sana_wm_ti2v]",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:13:20Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:12:28Z",
    "name": "TestDiffusionServerOneGpu.test_diffusion_generation[sana_wm_ti2v]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828657
+    158192828657,
+    158609055801
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -13316,32 +13530,38 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[joy_echo_t2v_2gpu]": {
    "commits": [
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
-    "RuntimeError: sglang-diffusionWorker-0 exited during initialization (exit code 1). Check the worker logs."
+    "RuntimeError: sglang-diffusionWorker-0 exited during initialization (exit code 1). Check the worker logs.",
+    "RuntimeError: sglang-diffusionWorker-1 exited during initialization (exit code 1). Check the worker logs."
    ],
    "file": "python/sglang/multimodal_gen/test/server/test_server_2_gpu.py",
    "first_run_at": "2026-12-23T01:09:51Z",
    "first_seen": "2026-12-23T02:57:02Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
-    158192828564
+    158192828564,
+    158609055665
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[joy_echo_t2v_2gpu]",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:57:02Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:53:10Z",
    "name": "TestDiffusionServerTwoGpu.test_diffusion_generation[joy_echo_t2v_2gpu]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828564
+    158192828564,
+    158609055665
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -13349,7 +13569,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2.3_one_stage_ti2v]": {
    "commits": [
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
@@ -13359,22 +13580,26 @@
    "first_run_at": "2026-12-23T01:09:51Z",
    "first_seen": "2026-12-23T02:04:14Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
-    158192828638
+    158192828638,
+    158609055717
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2.3_one_stage_ti2v]",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:04:14Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:01:38Z",
    "name": "TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2.3_one_stage_ti2v]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828638
+    158192828638,
+    158609055717
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -13382,32 +13607,38 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2.3_two_stage_t2v_2gpus]": {
    "commits": [
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
-    "RuntimeError: sglang-diffusionWorker-0 exited during initialization (exit code 1). Check the worker logs."
+    "RuntimeError: sglang-diffusionWorker-0 exited during initialization (exit code 1). Check the worker logs.",
+    "RuntimeError: sglang-diffusionWorker-1 exited during initialization (exit code 1). Check the worker logs."
    ],
    "file": "python/sglang/multimodal_gen/test/server/test_server_2_gpu.py",
    "first_run_at": "2026-12-23T01:09:51Z",
    "first_seen": "2026-12-23T02:04:14Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
-    158192828638
+    158192828638,
+    158609055717
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2.3_two_stage_t2v_2gpus]",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:04:14Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:01:38Z",
    "name": "TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2.3_two_stage_t2v_2gpus]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828638
+    158192828638,
+    158609055717
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -13416,35 +13647,41 @@
   "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2_3_two_stage_ti2v_2gpus]": {
    "commits": [
     "4951dbb8501185ec559688835269e2249bc82265",
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
-    "RuntimeError: sglang-diffusionWorker-1 exited during initialization (exit code 1). Check the worker logs."
+    "RuntimeError: sglang-diffusionWorker-1 exited during initialization (exit code 1). Check the worker logs.",
+    "RuntimeError: sglang-diffusionWorker-0 exited during initialization (exit code 1). Check the worker logs."
    ],
    "file": "python/sglang/multimodal_gen/test/server/test_server_2_gpu.py",
    "first_run_at": "2026-12-15T13:12:46Z",
    "first_seen": "2026-12-15T14:15:10Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi30x-20261215",
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
     152554892156,
-    158192828638
+    158192828638,
+    158609055717
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/server/test_server_2_gpu.py::TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2_3_two_stage_ti2v_2gpus]",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:04:14Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:01:38Z",
    "name": "TestDiffusionServerTwoGpu.test_diffusion_generation[ltx_2_3_two_stage_ti2v_2gpus]",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49548129636,
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828638
+    158192828638,
+    158609055717
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -15540,7 +15777,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_applies_with_explicit_groups": {
    "commits": [
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
@@ -15550,22 +15788,26 @@
    "first_run_at": "2026-12-23T01:09:51Z",
    "first_seen": "2026-12-23T02:48:06Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_applies_with_explicit_groups",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:48:06Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:44:59Z",
    "name": "TestRocmUlyssesHeadGroupPipelineGate.test_applies_with_explicit_groups",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -15573,7 +15815,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_attend_wrapper_adds_and_drops_the_batch_dim": {
    "commits": [
-    "97630f179649573a7147d288467abb881b3635a5"
+    "97630f179649573a7147d288467abb881b3635a5",
+    "9514cc4fbcb77e11d05737715c506698810eb912"
    ],
    "context": "",
    "errors": [
@@ -15583,22 +15826,26 @@
    "first_run_at": "2026-12-23T01:09:51Z",
    "first_seen": "2026-12-23T02:48:06Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261222",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261223"
    ],
    "jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_attend_wrapper_adds_and_drops_the_batch_dim",
-   "last_run_at": "2026-12-23T01:09:51Z",
-   "last_seen": "2026-12-23T02:48:06Z",
+   "last_run_at": "2026-12-23T13:09:07Z",
+   "last_seen": "2026-12-23T14:44:59Z",
    "name": "TestRocmUlyssesHeadGroupPipelineGate.test_attend_wrapper_adds_and_drops_the_batch_dim",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51215559761
+    51215559761,
+    51340097075
    ],
    "specific_jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -27941,9 +28188,10 @@
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_attend_wrapper_adds_and_drops_the_batch_dim"
    ],
    "jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
-   "last_seen": "2026-12-23T02:48:06Z",
+   "last_seen": "2026-12-23T14:44:59Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -29490,6 +29738,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P2c6e2b": {
+   "apart": null,
+   "first_seen": "2026-12-23T16:25:01Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P2c6e2b",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelCheck.test_each_new_launch_within_its_numerics #pr266"
+   ],
+   "jobs": [
+    158611291734
+   ],
+   "last_seen": "2026-12-23T16:25:01Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P2d490a": {
    "apart": null,
    "first_seen": "2026-12-17T13:11:41Z",
@@ -30144,9 +30414,7 @@
    "pr": 0,
    "report_ids": [],
    "suspect": null,
-   "was_in": [
-    "R10037"
-   ]
+   "was_in": []
   },
   "P3e8a1f": {
    "apart": null,
@@ -30575,9 +30843,10 @@
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_rocm_ulysses_head_group_pipeline_gate.py::TestRocmUlyssesHeadGroupPipelineGate.test_applies_with_explicit_groups"
    ],
    "jobs": [
-    158192828658
+    158192828658,
+    158609055685
    ],
-   "last_seen": "2026-12-23T02:48:06Z",
+   "last_seen": "2026-12-23T14:44:59Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -30828,6 +31097,28 @@
    "last_seen": "2026-12-16T03:49:46Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P5126c1": {
+   "apart": null,
+   "first_seen": "2026-12-23T15:24:22Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P5126c1",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: AttributeError: 'DeepseekV4ForCausalLMDSpark' object has no attribute 'project_target_hidden'. Did you mean: '_project_main_hidden'? #pr266"
+   ],
+   "jobs": [
+    158611291536
+   ],
+   "last_seen": "2026-12-23T15:24:22Z",
+   "merged_ids": [],
+   "pr": 266,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -31208,9 +31499,10 @@
     155758471253,
     156185529034,
     156726358864,
-    157590084003
+    157590084003,
+    158528719772
    ],
-   "last_seen": "2026-12-22T11:15:41Z",
+   "last_seen": "2026-12-23T11:16:50Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -31514,9 +31806,10 @@
     155867465847,
     156192832588,
     156560858529,
-    157502927680
+    157502927680,
+    158444773588
    ],
-   "last_seen": "2026-12-21T13:59:25Z",
+   "last_seen": "2026-12-23T13:08:33Z",
    "merged_ids": [],
    "pr": 341,
    "report_ids": [],
@@ -31589,6 +31882,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P64aee5": {
+   "apart": null,
+   "first_seen": "2026-12-23T17:06:56Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P64aee5",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (deepseek_v41)::check server-startup::TP4: the server did not start: ImportError: cannot import name 'topk_transform_paged' from 'sglang.kernels.ops.attention.dsv4' (___init__.py) #pr117"
+   ],
+   "jobs": [
+    158619819739
+   ],
+   "last_seen": "2026-12-23T17:06:56Z",
+   "merged_ids": [],
+   "pr": 117,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P65f7ba": {
    "apart": null,
    "first_seen": "2026-12-17T10:02:50Z",
@@ -31602,9 +31917,10 @@
     "sgl-project/sgl-amd-mono::job:test (glm53_flash)::check server-startup::TP4: the server did not start: AttributeError: 'KDAAttnBackend' object has no attribute '_track_mamba_state_decode'. Did you mean: 'track_mamba_state_decode'? #pr266"
    ],
    "jobs": [
-    154133236385
+    154133236385,
+    158611291531
    ],
-   "last_seen": "2026-12-17T10:02:50Z",
+   "last_seen": "2026-12-23T14:47:53Z",
    "merged_ids": [],
    "pr": 266,
    "report_ids": [],
@@ -32085,6 +32401,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P6efd57": {
+   "apart": null,
+   "first_seen": "2026-12-23T17:47:24Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P6efd57",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-tests::no results: pytest timed out; see the job log #pr266"
+   ],
+   "jobs": [
+    158611291547
+   ],
+   "last_seen": "2026-12-23T17:47:24Z",
+   "merged_ids": [],
+   "pr": 266,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P6f0a03": {
    "apart": null,
    "first_seen": "2026-12-17T21:44:43Z",
@@ -32196,9 +32534,13 @@
     158192828564,
     158192828638,
     158192828657,
-    158192828658
+    158192828658,
+    158609055665,
+    158609055685,
+    158609055717,
+    158609055801
    ],
-   "last_seen": "2026-12-23T02:57:02Z",
+   "last_seen": "2026-12-23T14:53:10Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -33362,6 +33704,28 @@
    "last_seen": "2026-12-17T18:57:20Z",
    "merged_ids": [],
    "pr": 167,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P86741d": {
+   "apart": null,
+   "first_seen": "2026-12-23T15:26:00Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P86741d",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:test (ergo)::check kernel-tests::did not run: none of its test files is in the checkout #pr266"
+   ],
+   "jobs": [
+    158611291741
+   ],
+   "last_seen": "2026-12-23T15:26:00Z",
+   "merged_ids": [],
+   "pr": 266,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -35919,6 +36283,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pc943d9": {
+   "apart": null,
+   "first_seen": "2026-12-23T16:57:53Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pc943d9",
+   "incidents": [
+    "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16-mtp, glm51-fp4-mi355x-ep16-mtp-sglang, amd/GLM-5.1-MX...)::runner-lost"
+   ],
+   "jobs": [
+    158474352939
+   ],
+   "last_seen": "2026-12-23T16:57:53Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pc96afb": {
    "apart": null,
    "first_seen": "2026-12-15T10:25:40Z",
@@ -37435,9 +37821,10 @@
    ],
    "jobs": [
     152554892156,
-    158192828638
+    158192828638,
+    158609055717
    ],
-   "last_seen": "2026-12-23T02:04:14Z",
+   "last_seen": "2026-12-23T14:01:38Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -37888,5 +38275,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-23T10:51:46Z"
+ "updated": "2026-12-23T19:16:40Z"
 }
