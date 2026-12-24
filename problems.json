@@ -31031,7 +31031,7 @@
    ]
   }
  },
- "next_rid": 10492,
+ "next_rid": 10510,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -31355,11 +31355,11 @@
   "P0509d7": {
    "apart": null,
    "first_seen": "2026-12-24T13:41:59Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-24T19:13:49Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10500",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P0509d7",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_moss_image.py::test_cuda_dim3072_model_fusions_paired_cfg_hooks_and_mismatch_fallback",
@@ -31956,11 +31956,11 @@
   "P15e56f": {
    "apart": null,
    "first_seen": "2026-12-24T15:06:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-24T19:13:49Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10503",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P15e56f",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py::test_masked_local_attention_routes_replicated_prefix_to_attn_impl"
@@ -32789,8 +32789,12 @@
   "P2649e7": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-22T10:45:11Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-24T19:13:49Z",
+   "fix_pr": {
+    "number": 60898,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10076",
    "group_at": "2026-12-16T22:46:12Z",
@@ -32895,8 +32899,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10507",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P27705d",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-speed::median TPOT, base \u2192 PR: conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7) (no loss over _% at conc [_, _]) #pr384"
@@ -33997,8 +34001,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10493",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P3f007a",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (dsv4pro-fp4-1k1k-1p1d-dp8ep8-mtp, dsv4pro-fp4-mi355x-dp8ep8-mtp-sglang, deepse...)::step Launch MI355X benchmark"
@@ -34733,11 +34737,11 @@
   "P513b7c": {
    "apart": null,
    "first_seen": "2026-12-24T15:06:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-24T19:13:49Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10504",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P513b7c",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py::test_single_rank_bs1_padded_routes_to_dense_attn_impl[False-dynamic_cudnn_sdpa]",
@@ -36118,8 +36122,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10509",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P6e413e",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-speed::median TPOT, base \u2192 PR: conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7) (no loss over _% at conc [_, _]) #pr348"
@@ -37831,8 +37835,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10508",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P8a4e84",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr383"
@@ -37917,11 +37921,11 @@
   "P8c4ce5": {
    "apart": null,
    "first_seen": "2026-12-24T15:06:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-24T19:13:49Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10505",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P8c4ce5",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py::test_kv_gather_masked_routes_to_asymmetric_varlen_on_dynamic_cudnn",
@@ -38387,8 +38391,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10497",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "P96162b",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4pro-fp4-1k1k-2p1d-ep16, dsv4pro-fp4-mi355x-ep16-sglang, deepseek-ai/DeepSe...)::step Launch MI355X benchmark"
@@ -38856,8 +38860,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10502",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pa07a95",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr384"
@@ -39223,8 +39227,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10496",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pa81a99",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelDecode.test_covered_steps_match_prefill #pr341"
@@ -39639,7 +39643,7 @@
   "Pafd08f": {
    "apart": null,
    "first_seen": "2026-12-19T22:13:47Z",
-   "fix_checked": "2026-12-22T19:37:29Z",
+   "fix_checked": "2026-12-24T19:13:49Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10380",
@@ -39926,8 +39930,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10492",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pb5c5b7",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (dsv4pro-fp4-1k1k-1p1d, dsv4pro-fp4-mi355x-sglang, deepseek-ai/DeepSeek-V4-Pro, ...)::step Launch MI355X benchmark"
@@ -40151,8 +40155,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10498",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pbb8f73",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::step Set up runner #pr384"
@@ -40594,8 +40598,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10499",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pc6e18e",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelDecode.test_covered_steps_match_prefill #pr383"
@@ -40779,8 +40783,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10495",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pcb44db",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4flash-fp4-1k1k-2p1d-ep16-mtp, dsv4flash-fp4-mi355x-ep16-mtp-sglang, deepse...)::runner-lost"
@@ -41602,11 +41606,11 @@
   "Pde8976": {
    "apart": null,
    "first_seen": "2026-12-24T14:22:54Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-24T19:13:49Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10501",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pde8976",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py::test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes0]",
@@ -41814,11 +41818,11 @@
   "Pe216a0": {
    "apart": null,
    "first_seen": "2026-12-24T15:06:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-24T19:13:49Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10506",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pe216a0",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_wan_fp8_qkv_fusion.py::test_wan_fp8_qkv_fusion_packs_dispatches_once_and_invalidates[True]"
@@ -42163,8 +42167,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10494",
+   "group_at": "2026-12-24T19:13:49Z",
    "id": "Pecdc26",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (dsv4flash-fp4-1k1k-1p1d-mooncake, dsv4flash-fp4-mi355x-mooncake-sglang, deepse...)::step Launch MI355X benchmark"
