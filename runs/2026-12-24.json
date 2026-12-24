@@ -4755,6 +4755,42 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/51601198732",
   "workflow": "release-docker-amd-gfx1151-nightly.yml"
  },
+ "51601642744": {
+  "attempt": 1,
+  "conclusion": null,
+  "created_at": "2026-12-24T14:10:03Z",
+  "event": "schedule",
+  "failed": {},
+  "failed_jobs": [],
+  "head_sha": "6516eae1219390eb36378f4f1f810a94f7599fa5",
+  "id": 51601642744,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 8,
+   "queued": 36,
+   "running": 4,
+   "skipped": 1,
+   "total": 49
+  },
+  "passed": [
+   "dsv41-flash-agentx-mi35x tp2-c1",
+   "dsv41-flash-agentx-mi35x tp2-c16",
+   "dsv41-flash-agentx-mi35x tp2-dpa-c32",
+   "dsv41-flash-agentx-mi35x tp4-c16",
+   "kimi-k31-pro-agentx-mi35x tp8-c1",
+   "kimi-k31-pro-agentx-summary",
+   "minimax-m31-flash-agentx-mi35x tp4-c1",
+   "minimax-m31-flash-agentx-mi35x tp4-c4"
+  ],
+  "pr": 0,
+  "rocm": [],
+  "status": "queued",
+  "title": "Nightly Benchmark (AMD)",
+  "updated_at": "2026-12-24T14:10:03Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51601642744",
+  "workflow": "nightly-benchmark-amd.yml"
+ },
  "51621296329": {
   "attempt": 1,
   "conclusion": null,
