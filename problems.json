@@ -3747,6 +3747,36 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelCheckTp2.test_each_covered_layer_past_the_parallel_top_k #pr389": {
+   "commits": [
+    "157114d8928188787d1c288a7e9aeb690eb80086"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/e2e/test_glm53_server.py",
+   "first_run_at": "2026-12-24T21:25:51Z",
+   "first_seen": "2026-12-24T22:22:50Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261224"
+   ],
+   "jobs": [
+    159726931487
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelCheckTp2.test_each_covered_layer_past_the_parallel_top_k #pr389",
+   "last_run_at": "2026-12-24T21:25:51Z",
+   "last_seen": "2026-12-24T22:22:50Z",
+   "name": "TestMonokernelCheckTp2.test_each_covered_layer_past_the_parallel_top_k",
+   "pr": 389,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    51669781061
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelDecode.test_covered_steps_match_prefill #pr341": {
    "commits": [
     "3039c3114242926deaf807135d85a4c6eabb1e5b"
@@ -15276,7 +15306,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -15298,11 +15329,12 @@
     156404792830,
     157155547604,
     158081067942,
-    158988239731
+    158988239731,
+    159738645690
    ],
    "key": "sgl-project/sglang::job:test-miles-mi30x (nightly-stage-c-2-gpu-mi350)::step Resolve newest miles ROCm 10 MI30X image",
-   "last_run_at": "2026-12-23T22:09:11Z",
-   "last_seen": "2026-12-23T22:09:27Z",
+   "last_run_at": "2026-12-24T22:08:49Z",
+   "last_seen": "2026-12-24T22:09:13Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -15315,7 +15347,8 @@
     50686851841,
     50911048559,
     51182703397,
-    51449840382
+    51449840382,
+    51675708960
    ],
    "specific_jobs": [
     152956981580,
@@ -15326,7 +15359,8 @@
     156404792830,
     157155547604,
     158081067942,
-    158988239731
+    158988239731,
+    159738645690
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10-mi30x.yml"
@@ -15342,7 +15376,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -15364,11 +15399,12 @@
     156404792868,
     157155537496,
     158081068493,
-    158988240267
+    158988240267,
+    159738645722
    ],
    "key": "sgl-project/sglang::job:test-miles-mi30x (nightly-stage-c-4-gpu-mi350, part 1/2)::step Resolve newest miles ROCm 10 MI30X image",
-   "last_run_at": "2026-12-23T22:09:11Z",
-   "last_seen": "2026-12-23T22:09:28Z",
+   "last_run_at": "2026-12-24T22:08:49Z",
+   "last_seen": "2026-12-24T22:10:42Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -15381,7 +15417,8 @@
     50686851841,
     50911048559,
     51182703397,
-    51449840382
+    51449840382,
+    51675708960
    ],
    "specific_jobs": [
     152956981577,
@@ -15392,7 +15429,8 @@
     156404792868,
     157155537496,
     158081068493,
-    158988240267
+    158988240267,
+    159738645722
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10-mi30x.yml"
@@ -15408,7 +15446,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -15430,11 +15469,12 @@
     156404792993,
     157155542715,
     158081068646,
-    158988240275
+    158988240275,
+    159738645727
    ],
    "key": "sgl-project/sglang::job:test-miles-mi30x (nightly-stage-c-4-gpu-mi350, part 2/2)::step Resolve newest miles ROCm 10 MI30X image",
-   "last_run_at": "2026-12-23T22:09:11Z",
-   "last_seen": "2026-12-23T22:11:07Z",
+   "last_run_at": "2026-12-24T22:08:49Z",
+   "last_seen": "2026-12-24T22:09:05Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -15447,7 +15487,8 @@
     50686851841,
     50911048559,
     51182703397,
-    51449840382
+    51449840382,
+    51675708960
    ],
    "specific_jobs": [
     152956981545,
@@ -15458,7 +15499,8 @@
     156404792993,
     157155542715,
     158081068646,
-    158988240275
+    158988240275,
+    159738645727
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10-mi30x.yml"
@@ -15474,7 +15516,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -15496,11 +15539,12 @@
     156404793006,
     157155555251,
     158081068350,
-    158988240153
+    158988240153,
+    159738645492
    ],
    "key": "sgl-project/sglang::job:test-miles-mi30x (nightly-stage-c-8-gpu-mi350, part 1/2)::step Resolve newest miles ROCm 10 MI30X image",
-   "last_run_at": "2026-12-23T22:09:11Z",
-   "last_seen": "2026-12-23T22:09:28Z",
+   "last_run_at": "2026-12-24T22:08:49Z",
+   "last_seen": "2026-12-24T22:09:06Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -15513,7 +15557,8 @@
     50686851841,
     50911048559,
     51182703397,
-    51449840382
+    51449840382,
+    51675708960
    ],
    "specific_jobs": [
     152956981019,
@@ -15524,7 +15569,8 @@
     156404793006,
     157155555251,
     158081068350,
-    158988240153
+    158988240153,
+    159738645492
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10-mi30x.yml"
@@ -15540,7 +15586,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -15562,11 +15609,12 @@
     156404792593,
     157155538068,
     158081068590,
-    158988240164
+    158988240164,
+    159738645780
    ],
    "key": "sgl-project/sglang::job:test-miles-mi30x (nightly-stage-c-8-gpu-mi350, part 2/2)::step Resolve newest miles ROCm 10 MI30X image",
-   "last_run_at": "2026-12-23T22:09:11Z",
-   "last_seen": "2026-12-23T22:09:28Z",
+   "last_run_at": "2026-12-24T22:08:49Z",
+   "last_seen": "2026-12-24T22:09:05Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -15579,7 +15627,8 @@
     50686851841,
     50911048559,
     51182703397,
-    51449840382
+    51449840382,
+    51675708960
    ],
    "specific_jobs": [
     152956981571,
@@ -15590,7 +15639,8 @@
     156404792593,
     157155538068,
     158081068590,
-    158988240164
+    158988240164,
+    159738645780
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10-mi30x.yml"
@@ -17762,7 +17812,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_moss_image.py::test_cuda_dim3072_model_fusions_paired_cfg_hooks_and_mismatch_fallback": {
    "commits": [
-    "85f2e2f5552ac1785e808153ae9009f10fe47f7c"
+    "85f2e2f5552ac1785e808153ae9009f10fe47f7c",
+    "ec5c3a6349dcde1b375371cfff27ae729f1444e7"
    ],
    "context": "",
    "errors": [],
@@ -17773,16 +17824,18 @@
     "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261224"
    ],
    "jobs": [
-    159458256287
+    159458256287,
+    159817236604
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_moss_image.py::test_cuda_dim3072_model_fusions_paired_cfg_hooks_and_mismatch_fallback",
-   "last_run_at": "2026-12-24T13:08:59Z",
-   "last_seen": "2026-12-24T13:41:59Z",
+   "last_run_at": "2026-12-25T01:09:55Z",
+   "last_seen": "2026-12-25T01:38:42Z",
    "name": "test_cuda_dim3072_model_fusions_paired_cfg_hooks_and_mismatch_fallback",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51591612505
+    51591612505,
+    51699464410
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -17790,7 +17843,8 @@
   },
   "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_moss_image.py::test_cuda_moss_fusions_bit_exact_and_unsupported_fallback": {
    "commits": [
-    "85f2e2f5552ac1785e808153ae9009f10fe47f7c"
+    "85f2e2f5552ac1785e808153ae9009f10fe47f7c",
+    "ec5c3a6349dcde1b375371cfff27ae729f1444e7"
    ],
    "context": "",
    "errors": [
@@ -17803,16 +17857,18 @@
     "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261224"
    ],
    "jobs": [
-    159458256287
+    159458256287,
+    159817236604
    ],
    "key": "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_moss_image.py::test_cuda_moss_fusions_bit_exact_and_unsupported_fallback",
-   "last_run_at": "2026-12-24T13:08:59Z",
-   "last_seen": "2026-12-24T13:41:59Z",
+   "last_run_at": "2026-12-25T01:09:55Z",
+   "last_seen": "2026-12-25T01:38:42Z",
    "name": "test_cuda_moss_fusions_bit_exact_and_unsupported_fallback",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51591612505
+    51591612505,
+    51699464410
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -19580,6 +19636,66 @@
    "repo": "sgl-project/sglang",
    "runs": [
     49585464525
+   ],
+   "workflows": [
+    "nightly-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_eval_mi35x.py::TestMuseSparkMXFP4EvalMI35x.test_muse_spark_mxfp4_gsm8k_accuracy": {
+   "commits": [
+    "6512f42f98969fc425e662618e0898a4554a1ac6"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_eval_mi35x.py",
+   "first_run_at": "2026-12-24T16:06:54Z",
+   "first_seen": "2026-12-24T21:25:28Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261224"
+   ],
+   "jobs": [
+    159557525895
+   ],
+   "key": "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_eval_mi35x.py::TestMuseSparkMXFP4EvalMI35x.test_muse_spark_mxfp4_gsm8k_accuracy",
+   "last_run_at": "2026-12-24T16:06:54Z",
+   "last_seen": "2026-12-24T21:25:28Z",
+   "name": "TestMuseSparkMXFP4EvalMI35x.test_muse_spark_mxfp4_gsm8k_accuracy",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    51621296329
+   ],
+   "workflows": [
+    "nightly-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_mmmu_eval_mi35x.py::TestMuseSparkMXFP4MMMUEvalMI35x.test_muse_spark_mxfp4_mmmu_accuracy": {
+   "commits": [
+    "6512f42f98969fc425e662618e0898a4554a1ac6"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_mmmu_eval_mi35x.py",
+   "first_run_at": "2026-12-24T16:06:54Z",
+   "first_seen": "2026-12-24T21:25:28Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261224"
+   ],
+   "jobs": [
+    159557525895
+   ],
+   "key": "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_mmmu_eval_mi35x.py::TestMuseSparkMXFP4MMMUEvalMI35x.test_muse_spark_mxfp4_mmmu_accuracy",
+   "last_run_at": "2026-12-24T16:06:54Z",
+   "last_seen": "2026-12-24T21:25:28Z",
+   "name": "TestMuseSparkMXFP4MMMUEvalMI35x.test_muse_spark_mxfp4_mmmu_accuracy",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    51621296329
    ],
    "workflows": [
     "nightly-test-amd.yml"
@@ -30092,7 +30208,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30110,7 +30227,8 @@
     "rocm/sgl-dev:miles-rocm10-mi35x-20261220",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261221",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261222",
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
     152957749852,
@@ -30121,11 +30239,12 @@
     156404844299,
     157155898981,
     158081779271,
-    158988795183
+    158988795183,
+    159739082486
    ],
    "key": "sgl-project/sglang::tests/e2e/ckpt/test_qwen3_5_0.8B_ckpt.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-24T00:54:43Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T01:24:34Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -30138,7 +30257,8 @@
     50686868856,
     50911152228,
     51182907557,
-    51450004406
+    51450004406,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30208,7 +30328,8 @@
   },
   "sgl-project/sglang::tests/e2e/ft/test_trainer_with_failure__kill_train__dp4_cp2__fake_rollout__moe_5layer.py": {
    "commits": [
-    "e696b2a196b517e15e3eebf140370ea4e4c92d2e"
+    "e696b2a196b517e15e3eebf140370ea4e4c92d2e",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30218,19 +30339,22 @@
    "first_run_at": "2026-12-17T22:09:21Z",
    "first_seen": "2026-12-17T23:47:50Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261217"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261217",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
-    154713896200
+    154713896200,
+    159739082382
    ],
    "key": "sgl-project/sglang::tests/e2e/ft/test_trainer_with_failure__kill_train__dp4_cp2__fake_rollout__moe_5layer.py",
-   "last_run_at": "2026-12-17T22:09:21Z",
-   "last_seen": "2026-12-17T23:47:50Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:04:47Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    50169630997
+    50169630997,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30268,7 +30392,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_deepseek_v4_flash_4layer_megatron_impl_ci.py": {
    "commits": [
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30278,19 +30403,22 @@
    "first_run_at": "2026-12-23T22:10:05Z",
    "first_seen": "2026-12-24T00:11:41Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
-    158988795198
+    158988795198,
+    159739082083
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_deepseek_v4_flash_4layer_megatron_impl_ci.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51450004406
+    51450004406,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30298,7 +30426,8 @@
   },
   "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_inkling_small_6layer_ci.py": {
    "commits": [
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30308,22 +30437,26 @@
    "first_run_at": "2026-12-23T22:10:05Z",
    "first_seen": "2026-12-24T00:11:41Z",
    "images": [
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
-    158988795198
+    158988795198,
+    159739082083
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_inkling_small_6layer_ci.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    51450004406
+    51450004406,
+    51675839068
    ],
    "specific_jobs": [
-    158988795198
+    158988795198,
+    159739082083
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30518,7 +30651,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30536,7 +30670,8 @@
     "rocm/sgl-dev:miles-rocm10-mi35x-20261220",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261221",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261222",
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
     152957749307,
@@ -30547,11 +30682,12 @@
     156404844093,
     157155898858,
     158081780118,
-    158988795316
+    158988795316,
+    159739082382
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_qwen3_5_35b_a3b_lora_native_ci.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-23T23:57:21Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:04:47Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -30564,7 +30700,8 @@
     50686868856,
     50911152228,
     51182907557,
-    51450004406
+    51450004406,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30580,7 +30717,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30598,7 +30736,8 @@
     "rocm/sgl-dev:miles-rocm10-mi35x-20261220",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261221",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261222",
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
     152957749756,
@@ -30609,11 +30748,12 @@
     156404844465,
     157155899009,
     158081780010,
-    158988795198
+    158988795198,
+    159739082083
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_amd_spec_mtptrain_r3_bf16_sgl_tp4ep4_meg_tp2pp2.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -30626,7 +30766,8 @@
     50686868856,
     50911152228,
     51182907557,
-    51450004406
+    51450004406,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30642,7 +30783,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30660,7 +30802,8 @@
     "rocm/sgl-dev:miles-rocm10-mi35x-20261220",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261221",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261222",
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
     152957749756,
@@ -30671,11 +30814,12 @@
     156404844465,
     157155899009,
     158081780010,
-    158988795198
+    158988795198,
+    159739082083
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_nor3_bf16_sgl_dpattn2x2_meg_tp2pp2.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -30688,7 +30832,8 @@
     50686868856,
     50911152228,
     51182907557,
-    51450004406
+    51450004406,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30704,7 +30849,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30722,7 +30868,8 @@
     "rocm/sgl-dev:miles-rocm10-mi35x-20261220",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261221",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261222",
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
     152957749307,
@@ -30733,11 +30880,12 @@
     156404844093,
     157155898858,
     158081780118,
-    158988795316
+    158988795316,
+    159739082382
    ],
    "key": "sgl-project/sglang::tests/e2e/megatron/test_qwen3_5_35B_A3B/test_nospec_r3_bf16_sgl_dpattn1x4_meg_tp1cp1_fullyasync.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-23T23:57:21Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:04:47Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -30750,7 +30898,8 @@
     50686868856,
     50911152228,
     51182907557,
-    51450004406
+    51450004406,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -30821,7 +30970,8 @@
   "sgl-project/sglang::tests/e2e/precision/test_dsv4_bshd_thd_rollout_parity.py": {
    "commits": [
     "e6411b2e73f27c8d6ac789d230ddb4abb3dddac0",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30833,21 +30983,24 @@
    "first_seen": "2026-12-20T01:55:34Z",
    "images": [
     "rocm/sgl-dev:miles-rocm10-mi35x-20261219",
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
     155964183702,
-    158988795198
+    158988795198,
+    159739082083
    ],
    "key": "sgl-project/sglang::tests/e2e/precision/test_dsv4_bshd_thd_rollout_parity.py",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     50545997060,
-    51450004406
+    51450004406,
+    51675839068
    ],
    "specific_jobs": [
     155964183702
@@ -30895,6 +31048,36 @@
     "nightly-test-amd-miles-rocm10.yml"
    ]
   },
+  "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_external_rollout.py": {
+   "commits": [
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
+   ],
+   "context": "",
+   "errors": [
+    "subprocess.CalledProcessError: Command '['bash', '-c', 'export no_proxy=127.0.0.1 && export PYTHONUNBUFFERED=1 && ray job submit --address=\"http://127.0.0.1:8265\" --runtime-env-json=\\'{\"env_vars\": {\"PYTHONUNBUFFERED\": \"1\", \"CUDA_DEVICE_MAX_CONNECTIONS\": \"1\", \"NCCL_NVLS_ENABLE\": \"0\", \"no_proxy\": \"127"
+   ],
+   "file": "tests/e2e/short/test_qwen2.5_0.5B_external_rollout.py",
+   "first_run_at": "2026-12-24T22:09:46Z",
+   "first_seen": "2026-12-25T00:30:25Z",
+   "images": [
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
+   ],
+   "jobs": [
+    159739082083
+   ],
+   "key": "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_external_rollout.py",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T00:30:25Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    51675839068
+   ],
+   "workflows": [
+    "nightly-test-amd-miles-rocm10.yml"
+   ]
+  },
   "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_fully_async_colocate.py": {
    "commits": [
     "fabfcf97c847ffde35231747248352323e37765e"
@@ -30935,7 +31118,8 @@
     "dc717a9b2fd59e50e1f6f03ea82f7e3caa6892e8",
     "9501f018220c2191328745aa691cd7976a573049",
     "4d0ad407b968f3793dee60956e82f4d4d848781f",
-    "d784795da8563605edc35fe720a6e970e5622593"
+    "d784795da8563605edc35fe720a6e970e5622593",
+    "27323830fc37c65264c84c389c1bf08c15f010a5"
    ],
    "context": "",
    "errors": [
@@ -30953,7 +31137,8 @@
     "rocm/sgl-dev:miles-rocm10-mi35x-20261220",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261221",
     "rocm/sgl-dev:miles-rocm10-mi35x-20261222",
-    "rocm/sgl-dev:miles-rocm10-mi35x-20261223"
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261223",
+    "rocm/sgl-dev:miles-rocm10-mi35x-20261224"
    ],
    "jobs": [
     152957749852,
@@ -30964,11 +31149,12 @@
     156404844299,
     157155898981,
     158081779271,
-    158988795183
+    158988795183,
+    159739082486
    ],
    "key": "sgl-project/sglang::tests/fast-gpu/test_dsv41_indexer_select.py::test_candidate_selection_bypasses_token_replay[torch-None]",
-   "last_run_at": "2026-12-23T22:10:05Z",
-   "last_seen": "2026-12-24T00:54:43Z",
+   "last_run_at": "2026-12-24T22:09:46Z",
+   "last_seen": "2026-12-25T01:24:34Z",
    "name": "test_candidate_selection_bypasses_token_replay[torch-None]",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -30981,7 +31167,8 @@
     50686868856,
     50911152228,
     51182907557,
-    51450004406
+    51450004406,
+    51675839068
    ],
    "workflows": [
     "nightly-test-amd-miles-rocm10.yml"
@@ -31366,9 +31553,10 @@
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_moss_image.py::test_cuda_moss_fusions_bit_exact_and_unsupported_fallback"
    ],
    "jobs": [
-    159458256287
+    159458256287,
+    159817236604
    ],
-   "last_seen": "2026-12-24T13:41:59Z",
+   "last_seen": "2026-12-25T01:38:42Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -31393,6 +31581,28 @@
    "last_seen": "2026-12-17T13:15:34Z",
    "merged_ids": [],
    "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P062be0": {
+   "apart": null,
+   "first_seen": "2026-12-24T22:22:50Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P062be0",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelCheckTp2.test_each_covered_layer_past_the_parallel_top_k #pr389"
+   ],
+   "jobs": [
+    159726931487
+   ],
+   "last_seen": "2026-12-24T22:22:50Z",
+   "merged_ids": [],
+   "pr": 389,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -31794,6 +32004,28 @@
    "last_seen": "2026-12-15T04:43:31Z",
    "merged_ids": [],
    "pr": 163,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P125929": {
+   "apart": null,
+   "first_seen": "2026-12-24T21:25:28Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P125929",
+   "incidents": [
+    "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_eval_mi35x.py::TestMuseSparkMXFP4EvalMI35x.test_muse_spark_mxfp4_gsm8k_accuracy"
+   ],
+   "jobs": [
+    159557525895
+   ],
+   "last_seen": "2026-12-24T21:25:28Z",
+   "merged_ids": [],
+   "pr": 0,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -32277,9 +32509,10 @@
     156404792830,
     157155547604,
     158081067942,
-    158988239731
+    158988239731,
+    159738645690
    ],
-   "last_seen": "2026-12-23T22:09:27Z",
+   "last_seen": "2026-12-24T22:09:13Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -32645,9 +32878,10 @@
     "sgl-project/sglang::tests/e2e/ft/test_trainer_with_failure__kill_train__dp4_cp2__fake_rollout__moe_5layer.py"
    ],
    "jobs": [
-    154713896200
+    154713896200,
+    159739082382
    ],
-   "last_seen": "2026-12-17T23:47:50Z",
+   "last_seen": "2026-12-25T00:04:47Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -34383,9 +34617,10 @@
     156068203195,
     158988795198,
     159089446679,
-    159458256388
+    159458256388,
+    159739082083
    ],
-   "last_seen": "2026-12-24T15:06:11Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -34405,9 +34640,10 @@
     "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_inkling_small_6layer_ci.py"
    ],
    "jobs": [
-    158988795198
+    158988795198,
+    159739082083
    ],
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -34688,6 +34924,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P506859": {
+   "apart": null,
+   "first_seen": "2026-12-24T21:25:28Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P506859",
+   "incidents": [
+    "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_mmmu_eval_mi35x.py::TestMuseSparkMXFP4MMMUEvalMI35x.test_muse_spark_mxfp4_mmmu_accuracy"
+   ],
+   "jobs": [
+    159557525895
+   ],
+   "last_seen": "2026-12-24T21:25:28Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P5101ef": {
    "apart": null,
    "first_seen": "2026-12-16T03:44:38Z",
@@ -34804,9 +35062,10 @@
     156404844093,
     157155898858,
     158081780118,
-    158988795316
+    158988795316,
+    159739082382
    ],
-   "last_seen": "2026-12-23T23:57:21Z",
+   "last_seen": "2026-12-25T00:04:47Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -35773,9 +36032,10 @@
     "sgl-project/sglang::tests/e2e/megatron/model_scripts/test_deepseek_v4_flash_4layer_megatron_impl_ci.py"
    ],
    "jobs": [
-    158988795198
+    158988795198,
+    159739082083
    ],
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -35803,9 +36063,10 @@
     156404792993,
     157155542715,
     158081068646,
-    158988240275
+    158988240275,
+    159738645727
    ],
-   "last_seen": "2026-12-23T22:11:07Z",
+   "last_seen": "2026-12-24T22:09:05Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -37304,9 +37565,10 @@
     156404793006,
     157155555251,
     158081068350,
-    158988240153
+    158988240153,
+    159738645492
    ],
-   "last_seen": "2026-12-23T22:09:28Z",
+   "last_seen": "2026-12-24T22:09:06Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -38187,9 +38449,10 @@
     156404844299,
     157155898981,
     158081779271,
-    158988795183
+    158988795183,
+    159739082486
    ],
-   "last_seen": "2026-12-24T00:54:43Z",
+   "last_seen": "2026-12-25T01:24:34Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -38584,6 +38847,28 @@
     156068203512
    ],
    "last_seen": "2026-12-20T05:07:34Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P9a9f74": {
+   "apart": null,
+   "first_seen": "2026-12-25T00:30:25Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P9a9f74",
+   "incidents": [
+    "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_external_rollout.py"
+   ],
+   "jobs": [
+    159739082083
+   ],
+   "last_seen": "2026-12-25T00:30:25Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -40561,9 +40846,10 @@
     156404792593,
     157155538068,
     158081068590,
-    158988240164
+    158988240164,
+    159738645780
    ],
-   "last_seen": "2026-12-23T22:09:28Z",
+   "last_seen": "2026-12-24T22:09:05Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -40842,9 +41128,10 @@
     156404844093,
     157155898858,
     158081780118,
-    158988795316
+    158988795316,
+    159739082382
    ],
-   "last_seen": "2026-12-23T23:57:21Z",
+   "last_seen": "2026-12-25T00:04:47Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -40916,9 +41203,10 @@
     156404844465,
     157155899009,
     158081780010,
-    158988795198
+    158988795198,
+    159739082083
    ],
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -41127,9 +41415,10 @@
     156404844299,
     157155898981,
     158081779271,
-    158988795183
+    158988795183,
+    159739082486
    ],
-   "last_seen": "2026-12-24T00:54:43Z",
+   "last_seen": "2026-12-25T01:24:34Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -41858,9 +42147,10 @@
     156404844465,
     157155899009,
     158081780010,
-    158988795198
+    158988795198,
+    159739082083
    ],
-   "last_seen": "2026-12-24T00:11:41Z",
+   "last_seen": "2026-12-25T00:30:25Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -42292,9 +42582,10 @@
     156404792868,
     157155537496,
     158081068493,
-    158988240267
+    158988240267,
+    159738645722
    ],
-   "last_seen": "2026-12-23T22:09:28Z",
+   "last_seen": "2026-12-24T22:10:42Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -42994,5 +43285,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-24T19:13:49Z"
+ "updated": "2026-12-25T01:45:40Z"
 }
