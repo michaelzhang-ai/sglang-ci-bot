@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-24",
+  "day": "2026-12-25",
   "floor": 0
  },
  "incidents": {
@@ -31218,7 +31218,7 @@
    ]
   }
  },
- "next_rid": 10510,
+ "next_rid": 10514,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -31591,8 +31591,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10512",
+   "group_at": "2026-12-25T01:45:40Z",
    "id": "P062be0",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelCheckTp2.test_each_covered_layer_past_the_parallel_top_k #pr389"
@@ -31610,9 +31610,9 @@
   "P0643a3": {
    "apart": null,
    "first_seen": "2026-12-23T02:48:06Z",
-   "fix_checked": "2026-12-23T10:51:46Z",
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": {
-    "number": 60755,
+    "number": 61028,
     "repo": "sgl-project/sglang",
     "source": "code"
    },
@@ -32011,11 +32011,11 @@
   "P125929": {
    "apart": null,
    "first_seen": "2026-12-24T21:25:28Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10510",
+   "group_at": "2026-12-25T01:45:40Z",
    "id": "P125929",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_eval_mi35x.py::TestMuseSparkMXFP4EvalMI35x.test_muse_spark_mxfp4_gsm8k_accuracy"
@@ -32868,7 +32868,7 @@
   "P2297f0": {
    "apart": null,
    "first_seen": "2026-12-17T23:47:50Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10337",
@@ -33244,7 +33244,7 @@
   "P29a7dc": {
    "apart": null,
    "first_seen": "2026-12-16T08:08:20Z",
-   "fix_checked": "2026-12-23T10:51:46Z",
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": {
     "number": 60577,
     "repo": "sgl-project/sglang",
@@ -34675,9 +34675,9 @@
   "P48f9ca": {
    "apart": null,
    "first_seen": "2026-12-23T02:48:06Z",
-   "fix_checked": "2026-12-23T10:51:46Z",
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": {
-    "number": 60755,
+    "number": 61028,
     "repo": "sgl-project/sglang",
     "source": "code"
    },
@@ -34927,11 +34927,11 @@
   "P506859": {
    "apart": null,
    "first_seen": "2026-12-24T21:25:28Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10511",
+   "group_at": "2026-12-25T01:45:40Z",
    "id": "P506859",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_muse_spark_mxfp4_mmmu_eval_mi35x.py::TestMuseSparkMXFP4MMMUEvalMI35x.test_muse_spark_mxfp4_mmmu_accuracy"
@@ -37645,7 +37645,7 @@
   "P81dac6": {
    "apart": null,
    "first_seen": "2026-12-23T01:42:38Z",
-   "fix_checked": "2026-12-23T01:43:59Z",
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10411",
@@ -38856,11 +38856,11 @@
   "P9a9f74": {
    "apart": null,
    "first_seen": "2026-12-25T00:30:25Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-25T01:45:40Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10513",
+   "group_at": "2026-12-25T01:45:40Z",
    "id": "P9a9f74",
    "incidents": [
     "sgl-project/sglang::tests/e2e/short/test_qwen2.5_0.5B_external_rollout.py"
