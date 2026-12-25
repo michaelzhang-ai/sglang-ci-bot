@@ -31847,7 +31847,7 @@
    ]
   }
  },
- "next_rid": 10517,
+ "next_rid": 10527,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -33014,7 +33014,7 @@
   "P191c70": {
    "apart": null,
    "first_seen": "2026-12-24T00:42:56Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10449",
@@ -33279,8 +33279,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10519",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "P1e7ce7",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-accuracy::gsm8k: off _ \u2192 on _ (off: the monokernel-off reference of _); _ lost / _ gained, p=_ < _: significant loss #pr272"
@@ -34035,8 +34035,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10520",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "P2b927f",
    "incidents": [
     "sgl-project/sglang::job:qwen35-mxfp4-agentx-mi35x tp2-c40::cancelled"
@@ -34168,8 +34168,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10517",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "P2d7639",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (glm51-fp4-1k1k-1p1d-dp8ep8-mtp, glm51-fp4-mi355x-dp8ep8-mtp-sglang, amd/GLM-5....)::step Launch MI355X benchmark"
@@ -35141,8 +35141,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10521",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "P443f61",
    "incidents": [
     "sgl-project/sglang::job:muse-spark-agentx-mi35x tp8-c1::cancelled"
@@ -35337,7 +35337,7 @@
   "P47782f": {
    "apart": null,
    "first_seen": "2026-12-16T12:13:19Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": {
     "number": 5580,
     "repo": "radixark/miles",
@@ -35383,7 +35383,7 @@
   "P47d462": {
    "apart": null,
    "first_seen": "2026-12-24T00:11:41Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10447",
@@ -36431,8 +36431,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10526",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "P5fcbf9",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (kimi_k31)::check server-startup::TP8: the server did not start: AttributeError: 'DFlashGroupedConv' object has no attribute 'fused' #pr384"
@@ -36824,7 +36824,7 @@
   "P680cd5": {
    "apart": null,
    "first_seen": "2026-12-24T00:11:41Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10448",
@@ -39221,8 +39221,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10522",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "P904642",
    "incidents": [
     "sgl-project/sglang::job:muse-spark-agentx-mi35x tp8-c32::cancelled"
@@ -39262,7 +39262,7 @@
   "P90ae91": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": "2026-12-23T19:16:40Z",
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10067",
@@ -39408,7 +39408,7 @@
   "P95d984": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-23T19:16:40Z",
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10062",
@@ -39530,8 +39530,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10518",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "P963a8c",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::check server-speed::median TPOT, base \u2192 PR: conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7) (no loss over _% at conc [_, _]) #pr272"
@@ -40657,7 +40657,7 @@
   "Pacb289": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-23T19:16:40Z",
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10063",
@@ -42024,8 +42024,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10523",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "Pcd445c",
    "incidents": [
     "sgl-project/sglang::job:muse-spark-agentx-mi35x tp4-c48::cancelled"
@@ -42163,11 +42163,11 @@
   "Pd0fc54": {
    "apart": null,
    "first_seen": "2026-12-25T14:57:03Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-25T18:58:57Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10525",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "Pd0fc54",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py::test_deterministic_mode_preshuffles_gate_up_interleaved[change0-True]"
@@ -43226,8 +43226,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10524",
+   "group_at": "2026-12-25T18:58:57Z",
    "id": "Pe7f033",
    "incidents": [
     "sgl-project/sglang::job:muse-spark-agentx-mi35x tp4-c28::cancelled"
