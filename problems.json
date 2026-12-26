@@ -35414,7 +35414,7 @@
    ]
   }
  },
- "next_rid": 10540,
+ "next_rid": 10543,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -37612,7 +37612,7 @@
   "P27ed36": {
    "apart": null,
    "first_seen": "2026-12-16T03:44:06Z",
-   "fix_checked": "2026-12-20T12:50:41Z",
+   "fix_checked": "2026-12-26T22:23:50Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10081",
@@ -39404,7 +39404,7 @@
   "P4dcec2": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-20T12:50:41Z",
+   "fix_checked": "2026-12-26T22:23:50Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10223",
@@ -39835,7 +39835,7 @@
   "P5826c6": {
    "apart": null,
    "first_seen": "2026-12-16T03:15:12Z",
-   "fix_checked": "2026-12-20T19:34:10Z",
+   "fix_checked": "2026-12-26T22:23:50Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10070",
@@ -43519,11 +43519,11 @@
   "P9800b3": {
    "apart": null,
    "first_seen": "2026-12-26T22:18:52Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T22:23:50Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10541",
+   "group_at": "2026-12-26T22:23:50Z",
    "id": "P9800b3",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/communication/test_quick_rs_ag_hip.py::TestQuickRsAgHip.test_world_size_8"
@@ -44641,8 +44641,12 @@
   "Pad49b2": {
    "apart": null,
    "first_seen": "2026-12-16T03:20:44Z",
-   "fix_checked": "2026-12-18T17:53:14Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-26T22:23:50Z",
+   "fix_pr": {
+    "number": 59515,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10074",
    "group_at": "2026-12-16T22:46:12Z",
@@ -46939,11 +46943,11 @@
   "Pe07a72": {
    "apart": null,
    "first_seen": "2026-12-26T21:52:56Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T22:23:50Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10540",
+   "group_at": "2026-12-26T22:23:50Z",
    "id": "Pe07a72",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/models/test_deepseek_v4_amd_wo_a_fp8.py"
@@ -47179,7 +47183,7 @@
   "Pe50569": {
    "apart": null,
    "first_seen": "2026-12-16T03:19:58Z",
-   "fix_checked": "2026-12-19T23:59:31Z",
+   "fix_checked": "2026-12-26T22:23:50Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10073",
@@ -48089,11 +48093,11 @@
   "Pf947af": {
    "apart": null,
    "first_seen": "2026-12-26T22:18:52Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T22:23:50Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10542",
+   "group_at": "2026-12-26T22:23:50Z",
    "id": "Pf947af",
    "incidents": [
     "sgl-project/sglang::test/registered/dcp/test_glm52_dcp4_hicache_amd.py::TestGLM52MXFP4DCP4MTPHiCache.test_multiturn_logprobs_match"
