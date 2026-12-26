@@ -255,6 +255,370 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/51855348098/job/160317582046",
   "workflow": "nightly-test-amd-miles-rocm10.yml"
  },
+ "160382237576": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "completed_at": "2026-12-26T02:38:49Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[False-dynamic_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[False-torch_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[False-flashinfer_cute_dsl]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[True-dynamic_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[True-torch_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[True-flashinfer_cute_dsl]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs2_ragged_routes_to_forward_varlen_and_caches_host_bounds[False]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs2_ragged_routes_to_forward_varlen_and_caches_host_bounds[True]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 13, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_masked_local_attention_routes_replicated_prefix_to_attn_impl",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_sp_tail_pad_routes_to_attn_impl[16]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_sp_tail_pad_routes_to_attn_impl[12]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_kv_gather_masked_routes_to_asymmetric_varlen_on_dynamic_cudnn",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_fp8_qkv_fusion.py",
+    "last_started": "",
+    "name": "test_wan_fp8_qkv_fusion_packs_dispatches_once_and_invalidates[True]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: False is not true",
+    "file": "python/sglang/multimodal_gen/test/unit/test_zimage_qknorm_fusion.py",
+    "last_started": "",
+    "name": "TestZImageQkNormFusion.test_block_boundary_deferral_guard_respects_hooks",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: False is not true",
+    "file": "python/sglang/multimodal_gen/test/unit/test_zimage_qknorm_fusion.py",
+    "last_started": "",
+    "name": "TestZImageQkNormFusion.test_qk_rmsnorm_rope_bit_exact_on_production_strided_qkv",
+    "retried": false
+   }
+  ],
+  "head_sha": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "image": "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261225",
+  "job_id": 160382237576,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-1-gpu-amd (rocm10, linux-mi300-1gpu-sglang, 1)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T01:08:57Z",
+  "run_id": 51875425047,
+  "runner": "linux-mi300-1gpu-sglang-runner-lkfnp",
+  "started_at": "2026-12-26T02:03:24Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51875425047/job/160382237576",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160382237603": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "completed_at": "2026-12-26T02:03:23Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes0]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes2]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes3]",
+    "retried": false
+   }
+  ],
+  "head_sha": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "image": "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261225",
+  "job_id": 160382237603,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-1-gpu-amd (rocm10, linux-mi300-1gpu-sglang, 0)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T01:08:57Z",
+  "run_id": 51875425047,
+  "runner": "linux-mi300-1gpu-sglang-runner-6vfxn",
+  "started_at": "2026-12-26T01:27:30Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51875425047/job/160382237603",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160382237631": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "completed_at": "2026-12-26T02:02:41Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "step 'Run JIT kernel unit tests' timed out after 30 minutes",
+    "file": "test/registered/kernels/ops/diffusion/test_model_fast_paths.py",
+    "last_started": "test_hidream_rope_dispatch_and_fallback[fp32]",
+    "name": "",
+    "retried": false
+   }
+  ],
+  "head_sha": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "image": "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261225",
+  "job_id": 160382237631,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "base-a-jit-kernel-unit-test-amd (rocm10, linux-mi300-1gpu-sglang, 2)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T01:08:57Z",
+  "run_id": 51875425047,
+  "runner": "linux-mi300-1gpu-sglang-runner-lgqv4",
+  "started_at": "2026-12-26T01:30:26Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51875425047/job/160382237631",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160382237665": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "completed_at": "2026-12-26T03:50:26Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: assert False",
+    "file": "python/sglang/multimodal_gen/test/unit/test_moss_image.py",
+    "last_started": "",
+    "name": "test_cuda_moss_fusions_bit_exact_and_unsupported_fallback",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/test_moss_image.py",
+    "last_started": "",
+    "name": "test_cuda_dim3072_model_fusions_paired_cfg_hooks_and_mismatch_fallback",
+    "retried": false
+   }
+  ],
+  "head_sha": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "image": "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261225",
+  "job_id": 160382237665,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-1-gpu-amd (rocm10, linux-mi300-1gpu-sglang, 3)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T01:08:57Z",
+  "run_id": 51875425047,
+  "runner": "linux-mi300-1gpu-sglang-runner-kf77k",
+  "started_at": "2026-12-26T03:25:47Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51875425047/job/160382237665",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160382238803": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "completed_at": "2026-12-26T02:45:58Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test on a Spur cluster node"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "ImportError: aiter is required when SGLANG_USE_AITER is set to True",
+    "file": "test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py",
+    "last_started": "",
+    "name": "test_deterministic_mode_preshuffles_gate_up_interleaved[change0-True]",
+    "retried": false
+   }
+  ],
+  "head_sha": "eb5e1dfe32d4a53798f3f066ce9e22d7bae59be3",
+  "image": "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261225",
+  "job_id": 160382238803,
+  "labels": [
+   "linux-sglang-mi35x-spur"
+  ],
+  "missing": 0,
+  "name": "base-b-test-1-gpu-small-amd-mi35x (rocm10, linux-sglang-mi35x-spur)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T01:08:57Z",
+  "run_id": 51875425047,
+  "runner": "crusoe-crs-m2m-cpu-spur-arc-016-r1",
+  "started_at": "2026-12-26T01:09:17Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51875425047/job/160382238803",
+  "workflow": "pr-test-amd.yml"
+ },
  "160392059672": {
   "aggregator": false,
   "attempt": 1,
@@ -296,5 +660,2299 @@
   "started_at": "2026-12-26T01:37:07Z",
   "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/51878498705/job/160392059672",
   "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "160444849966": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T04:19:47Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "Exception: retry() exceed maximum number of retries.",
+    "file": "test/registered/kernels/ops/communication/test_amd_custom_allreduce_expandable_segments.py",
+    "last_started": "",
+    "name": "TestCustomAllreduceExpandableSegments.test_deterministic",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444849966,
+  "labels": [
+   "linux-mi300-2gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "base-a-sgl-kernel-unit-test-2-gpu-amd (rocm724, linux-mi300-2gpu-sglang)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-2gpu-sglang-runner-qkf7h",
+  "started_at": "2026-12-26T04:11:18Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444849966",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850052": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T05:24:39Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion server tests (2-GPU)"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/server/test_server_2_gpu.py",
+    "last_started": "",
+    "name": "TestDiffusionServerTwoGpu.test_diffusion_generation[minimax_h3_ref2va_video_audio_2gpu_h100]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "Exception: retry() exceed maximum number of retries.",
+    "file": "python/sglang/multimodal_gen/test/single_test_file/test_disagg_server.py",
+    "last_started": "",
+    "name": "TestDisaggFlux3Image.test_t2i_and_edit_match_monolithic",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850052,
+  "labels": [
+   "linux-mi300-2gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-2-gpu-amd (rocm724, linux-mi300-2gpu-sglang, 0)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-2gpu-sglang-runner-nfstn",
+  "started_at": "2026-12-26T04:11:18Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850052",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850070": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T06:29:07Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion server tests (2-GPU)"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/server/test_server_2_gpu.py",
+    "last_started": "",
+    "name": "TestDiffusionServerTwoGpu.test_diffusion_generation[minimax_h3_t2va_2gpu_h100]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "Exception: retry() exceed maximum number of retries.",
+    "file": "python/sglang/multimodal_gen/test/single_test_file/test_diffusion_bcg_tp2_zimage_turbo.py",
+    "last_started": "",
+    "name": "TestDiffusionBCGTP2ZImageTurbo.test_zimage_turbo_bcg_generates_under_tp2",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850070,
+  "labels": [
+   "linux-mi300-2gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-2-gpu-amd (rocm724, linux-mi300-2gpu-sglang, 1)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-2gpu-sglang-runner-vjhdq",
+  "started_at": "2026-12-26T05:24:40Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850070",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850086": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T04:51:33Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: assert False",
+    "file": "python/sglang/multimodal_gen/test/unit/test_moss_image.py",
+    "last_started": "",
+    "name": "test_cuda_moss_fusions_bit_exact_and_unsupported_fallback",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/test_moss_image.py",
+    "last_started": "",
+    "name": "test_cuda_dim3072_model_fusions_paired_cfg_hooks_and_mismatch_fallback",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850086,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-1-gpu-amd (rocm724, linux-mi300-1gpu-sglang, 0)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-8c8p8",
+  "started_at": "2026-12-26T04:11:18Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850086",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850088": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-26T06:23:15Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "runner-lost",
+   "steps": []
+  },
+  "error": {
+   "excerpt": "",
+   "infra": null,
+   "kind": "runner-lost",
+   "steps": []
+  },
+  "event": "schedule",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "",
+  "job_id": 160444850088,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-1-gpu-amd (rocm724, linux-mi300-1gpu-sglang, 2)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-l52nf",
+  "started_at": "2026-12-26T05:32:12Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850088",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850109": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T05:32:10Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[False-dynamic_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[False-torch_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[False-flashinfer_cute_dsl]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[True-dynamic_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[True-torch_cudnn_sdpa]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 17, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs1_padded_routes_to_dense_attn_impl[True-flashinfer_cute_dsl]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs2_ragged_routes_to_forward_varlen_and_caches_host_bounds[False]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_single_rank_bs2_ragged_routes_to_forward_varlen_and_caches_host_bounds[True]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert [] == [(1, 13, 4, 32)]",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_masked_local_attention_routes_replicated_prefix_to_attn_impl",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_sp_tail_pad_routes_to_attn_impl[16]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_sp_tail_pad_routes_to_attn_impl[12]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/attention/test_usp_masked_varlen_backends.py",
+    "last_started": "",
+    "name": "test_kv_gather_masked_routes_to_asymmetric_varlen_on_dynamic_cudnn",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-i', '/tmp/pytest-of-root/pytest-1/test_reference_pcm_limit_rejec0/reference.wav', '-map', '0:a:0', '-vn', '-ac', '2', '-ar', '8000', '-t', '0.05', '-f', 'f32le', 'pipe:1']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_media.py",
+    "last_started": "",
+    "name": "test_reference_pcm_limit_rejects_longer_clip_and_preserves_shorter_one",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes0]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes2]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'cuda'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_wan_dit_rope_kernels.py",
+    "last_started": "",
+    "name": "test_rmsnorm_interleaved_rope_into_head_blocks_bit_exact_cuda[group_sizes3]",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850109,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-1-gpu-amd (rocm724, linux-mi300-1gpu-sglang, 1)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-469d8",
+  "started_at": "2026-12-26T04:51:35Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850109",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850110": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T04:42:47Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: [aiter] import [module_aiter_core] under /sgl-workspace/aiter/aiter/jit/module_aiter_core.so",
+    "file": "test/registered/kernels/ops/kvcache/test_hicache_page_first_write_back.py",
+    "last_started": "",
+    "name": "test_hip_batch_copy_runtime_rejection",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850110,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "base-a-jit-kernel-unit-test-amd (rocm724, linux-mi300-1gpu-sglang, 2)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-c9z5l",
+  "started_at": "2026-12-26T04:11:18Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850110",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850113": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T06:57:40Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run diffusion unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: assert False",
+    "file": "python/sglang/multimodal_gen/test/unit/test_ernie_pe_cudagraph.py",
+    "last_started": "",
+    "name": "test_ministral3_cuda_graph_step_logits_match_eager",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ModuleNotFoundError: No module named 'sgl_fa3'",
+    "file": "python/sglang/multimodal_gen/test/unit/test_ernie_pe_cudagraph.py",
+    "last_started": "",
+    "name": "test_ministral3_cuda_graph_generate_and_kv_overwrite",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "",
+    "file": "python/sglang/multimodal_gen/test/unit/test_ernie_pe_cudagraph.py",
+    "last_started": "",
+    "name": "test_pe_wrapper_device_move_invalidates_decoder",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[valid]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[sample_rate]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[mono]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[silent]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[frame_rate]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[frame_count]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[size]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[av_drift]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[video_codec]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[audio_codec]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[pixel_format]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[matroska]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_each_fixture_trips_its_check[subtitle_stream]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[valid]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[sample_rate]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[mono]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[silent]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[frame_rate]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[frame_count]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[size]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[av_drift]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[video_codec]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[audio_codec]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[pixel_format]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[matroska]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[subtitle_stream]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[truncated]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_in_process_read_matches_ffprobe[missing]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_validation_spawns_no_process",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-y', '-v', 'error', '-f', 'lavfi', '-i', 'testsrc2=size=320x192:rate=24,trim=end_frame=48', '-f', 'lavfi', '-i', 'sine=frequency=440:sample_rate=32000:duration=2.0', '-map', '0:v', '-map', '1:a', '-c:v', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-ac', '2', '/tmp/pytest-of-root/pytest-1/h3_outputs0/valid.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_minimax_h3_output_validation.py",
+    "last_started": "",
+    "name": "test_falls_back_to_ffprobe_without_pyav",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py",
+    "last_started": "",
+    "name": "test_native_hybrid_encoder_matches_hf[1-left-17]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py",
+    "last_started": "",
+    "name": "test_native_hybrid_encoder_matches_hf[1-right-17]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py",
+    "last_started": "",
+    "name": "test_native_hybrid_encoder_matches_hf[2-left-17]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: Tensor-likes are not close!",
+    "file": "python/sglang/multimodal_gen/test/unit/test_qwen3_5_encoder.py",
+    "last_started": "",
+    "name": "test_native_hybrid_encoder_matches_hf[2-right-17]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: False is not true",
+    "file": "python/sglang/multimodal_gen/test/unit/test_rocm_conv3d_patch.py",
+    "last_started": "",
+    "name": "TestWanVaeMathAttention.test_explicit_math_attention_is_bit_exact",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'fast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_saved_video_carries_the_c0/ref_fast.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_saved_video_carries_the_configured_preset",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th0/ref_ultrafast.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_request_preset_reaches_the_encoder[ultrafast-cpu]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'ultrafast', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th1/ref_ultrafast.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_request_preset_reaches_the_encoder[ultrafast-cuda]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th2/ref_slow.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_request_preset_reaches_the_encoder[slow-cpu]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', '64x64', '-r', '8', '-i', 'pipe:0', '-vcodec', 'libx264', '-preset', 'slow', '-pix_fmt', 'yuv420p', '/tmp/pytest-of-root/pytest-1/test_request_preset_reaches_th3/ref_slow.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_request_preset_reaches_the_encoder[slow-cuda]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-count_frames', '-show_entries', 'stream=nb_read_frames,codec_name', '-of', 'csv=p=0', '/tmp/pytest-of-root/pytest-1/test_saved_video_decodes_to_ev0/clip.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_saved_video_decodes_to_every_frame",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f0/materialized.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_materialized_video_uses_ffmpeg[10-False]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f1/materialized.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_materialized_video_uses_ffmpeg[10-True]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f2/materialized.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_materialized_video_uses_ffmpeg[100-False]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-count_frames', '-show_streams', '-of', 'json', '/tmp/pytest-of-root/pytest-1/test_materialized_video_uses_f3/materialized.mp4']' returned non-zero exit status 127.",
+    "file": "python/sglang/multimodal_gen/test/unit/test_video_encode_preset.py",
+    "last_started": "",
+    "name": "test_materialized_video_uses_ffmpeg[100-True]",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850113,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "multimodal-gen-test-1-gpu-amd (rocm724, linux-mi300-1gpu-sglang, 3)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-qg8xn",
+  "started_at": "2026-12-26T06:23:17Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850113",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850116": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T04:39:36Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run JIT kernel unit tests"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype0-packed_dtype0-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype1-packed_dtype1-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[False-dtype2-packed_dtype2-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype0-packed_dtype0-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype1-packed_dtype1-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-3]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-8]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_kv_prepare[True-dtype2-packed_dtype2-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype0-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-False-dtype1-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype0-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[False-True-dtype1-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype0-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-False-dtype1-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype0-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-1-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-1-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-1-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-2-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-2-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-2-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-3-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-3-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-3-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-4-1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-4-9]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion[True-True-dtype1-4-128]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion_writes_only_visible_pages[1]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_fused_block_expansion_writes_only_visible_pages[4]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "RuntimeError: PassManager::run failed",
+    "file": "test/registered/kernels/ops/attention/qsa/test_qsa_fused_kv_prepare.py",
+    "last_started": "",
+    "name": "test_nonconsecutive_writes_keep_slot_matching",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850116,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "base-a-jit-kernel-unit-test-amd (rocm724, linux-mi300-1gpu-sglang, 3)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-zk56z",
+  "started_at": "2026-12-26T04:11:18Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850116",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850832": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T04:43:30Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "Exception: retry() exceed maximum number of retries.",
+    "file": "test/registered/unit/mem_cache/test_decode_retraction_backup.py",
+    "last_started": "",
+    "name": "TestDecodeRetractionBackup.test_a_staged_pool_keeps_its_copies_on_one_stream",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850832,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "base-b-test-1-gpu-small-amd (rocm724, linux-mi300-1gpu-sglang, 3)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-8mb5b",
+  "started_at": "2026-12-26T04:11:19Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850832",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444850873": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T05:17:40Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "TypeError: QuarkW4A4MXFp4MoE._apply_triton_w4a16() takes 2 positional arguments but 3 were given",
+    "file": "test/registered/unit/layers/quantization/test_quark_w4a16_gfx942_opt_flags.py",
+    "last_started": "",
+    "name": "TestGfx942TileTableCalls.test_each_gemm_sees_its_own_entry",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261225",
+  "job_id": 160444850873,
+  "labels": [
+   "linux-mi300-1gpu-sglang"
+  ],
+  "missing": 0,
+  "name": "base-b-test-1-gpu-small-amd (rocm724, linux-mi300-1gpu-sglang, 6)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "linux-mi300-1gpu-sglang-runner-q7pnj",
+  "started_at": "2026-12-26T04:43:30Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444850873",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444851353": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T04:46:21Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test on a Spur cluster node"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: assert False",
+    "file": "test/registered/amd/test_muse_spark_dflash_context_projection_tp4.py",
+    "last_started": "",
+    "name": "test_token_sharded_projection_matches_the_unsharded_projection[2048]",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi35x-20261225",
+  "job_id": 160444851353,
+  "labels": [
+   "linux-sglang-mi35x-spur"
+  ],
+  "missing": 0,
+  "name": "base-c-test-large-8-gpu-amd-mi35x (rocm724, linux-sglang-mi35x-spur, 0)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "crusoe-crs-m2m-cpu-spur-arc-016-r1",
+  "started_at": "2026-12-26T04:11:18Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444851353",
+  "workflow": "pr-test-amd.yml"
+ },
+ "160444851475": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "completed_at": "2026-12-26T05:14:11Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run test on a Spur cluster node"
+   ]
+  },
+  "error": null,
+  "event": "schedule",
+  "extraction": "complete",
+  "failures": [
+   {
+    "context": "",
+    "error": "AssertionError: replayssm_rawv",
+    "file": "test/registered/kernels/ops/attention/test_fused_kda_conv_recurrent_verify.py",
+    "last_started": "",
+    "name": "test_gfx950_srt_verify_matches_triton_chain_verify",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: False is not true",
+    "file": "test/registered/kernels/ops/moe/test_k3_a8w4_moe_gfx950.py",
+    "last_started": "",
+    "name": "TestK3A8W4MoeGfx950.test_count_sort_output_bitwise_equal_to_aiter_sort",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "Exception: retry() exceed maximum number of retries.",
+    "file": "test/registered/attention/unittests/gdn/test_gdn_prefill_gfx950.py",
+    "last_started": "",
+    "name": "TestGDNPrefillGfx950.test_prefill_matches_fla_and_updates_only_the_batch_rows",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "ImportError: aiter is required when SGLANG_USE_AITER is set to True",
+    "file": "test/registered/unit/layers/quantization/test_quark_w4a4_mxfp4_moe.py",
+    "last_started": "",
+    "name": "test_deterministic_mode_preshuffles_gate_up_interleaved[change0-True]",
+    "retried": false
+   },
+   {
+    "context": "",
+    "error": "AssertionError: assert False",
+    "file": "test/registered/unit/models/test_inkling2_rocm.py",
+    "last_started": "",
+    "name": "test_apply_wo_ud_matches_hipblaslt[64]",
+    "retried": false
+   }
+  ],
+  "head_sha": "f0c5bd848a4d478e26a03e722cd53e1e25e71918",
+  "image": "rocm/sgl-dev:v1.0.1-rocm724-mi35x-20261225",
+  "job_id": 160444851475,
+  "labels": [
+   "linux-sglang-mi35x-spur"
+  ],
+  "missing": 0,
+  "name": "base-b-test-1-gpu-small-amd-mi35x (rocm724, linux-sglang-mi35x-spur)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 0,
+  "repo": "sgl-project/sglang",
+  "run_created_at": "2026-12-26T04:11:00Z",
+  "run_id": 51894929318,
+  "runner": "crusoe-crs-m2m-cpu-spur-arc-016-r2",
+  "started_at": "2026-12-26T04:11:18Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/51894929318/job/160444851475",
+  "workflow": "pr-test-amd.yml"
  }
 }
