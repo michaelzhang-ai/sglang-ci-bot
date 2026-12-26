@@ -33907,7 +33907,7 @@
    ]
   }
  },
- "next_rid": 10538,
+ "next_rid": 10540,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -36708,8 +36708,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10539",
+   "group_at": "2026-12-26T17:50:07Z",
    "id": "P337750",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy::gsm8k: off _ \u2192 on _; _ lost / _ gained, p=_ < _: significant loss \u00b7 gpqa: off _ \u2192 on _ \u00b7 aime26: off _ \u2192 on _"
@@ -37089,7 +37089,7 @@
   "P3be713": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-20T12:50:41Z",
+   "fix_checked": "2026-12-26T17:50:07Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10077",
@@ -39394,7 +39394,7 @@
   "P6c8c42": {
    "apart": null,
    "first_seen": "2026-12-16T09:39:31Z",
-   "fix_checked": "2026-12-20T19:34:10Z",
+   "fix_checked": "2026-12-26T17:50:07Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10107",
@@ -39843,7 +39843,7 @@
   "P72a6aa": {
    "apart": null,
    "first_seen": "2026-12-19T07:02:42Z",
-   "fix_checked": "2026-12-19T12:44:31Z",
+   "fix_checked": "2026-12-26T17:50:07Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10368",
@@ -40486,8 +40486,12 @@
   "P7d2bd5": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-21T00:42:59Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-26T17:50:07Z",
+   "fix_pr": {
+    "number": 59446,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10078",
    "group_at": "2026-12-16T22:46:12Z",
@@ -40804,7 +40808,7 @@
   "P82d50d": {
    "apart": null,
    "first_seen": "2026-12-19T10:29:55Z",
-   "fix_checked": "2026-12-19T12:44:31Z",
+   "fix_checked": "2026-12-26T17:50:07Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10370",
@@ -41055,11 +41059,11 @@
   "P877ebe": {
    "apart": null,
    "first_seen": "2026-12-26T13:33:56Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T17:50:07Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10538",
+   "group_at": "2026-12-26T17:50:07Z",
    "id": "P877ebe",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/gemm/test_smallm_fp8_blockscale_gfx942.py::TestSmallMFp8BlockscaleGfx942.test_bit_identical_to_default"
@@ -41440,7 +41444,7 @@
   "P8ef9e1": {
    "apart": null,
    "first_seen": "2026-12-16T03:10:34Z",
-   "fix_checked": "2026-12-21T00:42:59Z",
+   "fix_checked": "2026-12-26T17:50:07Z",
    "fix_pr": {
     "number": 59663,
     "repo": "sgl-project/sglang",
@@ -42536,7 +42540,7 @@
   "Pa336bc": {
    "apart": null,
    "first_seen": "2026-12-16T14:01:51Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-26T17:50:07Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10138",
