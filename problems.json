@@ -33692,7 +33692,7 @@
    ]
   }
  },
- "next_rid": 10528,
+ "next_rid": 10538,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -33899,8 +33899,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10533",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P03627c",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (kimi_k31)::check server-accuracy",
@@ -34307,11 +34307,11 @@
   "P09fc1d": {
    "apart": null,
    "first_seen": "2026-12-26T05:17:40Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10530",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P09fc1d",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/layers/quantization/test_quark_w4a16_gfx942_opt_flags.py::TestGfx942TileTableCalls.test_each_gemm_sees_its_own_entry"
@@ -34446,11 +34446,11 @@
   "P0f7021": {
    "apart": null,
    "first_seen": "2026-12-26T06:57:40Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10532",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P0f7021",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_ernie_pe_cudagraph.py::test_ministral3_cuda_graph_generate_and_kv_overwrite",
@@ -34633,11 +34633,11 @@
   "P14174c": {
    "apart": null,
    "first_seen": "2026-12-26T06:49:49Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10531",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P14174c",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/accuracy/mi30x/test_vlms_mmmu_eval_amd.py::TestNightlyVLMMmmuEvalAMD.test_mmmu_vlm_models"
@@ -35244,11 +35244,11 @@
   "P1f0bef": {
    "apart": null,
    "first_seen": "2026-12-26T09:17:56Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10534",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P1f0bef",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_kimi_k31_server.py::TestMonokernelKimiK31.test_covered_steps_match_prefill",
@@ -35366,11 +35366,11 @@
   "P20b102": {
    "apart": null,
    "first_seen": "2026-12-26T09:34:36Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10536",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P20b102",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4_fused_mhc.py-try_mhc_fused_post_pre_boundary]"
@@ -36925,8 +36925,12 @@
   "P3e787c": {
    "apart": null,
    "first_seen": "2026-12-15T14:15:10Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
+   "fix_pr": {
+    "number": 60998,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10412",
    "group_at": "2026-12-23T10:51:46Z",
@@ -39038,8 +39042,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10537",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P6b54a3",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (kimik26-fp8-1k1k-1p1d, kimik26-fp8-mi355x-sglang, moonshotai/Kimi-K2.6, kimik2...)::step Process results::ZeroDivisionError: float division by zero @ slurm/process_result.py"
@@ -40580,11 +40584,11 @@
   "P82f014": {
    "apart": null,
    "first_seen": "2026-12-26T05:14:11Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10529",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "P82f014",
    "incidents": [
     "sgl-project/sglang::test/registered/attention/unittests/gdn/test_gdn_prefill_gfx950.py::TestGDNPrefillGfx950.test_prefill_matches_fla_and_updates_only_the_batch_rows"
@@ -42387,8 +42391,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10535",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "Pa662e9",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (kimi_k31)::check image-baked-mono-server-startup::the server did not start: AttributeError: 'DFlashGroupedConv' object has no attribute 'fused' @image-baked-mono-server-startup"
@@ -44999,11 +45003,11 @@
   "Pdf82b3": {
    "apart": null,
    "first_seen": "2026-12-26T02:02:41Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-26T10:35:03Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10528",
+   "group_at": "2026-12-26T10:35:03Z",
    "id": "Pdf82b3",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/diffusion/test_model_fast_paths.py"
