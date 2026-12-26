@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "floor": 0
  },
  "incidents": {
@@ -31969,7 +31969,7 @@
    ]
   }
  },
- "next_rid": 10527,
+ "next_rid": 10528,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -32071,7 +32071,7 @@
   "P02ccdd": {
    "apart": null,
    "first_seen": "2026-12-16T14:44:28Z",
-   "fix_checked": "2026-12-24T10:54:00Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10151",
@@ -32289,7 +32289,7 @@
   "P04d270": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-24T10:54:00Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10060",
@@ -33015,7 +33015,7 @@
   "P167c09": {
    "apart": null,
    "first_seen": "2026-12-15T10:25:40Z",
-   "fix_checked": "2026-12-24T10:54:00Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10033",
@@ -34936,8 +34936,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10527",
+   "group_at": "2026-12-26T01:44:14Z",
    "id": "P3a6b40",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (kimi_k31)::check server-startup::TP8: the server did not start: AttributeError: 'DFlashGroupedConv' object has no attribute 'fused' #pr326"
@@ -41291,7 +41291,7 @@
   "Pb64954": {
    "apart": null,
    "first_seen": "2026-12-24T00:42:56Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10450",
@@ -42149,7 +42149,7 @@
   "Pccb93e": {
    "apart": null,
    "first_seen": "2026-12-16T01:14:11Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10057",
@@ -42247,7 +42247,7 @@
   "Pd07391": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10058",
@@ -42482,7 +42482,7 @@
   "Pd64693": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": "2026-12-24T01:51:56Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10068",
@@ -43219,7 +43219,7 @@
   "Pe2e805": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": "2026-12-24T10:54:00Z",
+   "fix_checked": "2026-12-26T01:44:14Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10059",
