@@ -41817,7 +41817,7 @@
   "P47fe18": {
    "apart": null,
    "first_seen": "2026-12-16T04:13:00Z",
-   "fix_checked": "2026-12-17T13:44:08Z",
+   "fix_checked": "2026-12-27T19:59:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10083",
@@ -46352,7 +46352,7 @@
   "P9a32c8": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-27T19:59:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10225",
@@ -47180,7 +47180,7 @@
   "Paa883e": {
    "apart": null,
    "first_seen": "2026-12-16T03:15:28Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-27T19:59:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10072",
@@ -47441,7 +47441,7 @@
   "Pad72cd": {
    "apart": null,
    "first_seen": "2026-12-16T14:56:32Z",
-   "fix_checked": "2026-12-21T11:10:32Z",
+   "fix_checked": "2026-12-27T19:59:36Z",
    "fix_pr": {
     "number": 58969,
     "repo": "sgl-project/sglang",
@@ -47618,8 +47618,12 @@
   "Pb1d362": {
    "apart": null,
    "first_seen": "2026-12-16T09:03:18Z",
-   "fix_checked": "2026-12-21T21:17:39Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-27T19:59:36Z",
+   "fix_pr": {
+    "number": 61452,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10102",
    "group_at": "2026-12-16T22:46:12Z",
@@ -48101,7 +48105,7 @@
   "Pbd14e8": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-21T21:17:39Z",
+   "fix_checked": "2026-12-27T19:59:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10079",
@@ -49053,7 +49057,7 @@
   "Pd38056": {
    "apart": null,
    "first_seen": "2026-12-16T17:56:11Z",
-   "fix_checked": "2026-12-21T21:17:39Z",
+   "fix_checked": "2026-12-27T19:59:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10163",
@@ -49134,7 +49138,7 @@
   "Pd6a161": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-21T21:17:39Z",
+   "fix_checked": "2026-12-27T19:59:36Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10309",
