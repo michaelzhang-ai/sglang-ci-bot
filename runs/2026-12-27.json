@@ -164,5 +164,38 @@
   "updated_at": "2026-12-27T04:08:37Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52054761417",
   "workflow": "pr-test-amd.yml"
+ },
+ "52067320145": {
+  "attempt": 1,
+  "conclusion": null,
+  "created_at": "2026-12-27T06:12:45Z",
+  "event": "schedule",
+  "failed": {},
+  "failed_jobs": [],
+  "head_sha": "7d89c9bc2eeda4c31b578d7cc5852c4d85b09716",
+  "id": 52067320145,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 3,
+   "queued": 29,
+   "running": 14,
+   "skipped": 0,
+   "total": 46
+  },
+  "passed": [
+   "nightly-1-gpu-mi35x-qwen38-flash-next-fp8 (rocm720, linux-mi35x-gpu-1)",
+   "nightly-2-gpu-mi35x-deepseek-r1-mxfp4-tp2 (rocm720, linux-mi35x-gpu-2)",
+   "nightly-test-1-gpu-mi35x (rocm720, linux-mi35x-gpu-1)"
+  ],
+  "pr": 0,
+  "rocm": [
+   "rocm720"
+  ],
+  "status": "queued",
+  "title": "Nightly Test (AMD)",
+  "updated_at": "2026-12-27T06:12:45Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/52067320145",
+  "workflow": "nightly-test-amd.yml"
  }
 }
