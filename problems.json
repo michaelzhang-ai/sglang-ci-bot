@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "floor": 0
  },
  "incidents": {
@@ -37345,7 +37345,7 @@
    ]
   }
  },
- "next_rid": 10543,
+ "next_rid": 10552,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -39333,11 +39333,11 @@
   "P247e49": {
    "apart": null,
    "first_seen": "2026-12-27T05:54:38Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10548",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "P247e49",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3LinearModel-forward]"
@@ -40753,11 +40753,11 @@
   "P3f6fc9": {
    "apart": null,
    "first_seen": "2026-12-27T05:54:38Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10549",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "P3f6fc9",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3LinearModel-forward]"
@@ -41132,8 +41132,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10550",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "P46c6f6",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3LinearModel-forward] @image-baked-mono-unit-tests"
@@ -41640,8 +41640,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10551",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "P5266f3",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_forward_drift.py::test_the_reproduced_forward_has_not_drifted[KimiK3LinearModel-forward] @image-baked-mono-unit-tests"
@@ -42187,7 +42187,7 @@
   "P5ea041": {
    "apart": null,
    "first_seen": "2026-12-16T03:15:12Z",
-   "fix_checked": "2026-12-20T19:34:10Z",
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10071",
@@ -42855,11 +42855,11 @@
   "P6abfcb": {
    "apart": null,
    "first_seen": "2026-12-27T05:37:49Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10546",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "P6abfcb",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/spec/test_dspark_draft_kv_ring_hip.py::TestDSparkDraftKVRingHipUnit.test_ring_window_rails_is_none_without_a_ring"
@@ -45856,11 +45856,11 @@
   "P9ca0a6": {
    "apart": null,
    "first_seen": "2026-12-27T03:16:47Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10545",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "P9ca0a6",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/layers/attention/dsa/test_dsa_indexer_hip_tp_split.py::TestGlmDsaDefaultsTheSplitOnGfx942.test_glm_dsa_on_gfx942_splits_from_64_rows"
@@ -50032,11 +50032,11 @@
   "Pf2fe3e": {
    "apart": null,
    "first_seen": "2026-12-27T05:37:49Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10547",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "Pf2fe3e",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/models/test_inkling2_rocm.py::test_experts_load_in_mfma_order[3-mxfp8-True]",
@@ -50059,11 +50059,11 @@
   "Pf4083a": {
    "apart": null,
    "first_seen": "2026-12-26T23:00:17Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10543",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "Pf4083a",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/quantization/test_fp8_native_amax.py::test_native_fp8_fallback_uses_value_only_reduction"
@@ -50465,11 +50465,11 @@
   "Pff2c98": {
    "apart": null,
    "first_seen": "2026-12-27T01:55:56Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-27T06:30:56Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10544",
+   "group_at": "2026-12-27T06:30:56Z",
    "id": "Pff2c98",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/model_loader/test_weight_cache_hip_vmm.py::HipDriverTest.test_client_maps_hip_fds_read_only"
