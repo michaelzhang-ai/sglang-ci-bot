@@ -88,7 +88,7 @@
  },
  "52036036866": {
   "attempt": 1,
-  "conclusion": null,
+  "conclusion": "failure",
   "created_at": "2026-12-27T01:09:09Z",
   "event": "schedule",
   "failed": {
@@ -112,8 +112,8 @@
   "jobs": {
    "cancelled": 0,
    "failed": 6,
-   "passed": 36,
-   "queued": 1,
+   "passed": 37,
+   "queued": 0,
    "running": 0,
    "skipped": 2,
    "total": 45
@@ -152,6 +152,7 @@
    "call-pr-test-amd-extra (rocm10) / extra-a-test-2-gpu-large-amd (rocm10, linux-mi300-2gpu-sglang, 0)",
    "call-pr-test-amd-extra (rocm10) / extra-a-test-2-gpu-large-amd (rocm10, linux-mi300-2gpu-sglang, 1)",
    "call-pr-test-amd-extra (rocm10) / extra-b-test-4-gpu-amd (rocm10, linux-mi300-4gpu-sglang)",
+   "call-pr-test-amd-extra (rocm10) / extra-b-test-large-8-gpu-amd-mi35x",
    "check-changes",
    "multimodal-gen-test-2-gpu-amd (rocm10, linux-mi300-2gpu-sglang, 0)",
    "multimodal-gen-test-2-gpu-amd (rocm10, linux-mi300-2gpu-sglang, 1)"
@@ -160,9 +161,9 @@
   "rocm": [
    "rocm10"
   ],
-  "status": "queued",
+  "status": "completed",
   "title": "PR Test (AMD)",
-  "updated_at": "2026-12-27T01:09:26Z",
+  "updated_at": "2026-12-27T07:28:21Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52036036866",
   "workflow": "pr-test-amd.yml"
  },
@@ -303,16 +304,20 @@
  },
  "52054761417": {
   "attempt": 1,
-  "conclusion": null,
+  "conclusion": "failure",
   "created_at": "2026-12-27T04:08:20Z",
   "event": "schedule",
   "failed": {
    "160953949439": "base-a-sgl-kernel-unit-test-2-gpu-amd (rocm720, linux-mi300-2gpu-sglang)",
    "160953949524": "base-a-jit-kernel-unit-test-amd (rocm720, linux-mi300-1gpu-sglang, 2)",
    "160953949540": "base-a-jit-kernel-unit-test-amd (rocm720, linux-mi300-1gpu-sglang, 3)",
+   "160953949544": "multimodal-gen-test-2-gpu-amd (rocm720, linux-mi300-2gpu-sglang, 1)",
    "160953949571": "base-a-jit-kernel-unit-test-amd (rocm720, linux-mi300-1gpu-sglang, 1)",
+   "160953949573": "multimodal-gen-test-1-gpu-amd (rocm720, linux-mi300-1gpu-sglang, 2)",
    "160953949581": "base-a-jit-kernel-unit-test-amd (rocm720, linux-mi300-1gpu-sglang, 0)",
    "160953949583": "multimodal-gen-test-1-gpu-amd (rocm720, linux-mi300-1gpu-sglang, 1)",
+   "160953949603": "multimodal-gen-test-2-gpu-amd (rocm720, linux-mi300-2gpu-sglang, 0)",
+   "160953949639": "multimodal-gen-test-1-gpu-amd (rocm720, linux-mi300-1gpu-sglang, 3)",
    "160953949661": "multimodal-gen-test-1-gpu-amd (rocm720, linux-mi300-1gpu-sglang, 0)",
    "160953950235": "base-b-disaggregation-test-large-8-gpu-amd-mi35x (rocm720, linux-mi35x-gpu-8.fabric)",
    "160953950303": "base-b-test-1-gpu-small-amd (rocm720, linux-mi300-1gpu-sglang, 1)",
@@ -329,9 +334,13 @@
    160953949439,
    160953949524,
    160953949540,
+   160953949544,
    160953949571,
+   160953949573,
    160953949581,
    160953949583,
+   160953949603,
+   160953949639,
    160953949661,
    160953950235,
    160953950303,
@@ -348,10 +357,10 @@
   "id": 52054761417,
   "jobs": {
    "cancelled": 0,
-   "failed": 17,
-   "passed": 20,
-   "queued": 3,
-   "running": 2,
+   "failed": 21,
+   "passed": 21,
+   "queued": 0,
+   "running": 0,
    "skipped": 2,
    "total": 44
   },
@@ -375,15 +384,16 @@
    "call-pr-test-amd-extra (rocm720) / extra-a-test-1-gpu-small-amd (rocm720, linux-mi300-1gpu-sglang, 2)",
    "call-pr-test-amd-extra (rocm720) / extra-a-test-1-gpu-small-amd (rocm720, linux-mi300-1gpu-sglang, 3)",
    "call-pr-test-amd-extra (rocm720) / extra-b-test-4-gpu-amd (rocm720, linux-mi300-4gpu-sglang)",
+   "call-pr-test-amd-extra (rocm720) / extra-b-test-large-8-gpu-amd-mi35x",
    "check-changes"
   ],
   "pr": 0,
   "rocm": [
    "rocm720"
   ],
-  "status": "queued",
+  "status": "completed",
   "title": "PR Test (AMD)",
-  "updated_at": "2026-12-27T04:08:37Z",
+  "updated_at": "2026-12-27T10:05:15Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52054761417",
   "workflow": "pr-test-amd.yml"
  },
@@ -582,5 +592,73 @@
   "updated_at": "2026-12-27T11:18:24Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52098974348",
   "workflow": "release-docker-amd-miles-rocm10-nightly.yml"
+ },
+ "52113121264": {
+  "attempt": 1,
+  "conclusion": null,
+  "created_at": "2026-12-27T13:07:25Z",
+  "event": "schedule",
+  "failed": {
+   "161140555216": "base-a-jit-kernel-unit-test-amd (rocm10, linux-mi300-1gpu-sglang, 1)",
+   "161140555278": "base-a-jit-kernel-unit-test-amd (rocm10, linux-mi300-1gpu-sglang, 2)",
+   "161140555395": "base-a-jit-kernel-unit-test-amd (rocm10, linux-mi300-1gpu-sglang, 0)"
+  },
+  "failed_jobs": [
+   161140555216,
+   161140555278,
+   161140555395
+  ],
+  "head_sha": "283b26ca2913e68db7fea39c20ffadd7d571f746",
+  "id": 52113121264,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 3,
+   "passed": 30,
+   "queued": 5,
+   "running": 5,
+   "skipped": 2,
+   "total": 45
+  },
+  "passed": [
+   "base-a-jit-kernel-benchmark-test-amd (rocm10, linux-mi300-1gpu-sglang)",
+   "base-a-jit-kernel-unit-test-amd (rocm10, linux-mi300-1gpu-sglang, 3)",
+   "base-a-sgl-kernel-unit-test-2-gpu-amd (rocm10, linux-mi300-2gpu-sglang)",
+   "base-a-sgl-kernel-unit-test-amd (rocm10, linux-mi300-1gpu-sglang)",
+   "base-a-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang)",
+   "base-b-disaggregation-test-large-8-gpu-amd-mi35x (rocm10, linux-mi325-gpu-8.fabric)",
+   "base-b-test-1-gpu-large-amd (rocm10, linux-mi300-1gpu-sglang, 0)",
+   "base-b-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 0)",
+   "base-b-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 1)",
+   "base-b-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 2)",
+   "base-b-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 3)",
+   "base-b-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 4)",
+   "base-b-test-2-gpu-large-amd (rocm10, linux-mi300-2gpu-sglang, 0)",
+   "base-c-test-4-gpu-amd (rocm10, linux-mi300-4gpu-sglang, 0)",
+   "base-c-test-large-8-gpu-amd (rocm10, linux-mi300-8gpu-sglang, 0)",
+   "base-c-test-large-8-gpu-amd-mi35x (rocm10, linux-sglang-mi35x-spur, 0)",
+   "call-pr-test-amd-extra (rocm10) / call-gate / pr-gate",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-1-gpu-large-amd (rocm10, linux-mi300-1gpu-sglang, 0)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-1-gpu-large-amd (rocm10, linux-mi300-1gpu-sglang, 1)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-1-gpu-large-amd (rocm10, linux-mi300-1gpu-sglang, 2)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 0)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 1)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 2)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-1-gpu-small-amd (rocm10, linux-mi300-1gpu-sglang, 3)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-2-gpu-large-amd (rocm10, linux-mi300-2gpu-sglang, 0)",
+   "call-pr-test-amd-extra (rocm10) / extra-a-test-2-gpu-large-amd (rocm10, linux-mi300-2gpu-sglang, 1)",
+   "call-pr-test-amd-extra (rocm10) / extra-b-test-4-gpu-amd (rocm10, linux-mi300-4gpu-sglang)",
+   "check-changes",
+   "multimodal-gen-test-1-gpu-amd (rocm10, linux-mi300-1gpu-sglang, 0)",
+   "multimodal-gen-test-2-gpu-amd (rocm10, linux-mi300-2gpu-sglang, 0)"
+  ],
+  "pr": 0,
+  "rocm": [
+   "rocm10"
+  ],
+  "status": "queued",
+  "title": "PR Test (AMD)",
+  "updated_at": "2026-12-27T13:07:39Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/52113121264",
+  "workflow": "pr-test-amd.yml"
  }
 }
