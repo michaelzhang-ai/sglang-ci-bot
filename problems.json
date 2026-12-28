@@ -38582,7 +38582,7 @@
    ]
   }
  },
- "next_rid": 10570,
+ "next_rid": 10577,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -38970,8 +38970,12 @@
   "P0509d7": {
    "apart": null,
    "first_seen": "2026-12-24T13:41:59Z",
-   "fix_checked": "2026-12-24T19:13:49Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_pr": {
+    "number": 61595,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10500",
    "group_at": "2026-12-24T19:13:49Z",
@@ -39077,8 +39081,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10572",
+   "group_at": "2026-12-28T22:57:27Z",
    "id": "P06a135",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4flash-fp4-1k1k-2p1d-ep16-mtp, dsv4flash-fp4-mi355x-ep16-mtp-sglang, deepse...)::step Launch MI355X benchmark"
@@ -39796,8 +39800,12 @@
   "P15e56f": {
    "apart": null,
    "first_seen": "2026-12-24T15:06:11Z",
-   "fix_checked": "2026-12-24T19:13:49Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_pr": {
+    "number": 61595,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10503",
    "group_at": "2026-12-24T19:13:49Z",
@@ -39887,8 +39895,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10570",
+   "group_at": "2026-12-28T22:57:27Z",
    "id": "P169adc",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4flash-fp4-1k1k-2p1d-ep16, dsv4flash-fp4-mi355x-ep16-sglang, deepseek-ai/De...)::step Launch MI355X benchmark"
@@ -40499,8 +40507,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10574",
+   "group_at": "2026-12-28T22:57:27Z",
    "id": "P21a859",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4pro-fp4-1k1k-2p1d-ep16-mtp, dsv4pro-fp4-mi355x-ep16-mtp-sglang, deepseek-a...)::step Launch MI355X benchmark"
@@ -40807,9 +40815,9 @@
   "P2649e7": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-24T19:13:49Z",
+   "fix_checked": "2026-12-28T22:57:27Z",
    "fix_pr": {
-    "number": 60898,
+    "number": 61595,
     "repo": "sgl-project/sglang",
     "source": "code"
    },
@@ -43048,8 +43056,12 @@
   "P513b7c": {
    "apart": null,
    "first_seen": "2026-12-24T15:06:11Z",
-   "fix_checked": "2026-12-24T19:13:49Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_pr": {
+    "number": 61595,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10504",
    "group_at": "2026-12-24T19:13:49Z",
@@ -43286,11 +43298,15 @@
   "P567d5f": {
    "apart": null,
    "first_seen": "2026-12-28T13:56:33Z",
-   "fix_checked": null,
-   "fix_pr": null,
+   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_pr": {
+    "number": 62577,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10571",
+   "group_at": "2026-12-28T22:57:27Z",
    "id": "P567d5f",
    "incidents": [
     "sgl-project/sglang::test/registered/kv_canary/test_self_e2e_pr_25015.py::TestEaglePositionsMisalignRegression.setUpClass"
@@ -45864,8 +45880,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10575",
+   "group_at": "2026-12-28T22:57:27Z",
    "id": "P808877",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (kimik26-mxfp4-1k1k-2p1d-ep16-mtp-mxfp4, kimik26-mxfp4-mi355x-ep16-mtp-sglang, ...)::runner-lost"
@@ -46579,8 +46595,12 @@
   "P8c4ce5": {
    "apart": null,
    "first_seen": "2026-12-24T15:06:11Z",
-   "fix_checked": "2026-12-24T19:13:49Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_pr": {
+    "number": 61595,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10505",
    "group_at": "2026-12-24T19:13:49Z",
@@ -46920,7 +46940,7 @@
   "P938d05": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": "2026-12-23T19:16:40Z",
+   "fix_checked": "2026-12-28T22:57:27Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10241",
@@ -48051,8 +48071,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10576",
+   "group_at": "2026-12-28T22:57:27Z",
    "id": "Pa76060",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16, glm51-fp4-mi355x-ep16-sglang, amd/GLM-5.1-MXFP4, glm...)::runner-lost"
@@ -50561,8 +50581,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10573",
+   "group_at": "2026-12-28T22:57:27Z",
    "id": "Pdd033a",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4pro-fp4-1k1k-2p1d-ep16, dsv4pro-fp4-mi355x-ep16-sglang, deepseek-ai/DeepSe...)::runner-lost"
@@ -51343,7 +51363,7 @@
   "Peb25c0": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": "2026-12-24T10:54:00Z",
+   "fix_checked": "2026-12-28T22:57:27Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10242",
