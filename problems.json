@@ -38332,7 +38332,7 @@
    ]
   }
  },
- "next_rid": 10562,
+ "next_rid": 10570,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -38589,7 +38589,7 @@
   "P03c5c0": {
    "apart": null,
    "first_seen": "2026-12-16T15:15:43Z",
-   "fix_checked": "2026-12-23T10:51:46Z",
+   "fix_checked": "2026-12-28T12:23:54Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10154",
@@ -39014,7 +39014,7 @@
   "P0a6c77": {
    "apart": null,
    "first_seen": "2026-12-16T15:15:43Z",
-   "fix_checked": "2026-12-23T01:43:59Z",
+   "fix_checked": "2026-12-28T12:23:54Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10155",
@@ -39112,8 +39112,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10569",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "P0f5f8c",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4flash-fp8-1k1k-2p1d-ep16-mtp, dsv4flash-fp8-mi355x-ep16-mtp-sglang, sgl-pr...)::step Launch MI355X benchmark"
@@ -40662,7 +40662,7 @@
   "P27e30e": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-23T01:43:59Z",
+   "fix_checked": "2026-12-28T12:23:54Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10222",
@@ -40717,8 +40717,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10562",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "P28c3fc",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (dsv4flash-fp8-1k1k-1p1d, dsv4flash-fp8-mi355x-sglang, sgl-project/DeepSeek-V4-...)::step Launch MI355X benchmark"
@@ -45069,11 +45069,11 @@
   "P7a3e4e": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-28T12:23:54Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10564",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "P7a3e4e",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-DeepseekV2MoE.forward_normal]"
@@ -46605,8 +46605,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10568",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "P9492e6",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (dsv4flash-fp8-1k1k-2p1d-ep16, dsv4flash-fp8-mi355x-ep16-sglang, sgl-project/De...)::step Launch MI355X benchmark"
@@ -48120,11 +48120,11 @@
   "Pae24fa": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-28T12:23:54Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10565",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "Pae24fa",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-MQALayer._forward_prepare]"
@@ -48662,7 +48662,7 @@
   "Pbae1ba": {
    "apart": null,
    "first_seen": "2026-12-19T21:41:52Z",
-   "fix_checked": "2026-12-23T01:43:59Z",
+   "fix_checked": "2026-12-28T12:23:54Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10377",
@@ -49861,11 +49861,11 @@
   "Pd848c8": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-28T12:23:54Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10566",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "Pd848c8",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-MQALayer.forward]"
@@ -50479,8 +50479,12 @@
   "Pe07ba4": {
    "apart": null,
    "first_seen": "2026-12-19T21:55:46Z",
-   "fix_checked": "2026-12-23T01:43:59Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-28T12:23:54Z",
+   "fix_pr": {
+    "number": 62116,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10379",
    "group_at": "2026-12-19T23:59:31Z",
@@ -50507,8 +50511,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10567",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "Pe11b92",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy::gsm8k: off _ \u2192 on _ (off: the monokernel-off reference of _); _ lost / _ gained, p=_ < _: significant loss"
@@ -50551,8 +50555,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10563",
+   "group_at": "2026-12-28T12:23:54Z",
    "id": "Pe1602e",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (dsv4pro-fp8-1k1k-1p1d, dsv4pro-fp8-mi355x-sglang, sgl-project/DeepSeek-V4-Pro-...)::step Launch MI355X benchmark"
