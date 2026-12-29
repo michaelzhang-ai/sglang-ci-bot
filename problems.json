@@ -39946,7 +39946,7 @@
    ]
   }
  },
- "next_rid": 10608,
+ "next_rid": 10615,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -42688,8 +42688,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10612",
+   "group_at": "2026-12-29T17:31:46Z",
    "id": "P2b25b3",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr410"
@@ -44868,8 +44868,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10610",
+   "group_at": "2026-12-29T17:31:46Z",
    "id": "P542b45",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_ergo_server.py::TestErgoServer.test_route_and_logprobs #pr410"
@@ -45004,7 +45004,7 @@
   "P573112": {
    "apart": null,
    "first_seen": "2026-12-16T06:22:14Z",
-   "fix_checked": "2026-12-17T13:44:08Z",
+   "fix_checked": "2026-12-29T17:31:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10086",
@@ -49957,8 +49957,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10611",
+   "group_at": "2026-12-29T17:31:46Z",
    "id": "Pa79121",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen4_35b_a3b)::check server-speed::conc _: cache not flushed after the warm-up (ConnectionError); conc _: cache not flushed after the warm-up (ConnectionError) \u00b7 median TPOT, base \u2192 PR: conc _: _ \u2192 _ ms (_\u00d7), conc _: _ \u2192 _ ms (_\u00d7) (no  #pr410"
@@ -50298,8 +50298,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10613",
+   "group_at": "2026-12-29T17:31:46Z",
    "id": "Pabb3ca",
    "incidents": [
     "sgl-project/sglang::job:multimodal-gen-test-1-gpu-amd (rocm10)::step Run diffusion unit tests"
@@ -50381,7 +50381,7 @@
   "Pad617f": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T17:31:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10596",
@@ -51445,8 +51445,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10608",
+   "group_at": "2026-12-29T17:31:46Z",
    "id": "Pc49be4",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_flash_server.py::TestMonokernelMtp.test_gsm8k_and_accept_length_on_the_kernels #pr410"
@@ -51919,7 +51919,7 @@
   "Pcda225": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T17:31:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10600",
@@ -52020,7 +52020,7 @@
   "Pd0d3cb": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T17:31:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10601",
@@ -52433,7 +52433,7 @@
   "Pda4f1d": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T17:31:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10602",
@@ -52805,8 +52805,12 @@
   "Pde8976": {
    "apart": null,
    "first_seen": "2026-12-24T14:22:54Z",
-   "fix_checked": "2026-12-24T19:13:49Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-29T17:31:46Z",
+   "fix_pr": {
+    "number": 61595,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10501",
    "group_at": "2026-12-24T19:13:49Z",
@@ -53249,11 +53253,11 @@
   "Pe3b0fb": {
    "apart": null,
    "first_seen": "2026-12-29T13:41:21Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T17:31:46Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10614",
+   "group_at": "2026-12-29T17:31:46Z",
    "id": "Pe3b0fb",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/ops/elementwise/test_sigmoid_gate_mul.py"
@@ -54278,8 +54282,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10609",
+   "group_at": "2026-12-29T17:31:46Z",
    "id": "Pf66b34",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelMtp.test_gsm8k_and_accept_length_past_the_largest_width #pr410"
@@ -54502,7 +54506,7 @@
   "Pfbe87a": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T17:31:46Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10606",
