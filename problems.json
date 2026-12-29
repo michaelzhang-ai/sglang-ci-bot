@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "floor": 0
  },
  "incidents": {
@@ -39710,7 +39710,7 @@
    ]
   }
  },
- "next_rid": 10577,
+ "next_rid": 10608,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -39789,8 +39789,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10578",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P01ebd1",
    "incidents": [
     "sgl-project/sglang::job:setup::cancelled"
@@ -40322,11 +40322,11 @@
   "P07b969": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10581",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P07b969",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4_platform_stage.py-NonCudaDecoderMixin.forward]"
@@ -41423,11 +41423,11 @@
   "P1db69b": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10582",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P1db69b",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-_fused_rmsnorm_fp8_quant]"
@@ -41470,8 +41470,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10579",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P1e5f18",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n::cancelled"
@@ -41592,8 +41592,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10583",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P1fb7e8",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor_v2.py-CompressorBackendMixin._forward_compress_all_in_one] @image-baked-mono-unit-tests"
@@ -41903,8 +41903,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10580",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P23764b",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n::cancelled"
@@ -42726,11 +42726,11 @@
   "P302ad3": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10584",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P302ad3",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-MQALayer._project_wo_a]"
@@ -43378,11 +43378,11 @@
   "P3d9a84": {
    "apart": null,
    "first_seen": "2026-12-29T07:11:36Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10607",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P3d9a84",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelHiddenStates.test_returned_hidden_states_give_the_sampled_tokens",
@@ -43796,11 +43796,11 @@
   "P45273b": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10585",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P45273b",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DeepseekV4ForCausalLMDSpark.attach_shared_modules]"
@@ -43843,8 +43843,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10586",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P45835a",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-MQALayer._project_wo_a] @image-baked-mono-unit-tests"
@@ -44090,8 +44090,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10587",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P489bbf",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor.py-Compressor._compute_wkv_gate] @image-baked-mono-unit-tests"
@@ -44366,8 +44366,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10588",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P504deb",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DeepseekV4ForCausalLMDSpark.attach_shared_modules] @image-baked-mono-unit-tests"
@@ -44790,11 +44790,11 @@
   "P57bdd2": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10589",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P57bdd2",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[dspark_draft_sampler.py-DsparkDraftSampler._markov_block]"
@@ -45016,11 +45016,11 @@
   "P5b68a6": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10590",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P5b68a6",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor.py-Compressor.compute_kv_score]"
@@ -45063,8 +45063,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10591",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P5cb83c",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-DeepseekV2MoE.forward_normal] @image-baked-mono-unit-tests"
@@ -46621,8 +46621,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10592",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P7457d8",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4_fused_mhc.py-try_mhc_fused_post_pre_boundary] @image-baked-mono-unit-tests"
@@ -47684,8 +47684,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10593",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P84b8bc",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-MQALayer.forward] @image-baked-mono-unit-tests"
@@ -48213,11 +48213,11 @@
   "P8eb2d9": {
    "apart": null,
    "first_seen": "2026-12-29T01:54:16Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-29T07:39:24Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10577",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P8eb2d9",
    "incidents": [
     "sgl-project/sglang::test/registered/chunked_prefill/test_scripted_core_1gpu.py::TestScriptedCore.test_abort_all_at_lifecycle_points"
@@ -48947,8 +48947,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10594",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "P9aad9e",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4_wo_a_fp8.py-apply_wo_a_fp8_mxscale_prequant] @image-baked-mono-unit-tests"
@@ -49468,8 +49468,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10595",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pa3d748",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[dspark_draft_sampler.py-DsparkDraftSampler._markov_block] @image-baked-mono-unit-tests"
@@ -50057,8 +50057,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10596",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pad617f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor.py-Compressor._compute_wkv_gate]"
@@ -50257,8 +50257,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10597",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pb0d466",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor.py-Compressor.compute_kv_score] @image-baked-mono-unit-tests"
@@ -50279,8 +50279,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10598",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pb0f90c",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor_v2.py-CompressorBackendMixin.forward_unified] @image-baked-mono-unit-tests"
@@ -51118,8 +51118,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10599",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pc509ee",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkV4MarkovHead.configure_tp_shard] @image-baked-mono-unit-tests"
@@ -51573,8 +51573,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10600",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pcda225",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkV4MarkovHead.configure_tp_shard]"
@@ -51674,8 +51674,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10601",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pd0d3cb",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor_v2.py-CompressorBackendMixin._forward_compress_all_in_one]"
@@ -52087,8 +52087,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10602",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pda4f1d",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[compressor_v2.py-CompressorBackendMixin.forward_unified]"
@@ -52493,8 +52493,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10603",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pdeeea7",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4_platform_stage.py-NonCudaDecoderMixin.forward] @image-baked-mono-unit-tests"
@@ -52587,8 +52587,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10604",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pdf8c2a",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-MQALayer._forward_prepare] @image-baked-mono-unit-tests"
@@ -53553,8 +53553,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10605",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pf19b27",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4.py-_fused_rmsnorm_fp8_quant] @image-baked-mono-unit-tests"
@@ -54112,8 +54112,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10606",
+   "group_at": "2026-12-29T07:39:24Z",
    "id": "Pfbe87a",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v4_wo_a_fp8.py-apply_wo_a_fp8_mxscale_prequant]"
