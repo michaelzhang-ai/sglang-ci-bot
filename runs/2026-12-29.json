@@ -733,5 +733,37 @@
   "updated_at": "2026-12-29T12:00:42Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52487637300",
   "workflow": "release-docker-amd-rocm10.yml"
+ },
+ "52497787234": {
+  "attempt": 1,
+  "conclusion": "success",
+  "created_at": "2026-12-29T10:08:12Z",
+  "event": "schedule",
+  "failed": {},
+  "failed_jobs": [],
+  "head_sha": "b65e8aa8d5a5ceb0d5c90a77297426ab99fec147",
+  "id": 52497787234,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 4,
+   "queued": 0,
+   "running": 0,
+   "skipped": 1,
+   "total": 5
+  },
+  "passed": [
+   "publish (gfx942-rocm720, all)",
+   "publish (gfx942-rocm724, all)",
+   "publish (gfx950-rocm720, all)",
+   "publish (gfx950-rocm724, all)"
+  ],
+  "pr": 0,
+  "rocm": [],
+  "status": "completed",
+  "title": "Release Docker Images Nightly ROCm7.2 (AMD)",
+  "updated_at": "2026-12-29T13:47:56Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/52497787234",
+  "workflow": "release-docker-amd-rocm720-nightly.yml"
  }
 }
