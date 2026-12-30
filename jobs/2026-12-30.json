@@ -1370,6 +1370,51 @@
   "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52671137789/job/163007004790",
   "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  },
+ "163007004847": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "d51cccac2bb0d379fde22a2f568b1dc0d2c1c5db",
+  "completed_at": "2026-12-30T07:59:28Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Run on the CI node"
+   ]
+  },
+  "error": {
+   "exception": "aiohttp.client_exceptions.ClientPayloadError: Response payload is not completed: <TransferEncodingError: 400, message='Not enough data to satisfy transfer length header.'>",
+   "exception_at": "aiohttp/streams.py",
+   "excerpt": "The runner has received a shutdown signal. This can happen when the runner service is stopped, or a manually started runner is canceled.",
+   "infra": "runner lost",
+   "kind": "step-failed",
+   "steps": [
+    "Run on the CI node"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "d51cccac2bb0d379fde22a2f568b1dc0d2c1c5db",
+  "image": "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261229",
+  "job_id": 163007004847,
+  "labels": [
+   "self-hosted",
+   "sgl-amd-mono-mi355x"
+  ],
+  "missing": 0,
+  "name": "test (qwen4_35b_a3b)",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 410,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T03:28:01Z",
+  "run_id": 52671137789,
+  "runner": "mono-ci-r3",
+  "started_at": "2026-12-30T06:56:57Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52671137789/job/163007004847",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "163010704080": {
   "aggregator": false,
   "attempt": 1,
@@ -3373,6 +3418,48 @@
   "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52700338421/job/163097921164",
   "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  },
+ "163113264042": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T07:41:15Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "d527412e47e78613c5a22485502fb18d477d9039",
+  "image": "",
+  "job_id": 163113264042,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 427,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T07:41:04Z",
+  "run_id": 52705015837,
+  "runner": "GitHub Actions 1008848990",
+  "started_at": "2026-12-30T07:41:11Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52705015837/job/163113264042",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "163121732444": {
   "aggregator": true,
   "attempt": 1,
@@ -3415,6 +3502,300 @@
   "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52685999432/job/163121732444",
   "workflow": "sgl-project/sgl-amd-mono/nightly-amd.yml"
  },
+ "163121733143": {
+  "aggregator": true,
+  "attempt": 1,
+  "commit": "a0dca6f89afbb051c761ba2425ee192219740671",
+  "completed_at": "2026-12-30T07:59:46Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Report"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Report"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "d51cccac2bb0d379fde22a2f568b1dc0d2c1c5db",
+  "image": "",
+  "job_id": 163121733143,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "report",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 410,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T03:28:01Z",
+  "run_id": 52671137789,
+  "runner": "GitHub Actions 1008850197",
+  "started_at": "2026-12-30T07:59:35Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52671137789/job/163121733143",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163127171739": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T08:10:44Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "9783a4f4c79a0972dbe2e35050a3c76c7942fd07",
+  "image": "",
+  "job_id": 163127171739,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 350,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T08:10:33Z",
+  "run_id": 52709260227,
+  "runner": "GitHub Actions 1008850855",
+  "started_at": "2026-12-30T08:10:41Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52709260227/job/163127171739",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163129330705": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T08:15:07Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "19680229a4d140d1ca79b19aff5cd6a2580831e1",
+  "image": "",
+  "job_id": 163129330705,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 410,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T08:14:57Z",
+  "run_id": 52709912480,
+  "runner": "GitHub Actions 1008851168",
+  "started_at": "2026-12-30T08:15:04Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52709912480/job/163129330705",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163134761351": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T08:25:55Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "6f8a5951e7aa53b7ca91a87abc9506cb553ac395",
+  "image": "",
+  "job_id": 163134761351,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 352,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T08:25:45Z",
+  "run_id": 52711545914,
+  "runner": "GitHub Actions 1008852077",
+  "started_at": "2026-12-30T08:25:52Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52711545914/job/163134761351",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163139377900": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T08:34:56Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "3704ff43cd1472de5c44326a655f6bd3ae88e966",
+  "image": "",
+  "job_id": 163139377900,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 412,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T08:34:44Z",
+  "run_id": 52712931493,
+  "runner": "GitHub Actions 1008853102",
+  "started_at": "2026-12-30T08:34:52Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52712931493/job/163139377900",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163139392086": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T08:34:57Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "a03fa93f0e1d7cd87a7ef6e3c3a83c1dbbd306ca",
+  "image": "",
+  "job_id": 163139392086,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 426,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T08:34:46Z",
+  "run_id": 52712935660,
+  "runner": "GitHub Actions 1008853104",
+  "started_at": "2026-12-30T08:34:53Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52712935660/job/163139392086",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163139408800": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T08:34:59Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "033694551869f0d2a3676ecd33e4036b255b81c7",
+  "image": "",
+  "job_id": 163139408800,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 411,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T08:34:48Z",
+  "run_id": 52712940658,
+  "runner": "GitHub Actions 1008853106",
+  "started_at": "2026-12-30T08:34:55Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52712940658/job/163139408800",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "163153742140": {
   "aggregator": false,
   "attempt": 1,
@@ -3456,6 +3837,90 @@
   "started_at": "2026-12-30T13:44:35Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52676556498/job/163153742140",
   "workflow": "nightly-amd-mi355x-disagg.yml"
+ },
+ "163162950572": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T09:20:12Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "c2d164b1e4f34b5cbc4b24e983b544093dd6b9ac",
+  "image": "",
+  "job_id": 163162950572,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 351,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T09:19:59Z",
+  "run_id": 52719951122,
+  "runner": "GitHub Actions 1008857041",
+  "started_at": "2026-12-30T09:20:07Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52719951122/job/163162950572",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163173538707": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T09:39:42Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "fa22642096b1942b58b1bd8d2c7b3182171568db",
+  "image": "",
+  "job_id": 163173538707,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 358,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T09:39:33Z",
+  "run_id": 52723094531,
+  "runner": "GitHub Actions 1008858588",
+  "started_at": "2026-12-30T09:39:39Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52723094531/job/163173538707",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  },
  "163219922038": {
   "aggregator": false,
@@ -3500,6 +3965,90 @@
   "started_at": "2026-12-30T11:05:22Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52736824518/job/163219922038",
   "workflow": "release-docker-amd-miles-rocm10-nightly.yml"
+ },
+ "163255427258": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T12:12:18Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "7c884c5204397dafe8488b3ce4f076efc48b3fa2",
+  "image": "",
+  "job_id": 163255427258,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 427,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T12:12:07Z",
+  "run_id": 52747381705,
+  "runner": "GitHub Actions 1008866600",
+  "started_at": "2026-12-30T12:12:15Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52747381705/job/163255427258",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163257526118": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T12:16:09Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "45272d2d05e5c4089a9d8b8f3d3328cdb20b8125",
+  "image": "",
+  "job_id": 163257526118,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 428,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T12:15:58Z",
+  "run_id": 52748004285,
+  "runner": "GitHub Actions 1008866695",
+  "started_at": "2026-12-30T12:16:06Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52748004285/job/163257526118",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  },
  "163286505147": {
   "aggregator": false,
@@ -3589,6 +4138,258 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/52756549284/job/163286506068",
   "workflow": "pr-test-amd.yml"
  },
+ "163288305828": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T13:12:21Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "c42b98b0cf6e0959e8390f6ff68857c7ee02a9ca",
+  "image": "",
+  "job_id": 163288305828,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 174,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T13:12:08Z",
+  "run_id": 52757129592,
+  "runner": "GitHub Actions 1008869691",
+  "started_at": "2026-12-30T13:12:16Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52757129592/job/163288305828",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163288464584": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T13:12:39Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "f29f4450889a418e8a504f8f6a05603414d297b8",
+  "image": "",
+  "job_id": 163288464584,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 180,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T13:12:25Z",
+  "run_id": 52757177490,
+  "runner": "GitHub Actions 1008869716",
+  "started_at": "2026-12-30T13:12:32Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52757177490/job/163288464584",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163288635757": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T13:12:54Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "a3d6cc5f5937bd05345f204510ec41011dcb7937",
+  "image": "",
+  "job_id": 163288635757,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 159,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T13:12:43Z",
+  "run_id": 52757228044,
+  "runner": "GitHub Actions 1008869730",
+  "started_at": "2026-12-30T13:12:51Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52757228044/job/163288635757",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163308179841": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T13:47:09Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "319eee8d8893eb8b413f5018b2bdd392f390739c",
+  "image": "",
+  "job_id": 163308179841,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 382,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T13:47:00Z",
+  "run_id": 52762979627,
+  "runner": "GitHub Actions 1008870921",
+  "started_at": "2026-12-30T13:47:06Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52762979627/job/163308179841",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163351727321": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T15:00:30Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "00e4cec6b029f11076978530230f313a4c2b3944",
+  "image": "",
+  "job_id": 163351727321,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 351,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T15:00:20Z",
+  "run_id": 52775751775,
+  "runner": "GitHub Actions 1008874855",
+  "started_at": "2026-12-30T15:00:26Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52775751775/job/163351727321",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163353491855": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T15:03:17Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "12bf9222031cbb770d30b13b6201be9ee0f54ab4",
+  "image": "",
+  "job_id": 163353491855,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 358,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T15:03:06Z",
+  "run_id": 52776276718,
+  "runner": "GitHub Actions 1008874972",
+  "started_at": "2026-12-30T15:03:13Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52776276718/job/163353491855",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "163380200359": {
   "aggregator": false,
   "attempt": 2,
@@ -3630,5 +4431,89 @@
   "started_at": "2026-12-30T06:50:50Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52676556498/job/163380200359",
   "workflow": "nightly-amd-mi355x-disagg.yml"
+ },
+ "163397344919": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T16:13:50Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "1f0adc1a06b01ef8b28d1ca70269af4feb9fb575",
+  "image": "",
+  "job_id": 163397344919,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 412,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T16:13:37Z",
+  "run_id": 52789090041,
+  "runner": "GitHub Actions 1008877081",
+  "started_at": "2026-12-30T16:13:46Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52789090041/job/163397344919",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "163397359037": {
+  "aggregator": false,
+  "attempt": 1,
+  "commit": "",
+  "completed_at": "2026-12-30T16:13:49Z",
+  "conclusion": "failure",
+  "ended": {
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "error": {
+   "excerpt": "Process completed with exit code 1.",
+   "infra": null,
+   "kind": "step-failed",
+   "steps": [
+    "Check the labels"
+   ]
+  },
+  "event": "pull_request_target",
+  "extraction": "none",
+  "failures": [],
+  "head_sha": "08a6d501eaa3346d267c5a3cd140e6ff205f4540",
+  "image": "",
+  "job_id": 163397359037,
+  "labels": [
+   "ubuntu-latest"
+  ],
+  "missing": 0,
+  "name": "gate",
+  "parser": 5,
+  "passed_on_retry": [],
+  "pr": 426,
+  "repo": "sgl-project/sgl-amd-mono",
+  "run_created_at": "2026-12-30T16:13:38Z",
+  "run_id": 52789095085,
+  "runner": "GitHub Actions 1008877084",
+  "started_at": "2026-12-30T16:13:45Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52789095085/job/163397359037",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  }
 }
