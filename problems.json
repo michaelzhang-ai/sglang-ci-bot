@@ -43253,7 +43253,7 @@
    ]
   }
  },
- "next_rid": 10659,
+ "next_rid": 10660,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -47709,8 +47709,12 @@
   "P45273b": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T17:30:09Z",
+   "fix_pr": {
+    "number": 359,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10585",
    "group_at": "2026-12-29T07:39:24Z",
@@ -48297,7 +48301,7 @@
   "P4dcec2": {
    "apart": null,
    "first_seen": "2026-12-16T20:38:59Z",
-   "fix_checked": "2026-12-26T22:23:50Z",
+   "fix_checked": "2026-12-31T17:30:09Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10223",
@@ -48780,7 +48784,7 @@
   "P573112": {
    "apart": null,
    "first_seen": "2026-12-16T06:22:14Z",
-   "fix_checked": "2026-12-29T17:31:46Z",
+   "fix_checked": "2026-12-31T17:30:09Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10086",
@@ -48847,8 +48851,12 @@
   "P57bdd2": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T17:30:09Z",
+   "fix_pr": {
+    "number": 359,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10589",
    "group_at": "2026-12-29T07:39:24Z",
@@ -49077,8 +49085,12 @@
   "P5b68a6": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T17:30:09Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10590",
    "group_at": "2026-12-29T07:39:24Z",
@@ -52468,7 +52480,7 @@
   "P8eb2d9": {
    "apart": null,
    "first_seen": "2026-12-29T01:54:16Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
+   "fix_checked": "2026-12-31T17:30:09Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10577",
@@ -53981,11 +53993,11 @@
   "Pa5b200": {
    "apart": null,
    "first_seen": "2026-12-31T16:25:39Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-31T17:30:09Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10659",
+   "group_at": "2026-12-31T17:30:09Z",
    "id": "Pa5b200",
    "incidents": [
     "sgl-project/sglang::test/registered/kernels/benchmark/kv_canary/bench_verify.py"
@@ -54547,8 +54559,12 @@
   "Pad617f": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T17:31:46Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T17:30:09Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10596",
    "group_at": "2026-12-29T07:39:24Z",
