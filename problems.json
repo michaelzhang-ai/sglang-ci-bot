@@ -44877,7 +44877,7 @@
   "P191c70": {
    "apart": null,
    "first_seen": "2026-12-24T00:42:56Z",
-   "fix_checked": "2026-12-29T23:55:13Z",
+   "fix_checked": "2026-12-31T23:53:16Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10449",
@@ -47938,7 +47938,7 @@
   "P47782f": {
    "apart": null,
    "first_seen": "2026-12-16T12:13:19Z",
-   "fix_checked": "2026-12-29T23:55:13Z",
+   "fix_checked": "2026-12-31T23:53:16Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10114",
@@ -47998,7 +47998,7 @@
   "P47d462": {
    "apart": null,
    "first_seen": "2026-12-24T00:11:41Z",
-   "fix_checked": "2026-12-29T23:55:13Z",
+   "fix_checked": "2026-12-31T23:53:16Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10447",
@@ -56316,8 +56316,12 @@
   "Pcda225": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T17:31:46Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T23:53:16Z",
+   "fix_pr": {
+    "number": 359,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10600",
    "group_at": "2026-12-29T07:39:24Z",
@@ -56442,8 +56446,12 @@
   "Pd0d3cb": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T17:31:46Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T23:53:16Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10601",
    "group_at": "2026-12-29T07:39:24Z",
@@ -56863,8 +56871,12 @@
   "Pda4f1d": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T17:31:46Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T23:53:16Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10602",
    "group_at": "2026-12-29T07:39:24Z",
@@ -57715,7 +57727,7 @@
   "Pe3b0fb": {
    "apart": null,
    "first_seen": "2026-12-29T13:41:21Z",
-   "fix_checked": "2026-12-29T17:31:46Z",
+   "fix_checked": "2026-12-31T23:53:16Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10614",
@@ -59021,8 +59033,12 @@
   "Pfbe87a": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T17:31:46Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T23:53:16Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10606",
    "group_at": "2026-12-29T07:39:24Z",
