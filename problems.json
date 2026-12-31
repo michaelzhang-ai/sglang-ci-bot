@@ -43181,7 +43181,7 @@
    ]
   }
  },
- "next_rid": 10640,
+ "next_rid": 10659,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -43237,8 +43237,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10657",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P01176a",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr451"
@@ -43817,8 +43817,12 @@
   "P07b969": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T07:17:57Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10581",
    "group_at": "2026-12-29T07:39:24Z",
@@ -44076,8 +44080,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10652",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P0cc7d5",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/kernels/test_ergo_kernels.py::TestErgoKernels.test_one_stalled_rank_stops_all_four #pr441"
@@ -44176,8 +44180,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10658",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P111eac",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr451"
@@ -44339,8 +44343,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10655",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P127dff",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr441"
@@ -45055,8 +45059,12 @@
   "P1db69b": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T07:17:57Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10582",
    "group_at": "2026-12-29T07:39:24Z",
@@ -46432,8 +46440,12 @@
   "P302ad3": {
    "apart": null,
    "first_seen": "2026-12-29T05:47:37Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T07:17:57Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10584",
    "group_at": "2026-12-29T07:39:24Z",
@@ -46810,8 +46822,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10656",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P354b8c",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr441"
@@ -47155,8 +47167,12 @@
   "P3d9a84": {
    "apart": null,
    "first_seen": "2026-12-29T07:11:36Z",
-   "fix_checked": "2026-12-29T07:39:24Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T07:17:57Z",
+   "fix_pr": {
+    "number": 454,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10607",
    "group_at": "2026-12-29T07:39:24Z",
@@ -47558,8 +47574,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10647",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P44cb34",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr410"
@@ -48013,8 +48029,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10648",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P4a8d19",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_layer_launch_cross_layer.py::test_the_kernels_line_of_the_templates_own_hosts #pr438",
@@ -49550,8 +49566,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10653",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P64bcca",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen35_a17b_fp8_server.py::TestMonokernelFault.test_a_stalled_rank_stops_the_server_without_tokens #pr440"
@@ -49807,8 +49823,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10642",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P688f7b",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:plan::cancelled #pr439"
@@ -50666,8 +50682,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10643",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P73cc6a",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr439"
@@ -51638,8 +51654,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10640",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P81ce2e",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr432"
@@ -52538,8 +52554,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10646",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P8fb007",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr410"
@@ -53315,8 +53331,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10641",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P9d15ad",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::cancelled #pr432"
@@ -53405,8 +53421,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10651",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "P9e3f29",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_ergo_server.py::TestErgoServer.test_route_and_logprobs #pr440"
@@ -54074,8 +54090,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10645",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "Pa937bb",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (glm53)::cancelled #pr410"
@@ -55063,11 +55079,11 @@
   "Pb7c32a": {
    "apart": null,
    "first_seen": "2026-12-31T01:38:49Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-31T07:17:57Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10649",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "Pb7c32a",
    "incidents": [
     "sgl-project/sglang::test/registered/e2e/quantization/test_awq.py"
@@ -55413,8 +55429,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10654",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "Pbe6052",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::step Set up runner #pr451"
@@ -57700,8 +57716,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10644",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "Pe6d1bb",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (${{ matrix.model }})::cancelled #pr439"
@@ -57855,7 +57871,7 @@
   "Peb25c0": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_checked": "2026-12-31T07:17:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10242",
@@ -58097,11 +58113,11 @@
   "Pee93b0": {
    "apart": null,
    "first_seen": "2026-12-31T01:43:25Z",
-   "fix_checked": null,
+   "fix_checked": "2026-12-31T07:17:57Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10650",
+   "group_at": "2026-12-31T07:17:57Z",
    "id": "Pee93b0",
    "incidents": [
     "sgl-project/sglang::test/registered/kv_canary/test_self_unit_backend_scratch_lifetime.py::TestTwoLaunchBackendScratchLifetime.test_real_triton_builder_buffer_identity_ordering_and_unsafe_control"
@@ -58746,7 +58762,7 @@
   "Pf947af": {
    "apart": null,
    "first_seen": "2026-12-26T22:18:52Z",
-   "fix_checked": "2026-12-26T22:23:50Z",
+   "fix_checked": "2026-12-31T07:17:57Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10542",
