@@ -2812,6 +2812,64 @@
   "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52921561798",
   "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  },
+ "52928492704": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T08:06:17Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   163865269273
+  ],
+  "head_sha": "8d1cad956683243aedd67a4378d9ef0f44f605af",
+  "id": 52928492704,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 351,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #351",
+  "updated_at": "2026-12-31T08:06:27Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52928492704",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52928573141": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T08:06:54Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   163865538254
+  ],
+  "head_sha": "14d4d64e1c2dda57c9df6cfb6218208677b7add0",
+  "id": 52928573141,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 358,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #358",
+  "updated_at": "2026-12-31T08:07:09Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52928573141",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "52936543050": {
   "attempt": 1,
   "conclusion": "success",
@@ -2912,6 +2970,35 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/52953176297",
   "workflow": "release-docker-amd-miles-rocm10-nightly.yml"
  },
+ "52959177255": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T11:48:45Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   163967525409
+  ],
+  "head_sha": "181b4f0961482393dd840f3170c5251fafa57d15",
+  "id": 52959177255,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 352,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #352",
+  "updated_at": "2026-12-31T11:48:56Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52959177255",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "52970291826": {
   "attempt": 1,
   "conclusion": "failure",
@@ -2989,6 +3076,180 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/52970291826",
   "workflow": "pr-test-amd.yml"
  },
+ "52978015674": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:02:37Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164029976467
+  ],
+  "head_sha": "2eafe0adc0eab5579986574ede71a3024d13b3a7",
+  "id": 52978015674,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 445,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #445",
+  "updated_at": "2026-12-31T14:02:44Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52978015674",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52978020346": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:02:39Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164029992228
+  ],
+  "head_sha": "bf9f72fb995eb5fe79c9facf897d88e25b2f6462",
+  "id": 52978020346,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 446,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #446",
+  "updated_at": "2026-12-31T14:02:48Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52978020346",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52978024017": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:02:40Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164030004159
+  ],
+  "head_sha": "2ef8ed5dc784efc8608fb12ca1dbe3379b37aa6f",
+  "id": 52978024017,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 447,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #447",
+  "updated_at": "2026-12-31T14:02:53Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52978024017",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52978027771": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:02:42Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164030017567
+  ],
+  "head_sha": "3ffd7081746ef6436a5274dd8d01a04fe83fb9b0",
+  "id": 52978027771,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 448,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #448",
+  "updated_at": "2026-12-31T14:02:53Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52978027771",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52978033110": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:02:44Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164030034776
+  ],
+  "head_sha": "79af58e6809ed1a85fd73cb99b26136dbe071f1a",
+  "id": 52978033110,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 449,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #449",
+  "updated_at": "2026-12-31T14:02:55Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52978033110",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52978035668": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:02:45Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164030042819
+  ],
+  "head_sha": "562ab34dcf96dad5c68dd2c9053548b0d7ee34d8",
+  "id": 52978035668,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 450,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #450",
+  "updated_at": "2026-12-31T14:02:57Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52978035668",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
  "52978399304": {
   "attempt": 1,
   "conclusion": null,
@@ -3050,6 +3311,209 @@
   "updated_at": "2026-12-31T14:17:57Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52978695448",
   "workflow": "release-docker-amd-gfx1151-nightly.yml"
+ },
+ "52980371140": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:18:33Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164037778151
+  ],
+  "head_sha": "7a544302158f4f8952286c6be4565decab8620f2",
+  "id": 52980371140,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 448,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #448",
+  "updated_at": "2026-12-31T14:18:47Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52980371140",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52980373628": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:18:34Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164037787224
+  ],
+  "head_sha": "45c71d05d2e2d237133890aeea73414f5bc58da4",
+  "id": 52980373628,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 449,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #449",
+  "updated_at": "2026-12-31T14:18:43Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52980373628",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52980377069": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:18:35Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164037799005
+  ],
+  "head_sha": "81a46d6e3e0e3eb788bdcca8333eed10888982f5",
+  "id": 52980377069,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 450,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #450",
+  "updated_at": "2026-12-31T14:18:47Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52980377069",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52982691272": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:34:17Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164045481837
+  ],
+  "head_sha": "c668af32bd062671ae65b4314fb4ebdea7e573a8",
+  "id": 52982691272,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 448,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #448",
+  "updated_at": "2026-12-31T14:34:30Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52982691272",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52982695587": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:34:19Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164045496746
+  ],
+  "head_sha": "59b2afdf1702ed2623da4baeff44c48fc68fdac7",
+  "id": 52982695587,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 449,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #449",
+  "updated_at": "2026-12-31T14:34:31Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52982695587",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52982698637": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T14:34:20Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164045508597
+  ],
+  "head_sha": "53ab4c5d0749cc0c1b771cd0842640e5a947ecbf",
+  "id": 52982698637,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 450,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #450",
+  "updated_at": "2026-12-31T14:34:28Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52982698637",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+ },
+ "52990509961": {
+  "attempt": 1,
+  "conclusion": "failure",
+  "created_at": "2026-12-31T15:27:02Z",
+  "event": "pull_request_target",
+  "failed": {},
+  "failed_jobs": [
+   164071629734
+  ],
+  "head_sha": "d0c5dc0406b060e41cb62fd33277a6ec199f4e08",
+  "id": 52990509961,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 0,
+   "queued": 0,
+   "running": 0,
+   "skipped": 4,
+   "total": 4
+  },
+  "passed": [],
+  "pr": 427,
+  "rocm": [],
+  "status": "completed",
+  "title": "PR Test (AMD) #427",
+  "updated_at": "2026-12-31T15:27:21Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/52990509961",
+  "workflow": "sgl-project/sgl-amd-mono/pr-test-amd.yml"
  },
  "52996428994": {
   "attempt": 1,
