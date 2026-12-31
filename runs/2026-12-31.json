@@ -76,5 +76,49 @@
   "updated_at": "2026-12-31T03:36:30Z",
   "url": "https://github.com/sgl-project/sglang/actions/runs/52876364792",
   "workflow": "pr-test-amd.yml"
+ },
+ "52898990907": {
+  "attempt": 1,
+  "conclusion": null,
+  "created_at": "2026-12-31T04:08:28Z",
+  "event": "schedule",
+  "failed": {},
+  "failed_jobs": [],
+  "head_sha": "b57aaa8a164e55cb1c982896d6b3d7ac356f7f20",
+  "id": 52898990907,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 16,
+   "queued": 6,
+   "running": 2,
+   "skipped": 0,
+   "total": 24
+  },
+  "passed": [
+   "nightly-mi355x-2n (dsv4flash-fp4-1k1k-1p1d, dsv4flash-fp4-mi355x-sglang, deepseek-ai/DeepSeek-V4-...",
+   "nightly-mi355x-2n (dsv4flash-fp4-1k1k-1p1d-dp8ep8, dsv4flash-fp4-mi355x-dp8ep8-sglang, deepseek-a...",
+   "nightly-mi355x-2n (dsv4flash-fp4-1k1k-1p1d-dp8ep8-mtp, dsv4flash-fp4-mi355x-dp8ep8-mtp-sglang, de...",
+   "nightly-mi355x-2n (dsv4flash-fp4-1k1k-1p1d-mtp, dsv4flash-fp4-mi355x-mtp-sglang, deepseek-ai/Deep...",
+   "nightly-mi355x-2n (dsv4flash-fp8-1k1k-1p1d, dsv4flash-fp8-mi355x-sglang, sgl-project/DeepSeek-V4-...",
+   "nightly-mi355x-2n (dsv4flash-fp8-1k1k-1p1d-dp8ep8, dsv4flash-fp8-mi355x-dp8ep8-sglang, sgl-projec...",
+   "nightly-mi355x-2n (dsv4flash-fp8-1k1k-1p1d-dp8ep8-mtp, dsv4flash-fp8-mi355x-dp8ep8-mtp-sglang, sg...",
+   "nightly-mi355x-2n (dsv4flash-fp8-1k1k-1p1d-mtp, dsv4flash-fp8-mi355x-mtp-sglang, sgl-project/Deep...",
+   "nightly-mi355x-2n (dsv4pro-fp4-1k1k-1p1d, dsv4pro-fp4-mi355x-sglang, deepseek-ai/DeepSeek-V4-Pro,...",
+   "nightly-mi355x-2n (dsv4pro-fp4-1k1k-1p1d-dp8ep8, dsv4pro-fp4-mi355x-dp8ep8-sglang, deepseek-ai/De...",
+   "nightly-mi355x-2n (dsv4pro-fp4-1k1k-1p1d-mtp, dsv4pro-fp4-mi355x-mtp-sglang, deepseek-ai/DeepSeek...",
+   "nightly-mi355x-2n (dsv4pro-fp8-1k1k-1p1d, dsv4pro-fp8-mi355x-sglang, sgl-project/DeepSeek-V4-Pro-...",
+   "nightly-mi355x-2n (dsv4pro-fp8-1k1k-1p1d-dp8ep8, dsv4pro-fp8-mi355x-dp8ep8-sglang, sgl-project/De...",
+   "nightly-mi355x-2n (dsv4pro-fp8-1k1k-1p1d-dp8ep8-mtp, dsv4pro-fp8-mi355x-dp8ep8-mtp-sglang, sgl-pr...",
+   "nightly-mi355x-2n (dsv4pro-fp8-1k1k-1p1d-mtp, dsv4pro-fp8-mi355x-mtp-sglang, sgl-project/DeepSeek...",
+   "setup"
+  ],
+  "pr": 0,
+  "rocm": [],
+  "status": "queued",
+  "title": "Nightly Test (AMD MI355X Disagg)",
+  "updated_at": "2026-12-31T04:08:58Z",
+  "url": "https://github.com/sgl-project/sglang/actions/runs/52898990907",
+  "workflow": "nightly-amd-mi355x-disagg.yml"
  }
 }
