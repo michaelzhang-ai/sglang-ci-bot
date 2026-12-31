@@ -20833,7 +20833,8 @@
   },
   "sgl-project/sglang::job:publish (gfx942-rocm724, all)::step Build and Push to rocm/sgl-dev": {
    "commits": [
-    "e1eea10b07ce58c9be4e2c8ec719e744d481de9b"
+    "e1eea10b07ce58c9be4e2c8ec719e744d481de9b",
+    "9c584f946413089590957e5075171e3874b35fca"
    ],
    "context": "",
    "errors": [
@@ -20847,19 +20848,22 @@
    "images": [],
    "job_level": "step Build and Push to rocm/sgl-dev",
    "jobs": [
-    153331244060
+    153331244060,
+    163921329206
    ],
    "key": "sgl-project/sglang::job:publish (gfx942-rocm724, all)::step Build and Push to rocm/sgl-dev",
-   "last_run_at": "2026-12-16T10:08:30Z",
-   "last_seen": "2026-12-16T12:40:20Z",
+   "last_run_at": "2026-12-31T10:08:22Z",
+   "last_seen": "2026-12-31T13:15:42Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    49771526759
+    49771526759,
+    52945316160
    ],
    "specific_jobs": [
-    153331244060
+    153331244060,
+    163921329206
    ],
    "workflows": [
     "release-docker-amd-rocm720-nightly.yml"
@@ -20956,7 +20960,8 @@
     "693d7cb74c022d1805981407df33bc5cef7fc663",
     "f3ed4ce87866ffad5935994714ce2e20a9ca7abe",
     "21fa0a71e858e5fcd423e61581f639f0a2ba7f21",
-    "3b820dcb703bfc15633d09b448efbe90a810b0ad"
+    "3b820dcb703bfc15633d09b448efbe90a810b0ad",
+    "16b558dc8249c598d6c16dbebba42d1b76901ce5"
    ],
    "context": "",
    "errors": [
@@ -20985,11 +20990,12 @@
     161095171548,
     161683661195,
     162443323779,
-    163219922038
+    163219922038,
+    163947571852
    ],
    "key": "sgl-project/sglang::job:publish (rocm10-mi30x)::step Build image via miles docker/build.py and tag with date",
-   "last_run_at": "2026-12-30T11:05:20Z",
-   "last_seen": "2026-12-30T11:15:19Z",
+   "last_run_at": "2026-12-31T11:05:06Z",
+   "last_seen": "2026-12-31T11:16:54Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -21009,7 +21015,8 @@
     52098974348,
     52281806202,
     52507110164,
-    52736824518
+    52736824518,
+    52953176297
    ],
    "workflows": [
     "release-docker-amd-miles-rocm10-nightly.yml"
@@ -27570,6 +27577,36 @@
     "pr-test-amd.yml"
    ]
   },
+  "sgl-project/sglang::test/registered/amd/disaggregation/test_mori_transfer_engine_e2e.py::TestMoriTransferEngineTPMismatchE2E.setUpClass": {
+   "commits": [
+    "cdd0349d0aa61e7c3dd82a289d0523d3938bd4a6"
+   ],
+   "context": "",
+   "errors": [
+    "RuntimeError: Server process exited with code -9"
+   ],
+   "file": "test/registered/amd/disaggregation/test_mori_transfer_engine_e2e.py",
+   "first_run_at": "2026-12-31T13:08:33Z",
+   "first_seen": "2026-12-31T13:30:47Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261231"
+   ],
+   "jobs": [
+    164004403607
+   ],
+   "key": "sgl-project/sglang::test/registered/amd/disaggregation/test_mori_transfer_engine_e2e.py::TestMoriTransferEngineTPMismatchE2E.setUpClass",
+   "last_run_at": "2026-12-31T13:08:33Z",
+   "last_seen": "2026-12-31T13:30:47Z",
+   "name": "TestMoriTransferEngineTPMismatchE2E.setUpClass",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    52970291826
+   ],
+   "workflows": [
+    "pr-test-amd.yml"
+   ]
+  },
   "sgl-project/sglang::test/registered/amd/disaggregation/test_nixl_transfer_engine_e2e.py::TestNixlTransferEngineAccuracy.setUpClass": {
    "commits": [
     "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
@@ -28681,6 +28718,36 @@
    ],
    "workflows": [
     "pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sglang::test/registered/kernels/benchmark/kv_canary/bench_verify.py": {
+   "commits": [
+    "87bd20ad88e249c6ea34b3e1fc262e8bc0777389"
+   ],
+   "context": "",
+   "errors": [
+    "\u2717 TIMEOUT: /sglang-checkout/test/registered/kernels/benchmark/kv_canary/bench_verify.py after 900 seconds"
+   ],
+   "file": "test/registered/kernels/benchmark/kv_canary/bench_verify.py",
+   "first_run_at": "2026-12-31T16:06:59Z",
+   "first_seen": "2026-12-31T16:25:39Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261231"
+   ],
+   "jobs": [
+    164091569023
+   ],
+   "key": "sgl-project/sglang::test/registered/kernels/benchmark/kv_canary/bench_verify.py",
+   "last_run_at": "2026-12-31T16:06:59Z",
+   "last_seen": "2026-12-31T16:25:39Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    52996428994
+   ],
+   "workflows": [
+    "nightly-test-amd.yml"
    ]
   },
   "sgl-project/sglang::test/registered/kernels/ops/attention/dsv4/test_flydsl_v4nm_decode.py::test_decode": {
@@ -40683,7 +40750,8 @@
   },
   "sgl-project/sglang::test/registered/kv_canary/test_self_unit_backend_scratch_lifetime.py::TestTwoLaunchBackendScratchLifetime.test_real_triton_builder_buffer_identity_ordering_and_unsafe_control": {
    "commits": [
-    "fadba3274166037c9af1e2683ea2274bda65405d"
+    "fadba3274166037c9af1e2683ea2274bda65405d",
+    "cdd0349d0aa61e7c3dd82a289d0523d3938bd4a6"
    ],
    "context": "",
    "errors": [
@@ -40693,22 +40761,26 @@
    "first_run_at": "2026-12-31T01:09:57Z",
    "first_seen": "2026-12-31T01:43:25Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261230"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261230",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261231"
    ],
    "jobs": [
-    163694255840
+    163694255840,
+    164004491863
    ],
    "key": "sgl-project/sglang::test/registered/kv_canary/test_self_unit_backend_scratch_lifetime.py::TestTwoLaunchBackendScratchLifetime.test_real_triton_builder_buffer_identity_ordering_and_unsafe_control",
-   "last_run_at": "2026-12-31T01:09:57Z",
-   "last_seen": "2026-12-31T01:43:25Z",
+   "last_run_at": "2026-12-31T13:08:33Z",
+   "last_seen": "2026-12-31T13:40:29Z",
    "name": "TestTwoLaunchBackendScratchLifetime.test_real_triton_builder_buffer_identity_ordering_and_unsafe_control",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
-    52876364792
+    52876364792,
+    52970291826
    ],
    "specific_jobs": [
-    163694255840
+    163694255840,
+    164004491863
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -48232,16 +48304,18 @@
    "group_at": "2026-12-17T06:34:22Z",
    "id": "P4dcec2",
    "incidents": [
-    "sgl-project/sglang::test/registered/amd/disaggregation/test_mori_transfer_engine_e2e.py::TestMoriTransferEngineE2E.setUpClass"
+    "sgl-project/sglang::test/registered/amd/disaggregation/test_mori_transfer_engine_e2e.py::TestMoriTransferEngineE2E.setUpClass",
+    "sgl-project/sglang::test/registered/amd/disaggregation/test_mori_transfer_engine_e2e.py::TestMoriTransferEngineTPMismatchE2E.setUpClass"
    ],
    "jobs": [
     153089983297,
     155926604245,
     156068203512,
     160784153110,
-    160953950235
+    160953950235,
+    164004403607
    ],
-   "last_seen": "2026-12-27T04:22:08Z",
+   "last_seen": "2026-12-31T13:30:47Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -48968,9 +49042,10 @@
     161095171548,
     161683661195,
     162443323779,
-    163219922038
+    163219922038,
+    163947571852
    ],
-   "last_seen": "2026-12-30T11:15:19Z",
+   "last_seen": "2026-12-31T11:16:54Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -53903,6 +53978,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pa5b200": {
+   "apart": null,
+   "first_seen": "2026-12-31T16:25:39Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pa5b200",
+   "incidents": [
+    "sgl-project/sglang::test/registered/kernels/benchmark/kv_canary/bench_verify.py"
+   ],
+   "jobs": [
+    164091569023
+   ],
+   "last_seen": "2026-12-31T16:25:39Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pa662e9": {
    "apart": null,
    "first_seen": "2026-12-26T09:17:56Z",
@@ -57109,9 +57206,10 @@
     "sgl-project/sglang::job:publish (gfx942-rocm724, all)::step Build and Push to rocm/sgl-dev"
    ],
    "jobs": [
-    153331244060
+    153331244060,
+    163921329206
    ],
-   "last_seen": "2026-12-16T12:40:20Z",
+   "last_seen": "2026-12-31T13:15:42Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -58123,9 +58221,10 @@
     "sgl-project/sglang::test/registered/kv_canary/test_self_unit_backend_scratch_lifetime.py::TestTwoLaunchBackendScratchLifetime.test_real_triton_builder_buffer_identity_ordering_and_unsafe_control"
    ],
    "jobs": [
-    163694255840
+    163694255840,
+    164004491863
    ],
-   "last_seen": "2026-12-31T01:43:25Z",
+   "last_seen": "2026-12-31T13:40:29Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -59036,5 +59135,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2026-12-31T07:17:57Z"
+ "updated": "2026-12-31T17:30:09Z"
 }
