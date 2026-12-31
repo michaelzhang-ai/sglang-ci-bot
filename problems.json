@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "floor": 0
  },
  "incidents": {
@@ -41075,7 +41075,7 @@
    ]
   }
  },
- "next_rid": 10632,
+ "next_rid": 10640,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -42662,8 +42662,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10634",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "P1af8e6",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (kimi_k31)::cancelled #pr418"
@@ -43315,7 +43315,7 @@
   "P2297f0": {
    "apart": null,
    "first_seen": "2026-12-17T23:47:50Z",
-   "fix_checked": "2026-12-25T01:45:40Z",
+   "fix_checked": "2026-12-31T00:00:23Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10337",
@@ -43542,7 +43542,7 @@
   "P2649e7": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_checked": "2026-12-31T00:00:23Z",
    "fix_pr": {
     "number": 61595,
     "repo": "sgl-project/sglang",
@@ -45094,7 +45094,7 @@
   "P3f7c2c": {
    "apart": null,
    "first_seen": "2026-12-28T00:48:08Z",
-   "fix_checked": "2026-12-28T01:40:58Z",
+   "fix_checked": "2026-12-31T00:00:23Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10561",
@@ -46357,9 +46357,9 @@
   "P567d5f": {
    "apart": null,
    "first_seen": "2026-12-28T13:56:33Z",
-   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_checked": "2026-12-31T00:00:23Z",
    "fix_pr": {
-    "number": 62577,
+    "number": 57774,
     "repo": "sgl-project/sglang",
     "source": "code"
    },
@@ -47058,8 +47058,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10633",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "P61f145",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelMtp.test_gsm8k_and_accept_length_past_the_largest_width #pr418"
@@ -48653,8 +48653,12 @@
   "P7a3e4e": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": "2026-12-28T12:23:54Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T00:00:23Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10564",
    "group_at": "2026-12-28T12:23:54Z",
@@ -49059,8 +49063,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10639",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "P7f497f",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_server.py::TestMonokernelDecode.test_covered_steps_match_prefill #pr435"
@@ -50093,8 +50097,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10638",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "P8f7e09",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_ergo_server.py::TestErgoServer.test_route_and_logprobs #pr429"
@@ -50284,7 +50288,7 @@
   "P938d05": {
    "apart": null,
    "first_seen": "2026-12-17T09:22:20Z",
-   "fix_checked": "2026-12-28T22:57:27Z",
+   "fix_checked": "2026-12-31T00:00:23Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10241",
@@ -51999,8 +52003,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10635",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "Pada50a",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (kimi_k31)::cancelled #pr421"
@@ -52041,8 +52045,12 @@
   "Pae24fa": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": "2026-12-28T12:23:54Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T00:00:23Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10565",
    "group_at": "2026-12-28T12:23:54Z",
@@ -53055,8 +53063,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10636",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "Pc37c1b",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_glm53_tp2_mtp_server.py::TestMonokernelCheckTp2Mtp.test_each_covered_mtp4_verify_layer_within_its_numerics #pr410"
@@ -53337,8 +53345,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10637",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "Pc94625",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_ergo_server.py::TestErgoServer.test_route_and_logprobs #pr430"
@@ -53670,8 +53678,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10632",
+   "group_at": "2026-12-31T00:00:23Z",
    "id": "Pceb138",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::step Set up runner #pr418"
@@ -54066,8 +54074,12 @@
   "Pd848c8": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": "2026-12-28T12:23:54Z",
-   "fix_pr": null,
+   "fix_checked": "2026-12-31T00:00:23Z",
+   "fix_pr": {
+    "number": 423,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10566",
    "group_at": "2026-12-28T12:23:54Z",
