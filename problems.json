@@ -43681,7 +43681,7 @@
    ]
   }
  },
- "next_rid": 10665,
+ "next_rid": 10669,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -44178,8 +44178,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10666",
+   "group_at": "2027-01-01T17:42:12Z",
    "id": "P06049e",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::step Set up runner #pr461"
@@ -47203,9 +47203,9 @@
   "P338a9e": {
    "apart": null,
    "first_seen": "2026-12-30T06:56:56Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
+   "fix_checked": "2027-01-01T17:42:12Z",
    "fix_pr": {
-    "number": 423,
+    "number": 460,
     "repo": "sgl-project/sgl-amd-mono",
     "source": "code"
    },
@@ -47458,8 +47458,12 @@
   "P371d26": {
    "apart": null,
    "first_seen": "2026-12-30T13:38:25Z",
-   "fix_checked": "2026-12-30T17:16:43Z",
-   "fix_pr": null,
+   "fix_checked": "2027-01-01T17:42:12Z",
+   "fix_pr": {
+    "number": 63312,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10629",
    "group_at": "2026-12-30T17:16:43Z",
@@ -48235,8 +48239,12 @@
   "P45b758": {
    "apart": null,
    "first_seen": "2026-12-30T06:56:56Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
-   "fix_pr": null,
+   "fix_checked": "2027-01-01T17:42:12Z",
+   "fix_pr": {
+    "number": 428,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10623",
    "group_at": "2026-12-30T07:13:46Z",
@@ -49244,8 +49252,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10667",
+   "group_at": "2027-01-01T17:42:12Z",
    "id": "P569a6b",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (qwen38_flash_next)::step Set up runner #pr461"
@@ -51999,8 +52007,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10668",
+   "group_at": "2027-01-01T17:42:12Z",
    "id": "P7ec9fd",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (ergo)::step Set up runner #pr461"
@@ -53481,7 +53489,7 @@
   "P95d984": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
+   "fix_checked": "2027-01-01T17:42:12Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10062",
@@ -54218,9 +54226,9 @@
   "Pa0a18b": {
    "apart": null,
    "first_seen": "2026-12-30T06:56:56Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
+   "fix_checked": "2027-01-01T17:42:12Z",
    "fix_pr": {
-    "number": 423,
+    "number": 428,
     "repo": "sgl-project/sgl-amd-mono",
     "source": "code"
    },
@@ -55053,7 +55061,7 @@
   "Pacb289": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
+   "fix_checked": "2027-01-01T17:42:12Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10063",
@@ -55677,7 +55685,7 @@
   "Pb64954": {
    "apart": null,
    "first_seen": "2026-12-24T00:42:56Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
+   "fix_checked": "2027-01-01T17:42:12Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10450",
@@ -56751,7 +56759,7 @@
   "Pccb93e": {
    "apart": null,
    "first_seen": "2026-12-16T01:14:11Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
+   "fix_checked": "2027-01-01T17:42:12Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10057",
@@ -57631,8 +57639,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10665",
+   "group_at": "2027-01-01T17:42:12Z",
    "id": "Pdbfeef",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:test (common)::step Set up runner #pr460"
