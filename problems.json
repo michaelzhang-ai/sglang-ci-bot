@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2026-12-31",
+  "day": "2027-01-01",
   "floor": 0
  },
  "incidents": {
@@ -43517,7 +43517,7 @@
    ]
   }
  },
- "next_rid": 10660,
+ "next_rid": 10665,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -43915,7 +43915,7 @@
   "P04d270": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-30T07:13:46Z",
+   "fix_checked": "2027-01-01T07:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10060",
@@ -48845,7 +48845,7 @@
   "P529b70": {
    "apart": null,
    "first_seen": "2026-12-16T01:14:11Z",
-   "fix_checked": "2026-12-29T23:55:13Z",
+   "fix_checked": "2027-01-01T07:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10056",
@@ -50091,7 +50091,7 @@
   "P680cd5": {
    "apart": null,
    "first_seen": "2026-12-24T00:11:41Z",
-   "fix_checked": "2026-12-29T23:55:13Z",
+   "fix_checked": "2027-01-01T07:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10448",
@@ -50205,8 +50205,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10660",
+   "group_at": "2027-01-01T07:37:29Z",
    "id": "P691ea6",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (common)::check kernel-tests::detail"
@@ -50274,7 +50274,7 @@
   "P6aa958": {
    "apart": null,
    "first_seen": "2026-12-16T02:32:55Z",
-   "fix_checked": "2026-12-29T23:55:13Z",
+   "fix_checked": "2027-01-01T07:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10061",
@@ -51663,8 +51663,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10661",
+   "group_at": "2027-01-01T07:37:29Z",
    "id": "P7cf6ce",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward] @image-baked-mono-unit-tests"
@@ -51879,8 +51879,12 @@
   "P7f4d50": {
    "apart": null,
    "first_seen": "2026-12-15T12:30:50Z",
-   "fix_checked": "2026-12-18T00:58:58Z",
-   "fix_pr": null,
+   "fix_checked": "2027-01-01T07:37:29Z",
+   "fix_pr": {
+    "number": 458,
+    "repo": "sgl-project/sgl-amd-mono",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10035",
    "group_at": "2026-12-16T22:46:12Z",
@@ -53048,7 +53052,7 @@
   "P90ae91": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": "2026-12-29T23:55:13Z",
+   "fix_checked": "2027-01-01T07:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10067",
@@ -58377,11 +58381,11 @@
   "Peba8de": {
    "apart": null,
    "first_seen": "2027-01-01T05:28:48Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-01T07:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10662",
+   "group_at": "2027-01-01T07:37:29Z",
    "id": "Peba8de",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward]"
@@ -58553,11 +58557,11 @@
   "Pee489c": {
    "apart": null,
    "first_seen": "2027-01-01T07:22:01Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-01T07:37:29Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10664",
+   "group_at": "2027-01-01T07:37:29Z",
    "id": "Pee489c",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_ergo_server.py::TestErgoServer.test_route_and_logprobs"
@@ -59342,8 +59346,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10663",
+   "group_at": "2027-01-01T07:37:29Z",
    "id": "Pfa836c",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (common)::check unit-tests::AssertionError: DeepseekV2MoE.forward_no\u2026l (srt/models/deepseek_v2.py) changed (3de55a9ba791649e\\|dcc015421930338e\\|8b0229e30fda227f -> 81cb28c921cfeba5). In sgl_amd_mono/deepseek_v4, the post launch'"
