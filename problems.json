@@ -1,6 +1,6 @@
 {
  "day_floor": {
-  "day": "2027-01-01",
+  "day": "2027-01-02",
   "floor": 0
  },
  "incidents": {
@@ -46065,7 +46065,7 @@
   "P2297f0": {
    "apart": null,
    "first_seen": "2026-12-17T23:47:50Z",
-   "fix_checked": "2026-12-31T00:00:23Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10337",
@@ -51666,9 +51666,9 @@
   "P7a3e4e": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": "2026-12-31T00:00:23Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": {
-    "number": 423,
+    "number": 460,
     "repo": "sgl-project/sgl-amd-mono",
     "source": "code"
    },
@@ -54408,7 +54408,7 @@
   "Pa2d09c": {
    "apart": null,
    "first_seen": "2026-12-19T01:42:36Z",
-   "fix_checked": "2026-12-30T17:16:43Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": {
     "number": 62422,
     "repo": "sgl-project/sglang",
@@ -55254,9 +55254,9 @@
   "Pae24fa": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": "2026-12-31T00:00:23Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": {
-    "number": 423,
+    "number": 460,
     "repo": "sgl-project/sgl-amd-mono",
     "source": "code"
    },
@@ -56958,7 +56958,7 @@
   "Pd07391": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": "2026-12-30T17:16:43Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10058",
@@ -57234,7 +57234,7 @@
   "Pd64693": {
    "apart": null,
    "first_seen": "2026-12-16T03:08:14Z",
-   "fix_checked": "2026-12-30T17:16:43Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10068",
@@ -57343,9 +57343,9 @@
   "Pd848c8": {
    "apart": null,
    "first_seen": "2026-12-28T05:42:34Z",
-   "fix_checked": "2026-12-31T00:00:23Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": {
-    "number": 423,
+    "number": 460,
     "repo": "sgl-project/sgl-amd-mono",
     "source": "code"
    },
@@ -58286,7 +58286,7 @@
   "Pe2e805": {
    "apart": null,
    "first_seen": "2026-12-16T01:21:16Z",
-   "fix_checked": "2026-12-30T17:16:43Z",
+   "fix_checked": "2027-01-02T00:07:01Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10059",
