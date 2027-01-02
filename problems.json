@@ -16,22 +16,59 @@
    "first_run_at": "2027-01-01T05:22:16Z",
    "first_seen": "2027-01-01T05:28:48Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
    "key": "sgl-project/sgl-amd-mono::job:nightly (common)::check kernel-tests::detail",
-   "last_run_at": "2027-01-01T05:22:16Z",
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "name": "check kernel-tests",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    53093946236
+    53093946236,
+    53253318127
    ],
    "specific_jobs": [
-    164411635677
+    164411635677,
+    164915424346
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:nightly (common)::check unit-tests::AssertionError: DSparkAttention.forward (srt/models/deepseek_v4_dspark.py) changed (7d6d0dd1563170d0 -> af4978d27692d3b3). sgl_amd_mono/deepseek_v4's draft_attn: q_norm, wq_b, RoPE, the kv write, the ": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: DSparkAttention.forward (srt/models/deepseek_v4_dspark.py) changed (7d6d0dd1563170d0 -> af4978d27692d3b3). sgl_amd_mono/deepseek_v4's draft_attn: q_norm, wq_b, RoPE, the kv write, the SWA attention with the sink, the inverse RoPE, wo_a; wo_b and its sum in draft_stage's tail stands i"
+   ],
+   "file": "",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T11:15:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (common)::check unit-tests::AssertionError: DSparkAttention.forward (srt/models/deepseek_v4_dspark.py) changed (7d6d0dd1563170d0 -> af4978d27692d3b3). sgl_amd_mono/deepseek_v4's draft_attn: q_norm, wq_b, RoPE, the kv write, the ",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
+   "name": "check unit-tests",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424346
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -705,35 +742,73 @@
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check image-baked-mono-server-startup::the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing _ required positional argument: 'input_size' @image-baked-mono-server-startup": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "image-baked-mono-server-startup",
+   "errors": [
+    "the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing 1 required positional argument: 'input_size'"
+   ],
+   "file": "",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T14:48:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424323
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check image-baked-mono-server-startup::the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing _ required positional argument: 'input_size' @image-baked-mono-server-startup",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
+   "name": "check image-baked-mono-server-startup",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424323
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
    ],
    "context": "",
    "errors": [
-    "gsm8k: monokernels on: server did not start"
+    "gsm8k: monokernels on: server did not start",
+    "gsm8k: monokernels on: server did not start \u00b7 gpqa: monokernels on: server did not start \u00b7 aime26: monokernels on: server did not start"
    ],
    "file": "",
    "first_run_at": "2026-12-15T09:32:44Z",
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     152291267665,
-    154068034040
+    154068034040,
+    164915424323
    ],
    "key": "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T09:17:04Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "name": "check server-accuracy",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
-    49982887801
+    49982887801,
+    53253318127
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -805,6 +880,36 @@
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-speed": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "",
+   "errors": [
+    "monokernels on: server did not start"
+   ],
+   "file": "",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T14:48:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424323
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-speed",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
+   "name": "check server-speed",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed.": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
@@ -842,6 +947,39 @@
     152291267665,
     153179468528,
     154068034040
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing _ required positional argument: 'input_size'": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "",
+   "errors": [
+    "TP1: the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing 1 required positional argument: 'input_size'"
+   ],
+   "file": "",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T14:48:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424323
+   ],
+   "key": "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing _ required positional argument: 'input_size'",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
+   "name": "check server-startup",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424323
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -6245,7 +6383,8 @@
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelCheck.test_the_weights_and_every_step_are_within_the_bounds": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
    ],
    "context": "",
    "errors": [
@@ -6256,21 +6395,24 @@
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     152291267665,
-    154068034040
+    154068034040,
+    164915424323
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelCheck.test_the_weights_and_every_step_are_within_the_bounds",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T09:17:04Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "name": "TestMonokernelCheck.test_the_weights_and_every_step_are_within_the_bounds",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
-    49982887801
+    49982887801,
+    53253318127
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -6279,7 +6421,8 @@
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelFault.test_a_stalled_wait_stops_the_server_without_tokens": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
    ],
    "context": "",
    "errors": [
@@ -6290,21 +6433,24 @@
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     152291267665,
-    154068034040
+    154068034040,
+    164915424323
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelFault.test_a_stalled_wait_stops_the_server_without_tokens",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T09:17:04Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "name": "TestMonokernelFault.test_a_stalled_wait_stops_the_server_without_tokens",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
-    49982887801
+    49982887801,
+    53253318127
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -6313,7 +6459,8 @@
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_a_the_tested_batches_run_the_monokernels": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
    ],
    "context": "",
    "errors": [
@@ -6324,21 +6471,24 @@
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     152291267665,
-    154068034040
+    154068034040,
+    164915424323
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_a_the_tested_batches_run_the_monokernels",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T09:17:04Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "name": "TestMonokernelVerify.test_a_the_tested_batches_run_the_monokernels",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
-    49982887801
+    49982887801,
+    53253318127
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -6391,23 +6541,26 @@
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     152291267665,
     154068034040,
-    164411635662
+    164411635662,
+    164915424323
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_c_covered_steps_match_prefill",
-   "last_run_at": "2027-01-01T05:22:16Z",
-   "last_seen": "2027-01-01T07:20:30Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "name": "TestMonokernelVerify.test_c_covered_steps_match_prefill",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
     49982887801,
-    53093946236
+    53093946236,
+    53253318127
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -6446,7 +6599,8 @@
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_d_passkey_deep_in_a_long_prompt": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
    ],
    "context": "",
    "errors": [
@@ -6457,21 +6611,24 @@
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     152291267665,
-    154068034040
+    154068034040,
+    164915424323
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_d_passkey_deep_in_a_long_prompt",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T09:17:04Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "name": "TestMonokernelVerify.test_d_passkey_deep_in_a_long_prompt",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
-    49982887801
+    49982887801,
+    53253318127
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -6480,7 +6637,8 @@
   "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_e_gsm8k_and_accept_length": {
    "commits": [
     "22a5e16ad360c94b2d08f53062c6a92a5b160e9c",
-    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4"
+    "a9266f716f1b21ab80010d2daf7e3266fac7d3c4",
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
    ],
    "context": "",
    "errors": [
@@ -6491,21 +6649,24 @@
    "first_seen": "2026-12-15T12:30:50Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261214",
-    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216"
+    "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261216",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     152291267665,
-    154068034040
+    154068034040,
+    164915424323
    ],
    "key": "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_e_gsm8k_and_accept_length",
-   "last_run_at": "2026-12-17T05:20:38Z",
-   "last_seen": "2026-12-17T09:17:04Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "name": "TestMonokernelVerify.test_e_gsm8k_and_accept_length",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     49471046693,
-    49982887801
+    49982887801,
+    53253318127
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -6602,6 +6763,36 @@
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/kernels/test_kimi_k3_mla_pre.py::TestMlaPre.test_fp8_no_indexer_matches_reference": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "",
+   "errors": [
+    "Exception: retry() exceed maximum number of retries."
+   ],
+   "file": "test/kernels/test_kimi_k3_mla_pre.py",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T12:26:48Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424349
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/kernels/test_kimi_k3_mla_pre.py::TestMlaPre.test_fp8_no_indexer_matches_reference",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T12:26:48Z",
+   "name": "TestMlaPre.test_fp8_no_indexer_matches_reference",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
   "sgl-project/sgl-amd-mono::test/unit/test_contract.py::test_sglang_provides_what_the_plugin_reads[sgl_amd_mono/deepseek_v4/draft_sampler.py] #pr341": {
@@ -9386,6 +9577,72 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward]": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "",
+   "errors": [
+    "AssertionError: DSparkAttention.forward (srt/models/deepseek_v4_dspark.py) changed (7d6d0dd1563170d0 -> af4978d27692d3b3). sgl_amd_mono/deepseek_v4's draft_attn: q_norm, wq_b, RoPE, the kv write, the SWA attention with the sink, the inverse RoPE, wo_a; wo_b and its sum in draft_stage's tail stands i"
+   ],
+   "file": "test/unit/test_deepseek_v4_draft_drift.py",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T11:15:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward]",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
+   "name": "test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424346
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward] @image-baked-mono-unit-tests": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "image-baked-mono-unit-tests",
+   "errors": [
+    "AssertionError: DSparkAttention.forward (srt/models/deepseek_v4_dspark.py) changed (7d6d0dd1563170d0 -> af4978d27692d3b3). sgl_amd_mono/deepseek_v4's draft_attn: q_norm, wq_b, RoPE, the kv write, the SWA attention with the sink, the inverse RoPE, wo_a; wo_b and its sum in draft_stage's tail stands i"
+   ],
+   "file": "test/unit/test_deepseek_v4_draft_drift.py",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T11:15:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward] @image-baked-mono-unit-tests",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
+   "name": "test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward]",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424346
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkV4MarkovHead.configure_tp_shard]": {
    "commits": [
     "78e0d83b3a8dc46723208dd9a434d39d55b7c104",
@@ -10037,17 +10294,19 @@
     "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261227",
     "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261228",
     "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261229",
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     161518821433,
     162275787991,
     163051208807,
-    164411635677
+    164411635677,
+    164915424346
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-DeepseekV2MoE.forward_normal]",
-   "last_run_at": "2027-01-01T05:22:16Z",
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "name": "test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-DeepseekV2MoE.forward_normal]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
@@ -10055,13 +10314,15 @@
     52231050564,
     52456740049,
     52685999432,
-    53093946236
+    53093946236,
+    53253318127
    ],
    "specific_jobs": [
     161518821433,
     162275787991,
     163051208807,
-    164411635677
+    164411635677,
+    164915424346
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -10084,28 +10345,32 @@
    "images": [
     "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261228",
     "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261229",
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
     162275787991,
     163051208807,
-    164411635677
+    164411635677,
+    164915424346
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-DeepseekV2MoE.forward_normal] @image-baked-mono-unit-tests",
-   "last_run_at": "2027-01-01T05:22:16Z",
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "name": "test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-DeepseekV2MoE.forward_normal]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
     52456740049,
     52685999432,
-    53093946236
+    53093946236,
+    53253318127
    ],
    "specific_jobs": [
     162275787991,
     163051208807,
-    164411635677
+    164411635677,
+    164915424346
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -10123,22 +10388,26 @@
    "first_run_at": "2027-01-01T05:22:16Z",
    "first_seen": "2027-01-01T05:28:48Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward]",
-   "last_run_at": "2027-01-01T05:22:16Z",
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "name": "test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    53093946236
+    53093946236,
+    53253318127
    ],
    "specific_jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -10156,22 +10425,26 @@
    "first_run_at": "2027-01-01T05:22:16Z",
    "first_seen": "2027-01-01T05:28:48Z",
    "images": [
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261231",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
    ],
    "jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
    "key": "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward] @image-baked-mono-unit-tests",
-   "last_run_at": "2027-01-01T05:22:16Z",
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "name": "test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward]",
    "pr": 0,
    "repo": "sgl-project/sgl-amd-mono",
    "runs": [
-    53093946236
+    53093946236,
+    53253318127
    ],
    "specific_jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/nightly-amd.yml"
@@ -13535,6 +13808,72 @@
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
    ]
   },
+  "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "",
+   "errors": [
+    "TypeError: use_aiter_bpreshuffle_gemm() missing 1 required positional argument: 'input_size'"
+   ],
+   "file": "test/unit/test_kimi_k31_dsa_post.py",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T11:15:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
+   "name": "test_dsa_post_takes_a_quark_fp8_o_proj",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424346
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj @image-baked-mono-unit-tests": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "image-baked-mono-unit-tests",
+   "errors": [
+    "TypeError: use_aiter_bpreshuffle_gemm() missing 1 required positional argument: 'input_size'"
+   ],
+   "file": "test/unit/test_kimi_k31_dsa_post.py",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T11:15:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj @image-baked-mono-unit-tests",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
+   "name": "test_dsa_post_takes_a_quark_fp8_o_proj",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424346
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
   "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_forward_drift.py::test_the_served_forward_has_not_drifted[KimiK3DecoderLayer-forward] #pr163": {
    "commits": [
     "4c9f20eb6cf15e4c44cbdacd48c8ce39e82ad4a8"
@@ -14761,6 +15100,72 @@
    ],
    "workflows": [
     "sgl-project/sgl-amd-mono/pr-test-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_spec.py::test_a_quark_fp8_o_proj_passes": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "",
+   "errors": [
+    "TypeError: use_aiter_bpreshuffle_gemm() missing 1 required positional argument: 'input_size'"
+   ],
+   "file": "test/unit/test_kimi_k3_spec.py",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T11:15:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_spec.py::test_a_quark_fp8_o_proj_passes",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
+   "name": "test_a_quark_fp8_o_proj_passes",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424346
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
+   ]
+  },
+  "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_spec.py::test_a_quark_fp8_o_proj_passes @image-baked-mono-unit-tests": {
+   "commits": [
+    "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875"
+   ],
+   "context": "image-baked-mono-unit-tests",
+   "errors": [
+    "TypeE..."
+   ],
+   "file": "test/unit/test_kimi_k3_spec.py",
+   "first_run_at": "2027-01-02T05:19:13Z",
+   "first_seen": "2027-01-02T11:15:15Z",
+   "images": [
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20270101"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "key": "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_spec.py::test_a_quark_fp8_o_proj_passes @image-baked-mono-unit-tests",
+   "last_run_at": "2027-01-02T05:19:13Z",
+   "last_seen": "2027-01-02T11:15:15Z",
+   "name": "test_a_quark_fp8_o_proj_passes",
+   "pr": 0,
+   "repo": "sgl-project/sgl-amd-mono",
+   "runs": [
+    53253318127
+   ],
+   "specific_jobs": [
+    164915424346
+   ],
+   "workflows": [
+    "sgl-project/sgl-amd-mono/nightly-amd.yml"
    ]
   },
   "sgl-project/sgl-amd-mono::test/unit/test_qwen38_flash_next_spec.py::test_a_draft_runners_captures_skip_the_capture_check #pr204": {
@@ -19238,6 +19643,40 @@
     "nightly-test-amd.yml"
    ]
   },
+  "sgl-project/sglang::job:nightly-mi355x-2n (dsr1-fp8-1k1k-1p1d-hicache, dsr1-fp8-mi355x-hicache-sglang, deepseek-ai/DeepSe...)::step Launch MI355X benchmark": {
+   "commits": [
+    "e880845e45441ae0f4792d5c06c115fb260178fd"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "exception_msg": "",
+   "exception_sig": "",
+   "file": "",
+   "first_run_at": "2027-01-02T04:08:05Z",
+   "first_seen": "2027-01-02T08:01:29Z",
+   "images": [],
+   "job_level": "step Launch MI355X benchmark",
+   "jobs": [
+    164892607099
+   ],
+   "key": "sgl-project/sglang::job:nightly-mi355x-2n (dsr1-fp8-1k1k-1p1d-hicache, dsr1-fp8-mi355x-hicache-sglang, deepseek-ai/DeepSe...)::step Launch MI355X benchmark",
+   "last_run_at": "2027-01-02T04:08:05Z",
+   "last_seen": "2027-01-02T08:01:29Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    53246148396
+   ],
+   "specific_jobs": [
+    164892607099
+   ],
+   "workflows": [
+    "nightly-amd-mi355x-disagg.yml"
+   ]
+  },
   "sgl-project/sglang::job:nightly-mi355x-2n (dsv4flash-fp4-1k1k-1p1d, dsv4flash-fp4-mi355x-sglang, deepseek-ai/DeepSeek-V4-...)::runner-lost": {
    "commits": [
     "8f7faaf1471732900c7be3941ffcc8dedcb5610e",
@@ -20198,6 +20637,40 @@
     "nightly-amd-mi355x-disagg.yml"
    ]
   },
+  "sgl-project/sglang::job:nightly-mi355x-2n (musespark-fp4-1k1k-1p1d, musespark-fp4-mi355x-sglang, amd/Muse-Spark-Open-816B...)::step Launch MI355X benchmark": {
+   "commits": [
+    "e880845e45441ae0f4792d5c06c115fb260178fd"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "exception_msg": "",
+   "exception_sig": "",
+   "file": "",
+   "first_run_at": "2027-01-02T04:08:05Z",
+   "first_seen": "2027-01-02T08:53:39Z",
+   "images": [],
+   "job_level": "step Launch MI355X benchmark",
+   "jobs": [
+    164892608432
+   ],
+   "key": "sgl-project/sglang::job:nightly-mi355x-2n (musespark-fp4-1k1k-1p1d, musespark-fp4-mi355x-sglang, amd/Muse-Spark-Open-816B...)::step Launch MI355X benchmark",
+   "last_run_at": "2027-01-02T04:08:05Z",
+   "last_seen": "2027-01-02T08:53:39Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    53246148396
+   ],
+   "specific_jobs": [
+    164892608432
+   ],
+   "workflows": [
+    "nightly-amd-mi355x-disagg.yml"
+   ]
+  },
   "sgl-project/sglang::job:nightly-mi355x-2n::cancelled": {
    "commits": [
     "d220950a76532e7a116dd59f5fc1c1e6023dbfb1"
@@ -20779,6 +21252,40 @@
     "nightly-amd-mi355x-disagg.yml"
    ]
   },
+  "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16, glm51-fp4-mi355x-ep16-sglang, amd/GLM-5.1-MXFP4, glm...)::step Launch MI355X benchmark": {
+   "commits": [
+    "e880845e45441ae0f4792d5c06c115fb260178fd"
+   ],
+   "context": "",
+   "errors": [
+    "Process completed with exit code 1."
+   ],
+   "exception_msg": "",
+   "exception_sig": "",
+   "file": "",
+   "first_run_at": "2027-01-02T04:08:05Z",
+   "first_seen": "2027-01-02T14:41:09Z",
+   "images": [],
+   "job_level": "step Launch MI355X benchmark",
+   "jobs": [
+    164987065663
+   ],
+   "key": "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16, glm51-fp4-mi355x-ep16-sglang, amd/GLM-5.1-MXFP4, glm...)::step Launch MI355X benchmark",
+   "last_run_at": "2027-01-02T04:08:05Z",
+   "last_seen": "2027-01-02T14:41:09Z",
+   "name": "",
+   "pr": 0,
+   "repo": "sgl-project/sglang",
+   "runs": [
+    53246148396
+   ],
+   "specific_jobs": [
+    164987065663
+   ],
+   "workflows": [
+    "nightly-amd-mi355x-disagg.yml"
+   ]
+  },
   "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16-mtp, glm51-fp4-mi355x-ep16-mtp-sglang, amd/GLM-5.1-MX...)::runner-lost": {
    "commits": [
     "735a02ceebb366b1d94d819656b77b6bb487e4b5",
@@ -21322,7 +21829,8 @@
     "21fa0a71e858e5fcd423e61581f639f0a2ba7f21",
     "3b820dcb703bfc15633d09b448efbe90a810b0ad",
     "16b558dc8249c598d6c16dbebba42d1b76901ce5",
-    "89b9b3eb9b91540249f8535b6fb52cbd24776eb3"
+    "89b9b3eb9b91540249f8535b6fb52cbd24776eb3",
+    "9c14f88aee64a89b85acf1ed8003c786986921ce"
    ],
    "context": "",
    "errors": [
@@ -21353,11 +21861,12 @@
     162443323779,
     163219922038,
     163947571852,
-    164522547823
+    164522547823,
+    165027079767
    ],
    "key": "sgl-project/sglang::job:publish (rocm10-mi30x)::step Build image via miles docker/build.py and tag with date",
-   "last_run_at": "2027-01-01T11:04:54Z",
-   "last_seen": "2027-01-01T11:15:33Z",
+   "last_run_at": "2027-01-02T11:04:28Z",
+   "last_seen": "2027-01-02T11:15:00Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -21379,7 +21888,8 @@
     52507110164,
     52736824518,
     52953176297,
-    53129498907
+    53129498907,
+    53288428717
    ],
    "workflows": [
     "release-docker-amd-miles-rocm10-nightly.yml"
@@ -28352,36 +28862,42 @@
   "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_gpt_oss_eval_mi35x.py::TestGptOssEvalMI35x.test_gpt_oss_accuracy": {
    "commits": [
     "6c8a78f7bccb983b54da745953a1ebf26de19a2f",
-    "3790cd2c354c7076b1607ba96a41ac9dc57f7c99"
+    "3790cd2c354c7076b1607ba96a41ac9dc57f7c99",
+    "609672a935c1a94cedc7e02317ac87f66f2141b2"
    ],
    "context": "",
    "errors": [
-    "AssertionError: Failed models: ['openai/gpt-oss-20b']"
+    "AssertionError: Failed models: ['openai/gpt-oss-20b']",
+    "AssertionError: Failed models: ['openai/gpt-oss-120b']"
    ],
    "file": "test/registered/amd/accuracy/mi35x/test_gpt_oss_eval_mi35x.py",
    "first_run_at": "2026-12-16T02:06:17Z",
    "first_seen": "2026-12-16T06:22:14Z",
    "images": [
     "rocm/sgl-dev:v1.0.0-rocm10-mi35x-20261215",
-    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261229"
+    "rocm/sgl-dev:v1.0.1-rocm10-mi35x-20261229",
+    "rocm/sgl-dev:v1.0.1-rocm724-mi35x-20270101"
    ],
    "jobs": [
     153089834025,
-    162623960983
+    162623960983,
+    164929989711
    ],
    "key": "sgl-project/sglang::test/registered/amd/accuracy/mi35x/test_gpt_oss_eval_mi35x.py::TestGptOssEvalMI35x.test_gpt_oss_accuracy",
-   "last_run_at": "2026-12-29T16:07:05Z",
-   "last_seen": "2026-12-29T17:09:44Z",
+   "last_run_at": "2027-01-02T06:05:53Z",
+   "last_seen": "2027-01-02T07:30:01Z",
    "name": "TestGptOssEvalMI35x.test_gpt_oss_accuracy",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     49698534111,
-    52559872144
+    52559872144,
+    53257925200
    ],
    "specific_jobs": [
     153089834025,
-    162623960983
+    162623960983,
+    164929989711
    ],
    "workflows": [
     "amd-aiter-scout.yml",
@@ -29887,7 +30403,8 @@
    "commits": [
     "87bd20ad88e249c6ea34b3e1fc262e8bc0777389",
     "fdcc10c123002d529252840d190e0f2f3b0f255a",
-    "609672a935c1a94cedc7e02317ac87f66f2141b2"
+    "609672a935c1a94cedc7e02317ac87f66f2141b2",
+    "e55e8c6865cb10ccfbe46444c37b1142bc28eee2"
    ],
    "context": "",
    "errors": [
@@ -29899,23 +30416,26 @@
    "images": [
     "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261231",
     "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20270101",
-    "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261230"
+    "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261230",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20270102"
    ],
    "jobs": [
     164091569023,
     164628778095,
-    164929989463
+    164929989463,
+    165132780390
    ],
    "key": "sgl-project/sglang::test/registered/kernels/benchmark/kv_canary/bench_verify.py",
-   "last_run_at": "2027-01-02T06:05:53Z",
-   "last_seen": "2027-01-02T06:28:33Z",
+   "last_run_at": "2027-01-02T16:06:03Z",
+   "last_seen": "2027-01-02T16:24:36Z",
    "name": "",
    "pr": 0,
    "repo": "sgl-project/sglang",
    "runs": [
     52996428994,
     53163370459,
-    53257925200
+    53257925200,
+    53322034079
    ],
    "workflows": [
     "nightly-test-amd.yml"
@@ -42676,7 +43196,8 @@
     "ba6e8bf73d16ab9ced50b048ce0d6cf17f5dfc2a",
     "fdcc10c123002d529252840d190e0f2f3b0f255a",
     "139fc500f8fe11ef40c0a19b97292aa991e479f1",
-    "e880845e45441ae0f4792d5c06c115fb260178fd"
+    "e880845e45441ae0f4792d5c06c115fb260178fd",
+    "2711c6cf8380097b46d2f245642e5458fd5b6e40"
    ],
    "context": "",
    "errors": [
@@ -42689,7 +43210,8 @@
     "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261230",
     "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20261231",
     "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20270101",
-    "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261230"
+    "rocm/sgl-dev:v1.0.1-rocm724-mi30x-20261230",
+    "rocm/sgl-dev:v1.0.1-rocm10-mi30x-20270102"
    ],
    "jobs": [
     163694255840,
@@ -42697,11 +43219,12 @@
     164325738679,
     164564548754,
     164832530153,
-    164893522481
+    164893522481,
+    165068576872
    ],
    "key": "sgl-project/sglang::test/registered/kv_canary/test_self_unit_backend_scratch_lifetime.py::TestTwoLaunchBackendScratchLifetime.test_real_triton_builder_buffer_identity_ordering_and_unsafe_control",
-   "last_run_at": "2027-01-02T04:10:48Z",
-   "last_seen": "2027-01-02T04:47:40Z",
+   "last_run_at": "2027-01-02T13:07:25Z",
+   "last_seen": "2027-01-02T13:42:15Z",
    "name": "TestTwoLaunchBackendScratchLifetime.test_real_triton_builder_buffer_identity_ordering_and_unsafe_control",
    "pr": 0,
    "repo": "sgl-project/sglang",
@@ -42711,7 +43234,8 @@
     53067092294,
     53142888893,
     53227462260,
-    53246427216
+    53246427216,
+    53301609532
    ],
    "specific_jobs": [
     163694255840,
@@ -42719,7 +43243,8 @@
     164325738679,
     164564548754,
     164832530153,
-    164893522481
+    164893522481,
+    165068576872
    ],
    "workflows": [
     "pr-test-amd.yml"
@@ -47448,6 +47973,29 @@
    "suspect": null,
    "was_in": []
   },
+  "P1f46e6": {
+   "apart": null,
+   "first_seen": "2027-01-02T11:15:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P1f46e6",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj",
+    "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_spec.py::test_a_quark_fp8_o_proj_passes"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "last_seen": "2027-01-02T11:15:15Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P1f6af9": {
    "apart": null,
    "first_seen": "2026-12-15T15:32:00Z",
@@ -48652,6 +49200,28 @@
     163051208807
    ],
    "last_seen": "2026-12-30T06:56:56Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P2ebd6b": {
+   "apart": null,
+   "first_seen": "2027-01-02T11:15:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P2ebd6b",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward] @image-baked-mono-unit-tests"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "last_seen": "2027-01-02T11:15:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -50793,6 +51363,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P523f7a": {
+   "apart": null,
+   "first_seen": "2027-01-02T08:53:39Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P523f7a",
+   "incidents": [
+    "sgl-project/sglang::job:nightly-mi355x-2n (musespark-fp4-1k1k-1p1d, musespark-fp4-mi355x-sglang, amd/Muse-Spark-Open-816B...)::step Launch MI355X benchmark"
+   ],
+   "jobs": [
+    164892608432
+   ],
+   "last_seen": "2027-01-02T08:53:39Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P5266f3": {
    "apart": null,
    "first_seen": "2026-12-27T05:54:38Z",
@@ -51065,9 +51657,32 @@
    ],
    "jobs": [
     153089834025,
-    162623960983
+    162623960983,
+    164929989711
    ],
-   "last_seen": "2026-12-29T17:09:44Z",
+   "last_seen": "2027-01-02T07:30:01Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "P573dc5": {
+   "apart": null,
+   "first_seen": "2027-01-02T14:48:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P573dc5",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check image-baked-mono-server-startup::the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing _ required positional argument: 'input_size' @image-baked-mono-server-startup"
+   ],
+   "jobs": [
+    164915424323
+   ],
+   "last_seen": "2027-01-02T14:48:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -51322,9 +51937,10 @@
     162443323779,
     163219922038,
     163947571852,
-    164522547823
+    164522547823,
+    165027079767
    ],
-   "last_seen": "2027-01-01T11:15:33Z",
+   "last_seen": "2027-01-02T11:15:00Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -51439,9 +52055,10 @@
    "jobs": [
     162275787991,
     163051208807,
-    164411635677
+    164411635677,
+    164915424346
    ],
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -52214,9 +52831,10 @@
     "sgl-project/sgl-amd-mono::job:nightly (common)::check kernel-tests::detail"
    ],
    "jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -53471,9 +54089,10 @@
     161518821433,
     162275787991,
     163051208807,
-    164411635677
+    164411635677,
+    164915424346
    ],
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -53697,9 +54316,10 @@
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward] @image-baked-mono-unit-tests"
    ],
    "jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -53949,9 +54569,10 @@
    "jobs": [
     152291267665,
     154068034040,
-    164411635662
+    164411635662,
+    164915424323
    ],
-   "last_seen": "2027-01-01T07:20:30Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -55061,6 +55682,28 @@
    "suspect": null,
    "was_in": []
   },
+  "P90175f": {
+   "apart": null,
+   "first_seen": "2027-01-02T08:01:29Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "P90175f",
+   "incidents": [
+    "sgl-project/sglang::job:nightly-mi355x-2n (dsr1-fp8-1k1k-1p1d-hicache, dsr1-fp8-mi355x-hicache-sglang, deepseek-ai/DeepSe...)::step Launch MI355X benchmark"
+   ],
+   "jobs": [
+    164892607099
+   ],
+   "last_seen": "2027-01-02T08:01:29Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "P904642": {
    "apart": null,
    "first_seen": "2026-12-25T14:10:05Z",
@@ -55176,15 +55819,14 @@
    "group_at": "2026-12-18T00:58:58Z",
    "id": "P932195",
    "incidents": [
-    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy",
-    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
+    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-accuracy"
    ],
    "jobs": [
     152291267665,
-    153179468528,
-    154068034040
+    154068034040,
+    164915424323
    ],
-   "last_seen": "2026-12-17T09:17:04Z",
+   "last_seen": "2027-01-02T14:48:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -56376,6 +57018,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pa52e5a": {
+   "apart": null,
+   "first_seen": "2027-01-02T11:15:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pa52e5a",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_spec.py::test_a_quark_fp8_o_proj_passes @image-baked-mono-unit-tests"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "last_seen": "2027-01-02T11:15:15Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pa5b200": {
    "apart": null,
    "first_seen": "2026-12-31T16:25:39Z",
@@ -56391,9 +57055,10 @@
    "jobs": [
     164091569023,
     164628778095,
-    164929989463
+    164929989463,
+    165132780390
    ],
-   "last_seen": "2027-01-02T06:28:33Z",
+   "last_seen": "2027-01-02T16:24:36Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -56416,6 +57081,29 @@
     160467606190
    ],
    "last_seen": "2026-12-26T09:17:56Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pa673c3": {
+   "apart": null,
+   "first_seen": "2027-01-02T14:48:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pa673c3",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-speed",
+    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing _ required positional argument: 'input_size'"
+   ],
+   "jobs": [
+    164915424323
+   ],
+   "last_seen": "2027-01-02T14:48:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -56515,6 +57203,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pa7b8c3": {
+   "apart": null,
+   "first_seen": "2027-01-02T14:41:09Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pa7b8c3",
+   "incidents": [
+    "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16, glm51-fp4-mi355x-ep16-sglang, amd/GLM-5.1-MXFP4, glm...)::step Launch MI355X benchmark"
+   ],
+   "jobs": [
+    164987065663
+   ],
+   "last_seen": "2027-01-02T14:41:09Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pa80749": {
    "apart": null,
    "first_seen": "2026-12-16T14:28:56Z",
@@ -56577,6 +57287,28 @@
    "last_seen": "2026-12-16T14:10:50Z",
    "merged_ids": [],
    "pr": 167,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pa8e6f2": {
+   "apart": null,
+   "first_seen": "2027-01-02T11:15:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pa8e6f2",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward]"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "last_seen": "2027-01-02T11:15:15Z",
+   "merged_ids": [],
+   "pr": 0,
    "report_ids": [],
    "suspect": null,
    "was_in": []
@@ -58282,6 +59014,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pc63ec9": {
+   "apart": null,
+   "first_seen": "2027-01-02T12:26:48Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pc63ec9",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/kernels/test_kimi_k3_mla_pre.py::TestMlaPre.test_fp8_no_indexer_matches_reference"
+   ],
+   "jobs": [
+    164915424349
+   ],
+   "last_seen": "2027-01-02T12:26:48Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pc6a7e1": {
    "apart": null,
    "first_seen": "2026-12-15T04:28:20Z",
@@ -58529,6 +59283,28 @@
     159211126621
    ],
    "last_seen": "2026-12-24T05:38:03Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
+  "Pcaa92e": {
+   "apart": null,
+   "first_seen": "2027-01-02T11:15:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pcaa92e",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj @image-baked-mono-unit-tests"
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "last_seen": "2027-01-02T11:15:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -59664,6 +60440,28 @@
    "suspect": null,
    "was_in": []
   },
+  "Pddc2e4": {
+   "apart": null,
+   "first_seen": "2027-01-02T11:15:15Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pddc2e4",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (common)::check unit-tests::AssertionError: DSparkAttention.forward (srt/models/deepseek_v4_dspark.py) changed (7d6d0dd1563170d0 -> af4978d27692d3b3). sgl_amd_mono/deepseek_v4's draft_attn: q_norm, wq_b, RoPE, the kv write, the "
+   ],
+   "jobs": [
+    164915424346
+   ],
+   "last_seen": "2027-01-02T11:15:15Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": []
+  },
   "Pde14a7": {
    "apart": null,
    "first_seen": "2026-12-16T12:40:20Z",
@@ -60235,6 +61033,32 @@
    "suspect": null,
    "was_in": []
   },
+  "Pe4fa2f": {
+   "apart": null,
+   "first_seen": "2026-12-15T12:30:50Z",
+   "fix_checked": null,
+   "fix_pr": null,
+   "fix_tried": null,
+   "group": null,
+   "group_at": null,
+   "id": "Pe4fa2f",
+   "incidents": [
+    "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
+   ],
+   "jobs": [
+    152291267665,
+    153179468528,
+    154068034040
+   ],
+   "last_seen": "2026-12-17T09:17:04Z",
+   "merged_ids": [],
+   "pr": 0,
+   "report_ids": [],
+   "suspect": null,
+   "was_in": [
+    "R10310"
+   ]
+  },
   "Pe50569": {
    "apart": null,
    "first_seen": "2026-12-16T03:19:58Z",
@@ -60528,9 +61352,10 @@
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_forward_drift.py::test_what_a_launch_stands_in_for_has_not_drifted[deepseek_v2.py-MoEGate.forward]"
    ],
    "jobs": [
-    164411635677
+    164411635677,
+    164915424346
    ],
-   "last_seen": "2027-01-01T05:28:48Z",
+   "last_seen": "2027-01-02T11:15:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -60770,9 +61595,10 @@
     164325738679,
     164564548754,
     164832530153,
-    164893522481
+    164893522481,
+    165068576872
    ],
-   "last_seen": "2027-01-02T04:47:40Z",
+   "last_seen": "2027-01-02T13:42:15Z",
    "merged_ids": [],
    "pr": 0,
    "report_ids": [],
@@ -61730,5 +62556,5 @@
   }
  },
  "report_numbers": true,
- "updated": "2027-01-02T07:04:00Z"
+ "updated": "2027-01-02T16:34:04Z"
 }
