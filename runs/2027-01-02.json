@@ -334,16 +334,24 @@
   "conclusion": null,
   "created_at": "2027-01-02T05:19:13Z",
   "event": "schedule",
-  "failed": {},
-  "failed_jobs": [],
+  "failed": {
+   "164915424323": "weekly (qwen38_flash_next)",
+   "164915424346": "weekly (common)",
+   "164915424349": "weekly (kimi_k31)"
+  },
+  "failed_jobs": [
+   164915424323,
+   164915424346,
+   164915424349
+  ],
   "head_sha": "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875",
   "id": 53253318127,
   "jobs": {
    "cancelled": 0,
-   "failed": 0,
-   "passed": 5,
-   "queued": 7,
-   "running": 4,
+   "failed": 3,
+   "passed": 12,
+   "queued": 0,
+   "running": 1,
    "skipped": 0,
    "total": 16
   },
@@ -352,13 +360,20 @@
    "download (crsuse2-m2m-v3-022)",
    "download (crsuse2-m2m-v3-060)",
    "download (crsuse2-m2m-v3-123)",
-   "plan"
+   "plan",
+   "weekly (deepseek_v41)",
+   "weekly (ergo)",
+   "weekly (glm52_mxfp4)",
+   "weekly (glm53)",
+   "weekly (glm53_flash)",
+   "weekly (minimax_m31)",
+   "weekly (muse_spark)"
   ],
   "pr": 0,
   "rocm": [],
-  "status": "queued",
+  "status": "in_progress",
   "title": "Nightly (AMD)",
-  "updated_at": "2027-01-02T05:19:20Z",
+  "updated_at": "2027-01-02T12:45:45Z",
   "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/53253318127",
   "workflow": "sgl-project/sgl-amd-mono/nightly-amd.yml"
  },
