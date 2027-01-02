@@ -203,6 +203,39 @@
   "url": "https://github.com/sgl-project/sglang/actions/runs/53246427216",
   "workflow": "pr-test-amd.yml"
  },
+ "53253318127": {
+  "attempt": 1,
+  "conclusion": null,
+  "created_at": "2027-01-02T05:19:13Z",
+  "event": "schedule",
+  "failed": {},
+  "failed_jobs": [],
+  "head_sha": "c3a0bb8cc4881c95628c14259b5c8ef5f38f8875",
+  "id": 53253318127,
+  "jobs": {
+   "cancelled": 0,
+   "failed": 0,
+   "passed": 5,
+   "queued": 7,
+   "running": 4,
+   "skipped": 0,
+   "total": 16
+  },
+  "passed": [
+   "download (crsuse2-m2m-v3-010)",
+   "download (crsuse2-m2m-v3-022)",
+   "download (crsuse2-m2m-v3-060)",
+   "download (crsuse2-m2m-v3-123)",
+   "plan"
+  ],
+  "pr": 0,
+  "rocm": [],
+  "status": "queued",
+  "title": "Nightly (AMD)",
+  "updated_at": "2027-01-02T05:19:20Z",
+  "url": "https://github.com/sgl-project/sgl-amd-mono/actions/runs/53253318127",
+  "workflow": "sgl-project/sgl-amd-mono/nightly-amd.yml"
+ },
  "53257925200": {
   "attempt": 1,
   "conclusion": null,
