@@ -45382,7 +45382,7 @@
    ]
   }
  },
- "next_rid": 10669,
+ "next_rid": 10675,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -47156,11 +47156,11 @@
   "P1b5c6f": {
    "apart": null,
    "first_seen": "2027-01-02T05:50:43Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T07:04:00Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10673",
+   "group_at": "2027-01-02T07:04:00Z",
    "id": "P1b5c6f",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/test_qwen35_gdn_packed_fp8_in_proj.py::TestQwen35GDNPackedFP8InProj.setUpClass"
@@ -47839,11 +47839,11 @@
   "P23b199": {
    "apart": null,
    "first_seen": "2027-01-02T03:52:22Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T07:04:00Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10670",
+   "group_at": "2027-01-02T07:04:00Z",
    "id": "P23b199",
    "incidents": [
     "sgl-project/sglang::tests/e2e/sglang/test_session_server_multi_role/test_qwen3.py"
@@ -49389,8 +49389,12 @@
   "P3be713": {
    "apart": null,
    "first_seen": "2026-12-16T03:39:17Z",
-   "fix_checked": "2026-12-26T17:50:07Z",
-   "fix_pr": null,
+   "fix_checked": "2027-01-02T07:04:00Z",
+   "fix_pr": {
+    "number": 62217,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10077",
    "group_at": "2026-12-16T22:46:12Z",
@@ -49497,7 +49501,7 @@
   "P3e787c": {
    "apart": null,
    "first_seen": "2026-12-15T14:15:10Z",
-   "fix_checked": "2026-12-26T10:35:03Z",
+   "fix_checked": "2027-01-02T07:04:00Z",
    "fix_pr": {
     "number": 60998,
     "repo": "sgl-project/sglang",
@@ -50135,8 +50139,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10669",
+   "group_at": "2027-01-02T07:04:00Z",
    "id": "P47293e",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/e2e/test_qwen38_flash_next_server.py::TestMonokernelVerify.test_a_the_tested_batches_run_the_monokernels #pr271"
@@ -52536,11 +52540,11 @@
   "P6d74bf": {
    "apart": null,
    "first_seen": "2027-01-02T05:24:18Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T07:04:00Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10672",
+   "group_at": "2027-01-02T07:04:00Z",
    "id": "P6d74bf",
    "incidents": [
     "sgl-project/sglang::python/sglang/multimodal_gen/test/unit/test_component_accuracy_parallel_runtime.py::test_destroy_releases_sequence_parallel_subgroups_after_partial_init"
@@ -54199,8 +54203,12 @@
   "P82f014": {
    "apart": null,
    "first_seen": "2026-12-26T05:14:11Z",
-   "fix_checked": "2026-12-26T10:35:03Z",
-   "fix_pr": null,
+   "fix_checked": "2027-01-02T07:04:00Z",
+   "fix_pr": {
+    "number": 62573,
+    "repo": "sgl-project/sglang",
+    "source": "code"
+   },
    "fix_tried": null,
    "group": "R10529",
    "group_at": "2026-12-26T10:35:03Z",
@@ -58574,11 +58582,11 @@
   "Pcc9ab7": {
    "apart": null,
    "first_seen": "2027-01-02T04:36:29Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T07:04:00Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10671",
+   "group_at": "2027-01-02T07:04:00Z",
    "id": "Pcc9ab7",
    "incidents": [
     "sgl-project/sglang::test/registered/unit/mem_cache/test_decode_retraction_backup.py::TestDecodeRetractionBackup.test_a_window_inside_the_step_n_page_copies_only_after_step_n"
@@ -60414,11 +60422,11 @@
   "Pea7d53": {
    "apart": null,
    "first_seen": "2027-01-02T06:43:31Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T07:04:00Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10674",
+   "group_at": "2027-01-02T07:04:00Z",
    "id": "Pea7d53",
    "incidents": [
     "sgl-project/sglang::test/registered/amd/test_deepseek_v4_flash_fp8_mi30x.py::TestDeepseekV4FlashFp8Mi30x.setUpClass"
