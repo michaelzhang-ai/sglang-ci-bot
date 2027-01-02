@@ -45907,7 +45907,7 @@
    ]
   }
  },
- "next_rid": 10675,
+ "next_rid": 10688,
  "problems": {
   "P0008fd": {
    "apart": null,
@@ -47976,11 +47976,11 @@
   "P1f46e6": {
    "apart": null,
    "first_seen": "2027-01-02T11:15:15Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10678",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "P1f46e6",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj",
@@ -49212,8 +49212,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10679",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "P2ebd6b",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward] @image-baked-mono-unit-tests"
@@ -49312,7 +49312,7 @@
   "P302c30": {
    "apart": null,
    "first_seen": "2026-12-19T05:03:31Z",
-   "fix_checked": "2026-12-28T01:40:58Z",
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10363",
@@ -51369,8 +51369,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10677",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "P523f7a",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (musespark-fp4-1k1k-1p1d, musespark-fp4-mi355x-sglang, amd/Muse-Spark-Open-816B...)::step Launch MI355X benchmark"
@@ -51673,8 +51673,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10686",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "P573dc5",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check image-baked-mono-server-startup::the server did not start: TypeError: use_aiter_bpreshuffle_gemm() missing _ required positional argument: 'input_size' @image-baked-mono-server-startup"
@@ -53089,7 +53089,7 @@
   "P6c8c42": {
    "apart": null,
    "first_seen": "2026-12-16T09:39:31Z",
-   "fix_checked": "2026-12-26T17:50:07Z",
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10107",
@@ -55503,7 +55503,7 @@
   "P8ef9e1": {
    "apart": null,
    "first_seen": "2026-12-16T03:10:34Z",
-   "fix_checked": "2026-12-26T17:50:07Z",
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": {
     "number": 59663,
     "repo": "sgl-project/sglang",
@@ -55688,8 +55688,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10676",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "P90175f",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-2n (dsr1-fp8-1k1k-1p1d-hicache, dsr1-fp8-mi355x-hicache-sglang, deepseek-ai/DeepSe...)::step Launch MI355X benchmark"
@@ -57024,8 +57024,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10680",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pa52e5a",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k3_spec.py::test_a_quark_fp8_o_proj_passes @image-baked-mono-unit-tests"
@@ -57093,8 +57093,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10687",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pa673c3",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-speed",
@@ -57209,8 +57209,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10685",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pa7b8c3",
    "incidents": [
     "sgl-project/sglang::job:nightly-mi355x-4n (glm51-fp4-1k1k-2p1d-ep16, glm51-fp4-mi355x-ep16-sglang, amd/GLM-5.1-MXFP4, glm...)::step Launch MI355X benchmark"
@@ -57294,11 +57294,11 @@
   "Pa8e6f2": {
    "apart": null,
    "first_seen": "2027-01-02T11:15:15Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10681",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pa8e6f2",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_deepseek_v4_draft_drift.py::test_what_the_draft_kernels_stand_in_for_has_not_drifted[deepseek_v4_dspark.py-DSparkAttention.forward]"
@@ -57392,7 +57392,7 @@
   "Paa883e": {
    "apart": null,
    "first_seen": "2026-12-16T03:15:28Z",
-   "fix_checked": "2026-12-27T19:59:36Z",
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10072",
@@ -59017,11 +59017,11 @@
   "Pc63ec9": {
    "apart": null,
    "first_seen": "2027-01-02T12:26:48Z",
-   "fix_checked": null,
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10684",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pc63ec9",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/kernels/test_kimi_k3_mla_pre.py::TestMlaPre.test_fp8_no_indexer_matches_reference"
@@ -59295,8 +59295,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10682",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pcaa92e",
    "incidents": [
     "sgl-project/sgl-amd-mono::test/unit/test_kimi_k31_dsa_post.py::test_dsa_post_takes_a_quark_fp8_o_proj @image-baked-mono-unit-tests"
@@ -60446,8 +60446,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10683",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pddc2e4",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (common)::check unit-tests::AssertionError: DSparkAttention.forward (srt/models/deepseek_v4_dspark.py) changed (7d6d0dd1563170d0 -> af4978d27692d3b3). sgl_amd_mono/deepseek_v4's draft_attn: q_norm, wq_b, RoPE, the kv write, the "
@@ -61039,8 +61039,8 @@
    "fix_checked": null,
    "fix_pr": null,
    "fix_tried": null,
-   "group": null,
-   "group_at": null,
+   "group": "R10675",
+   "group_at": "2027-01-02T16:34:04Z",
    "id": "Pe4fa2f",
    "incidents": [
     "sgl-project/sgl-amd-mono::job:nightly (qwen38_flash_next)::check server-startup::TP1: the server did not start: TypeError: Downcast from tirx.Sub to ir.IntImm failed."
@@ -61062,7 +61062,7 @@
   "Pe50569": {
    "apart": null,
    "first_seen": "2026-12-16T03:19:58Z",
-   "fix_checked": "2026-12-26T22:23:50Z",
+   "fix_checked": "2027-01-02T16:34:04Z",
    "fix_pr": null,
    "fix_tried": null,
    "group": "R10073",
